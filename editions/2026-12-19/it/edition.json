@@ -1,0 +1,262 @@
+{
+  "day": "2026-12-19",
+  "language": "it",
+  "period": "manual",
+  "since": "2026-12-18T01:05:39.8132769+01:00",
+  "tracks": [
+    {
+      "title": "Guerre e sicurezza",
+      "deck": "Attacchi nel Mar Nero, ritiro ONU e tensioni in Asia",
+      "tab": "Esteri",
+      "text": "Benvenuti a Radio Vulkan. È il 19 dicembre 2026: ecco le principali notizie dell’ultima giornata.\n\nLe rotte marittime al centro delle tensioni internazionali. Il 18 dicembre, secondo Al Jazeera, droni hanno colpito tre navi vicino al porto romeno di Sulina: un comandante risulta disperso. Mosca ha inoltre denunciato un attacco ucraino al ponte verso la Crimea, con una sospensione temporanea dei treni; l’entità dei danni resta incerta. Il ministro tedesco Wadephul ha riunito otto Paesi sulla sicurezza della navigazione nel Mar Nero, a Hormuz e a Bab el-Mandeb. Oggi Teheran accusa gli Stati Uniti di armare dissidenti e afferma di aver sequestrato quasi cinquecento armi in un mese. In Libano, il Consiglio di sicurezza ha approvato il ritiro graduale dell’UNIFIL, consentendo alcune attività oltre la scadenza del mandato. In Asia, il Giappone ha rivisto la strategia di sicurezza aumentando nettamente la spesa militare, mentre Pechino ammonisce Tokyo su Taiwan. Trump, riferisce ANSA, minaccia il ritiro delle truppe dalla Corea del Sud se Seul non risolverà il deficit commerciale con gli USA e annuncia un incontro con Kim Jong Un nel 2027.",
+      "sources": [
+        {
+          "source": "www.aljazeera.com",
+          "title": "Drones hit three ships off Romania, leaving one captain missing",
+          "date": "2026-12-18",
+          "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "date": "2026-12-18",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "date": "2026-12-18",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+          "date": "2026-12-19",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "date": "2026-12-18",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+          "date": "2026-12-18",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+          "date": "2026-12-18",
+          "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+          "date": "2026-12-18",
+          "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
+          "date": "2026-12-18",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'",
+          "date": "2026-12-18",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_d5ec16f3-408f-4a66-9e98-20ac4cda2d99.html"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 58.387573696145125
+    },
+    {
+      "title": "Migranti e crisi umanitarie",
+      "deck": "Lampedusa, Afghanistan e le popolazioni colpite dal clima",
+      "tab": "Emergenze",
+      "text": "Otto donne e sette bambini sono morti il 18 dicembre davanti a Lampedusa, quando un gommone ha urtato gli scogli e si è rovesciato. Trentadue persone sono state salvate, altre risultano disperse. Secondo Save the Children, il naufragio è avvenuto a pochi metri dalla salvezza, nella Giornata internazionale dei migranti. Il cardinale Zuppi invita a non abituarsi a queste stragi. Nella stessa giornata, la responsabile dell’Organizzazione internazionale per le migrazioni ha denunciato ostilità crescente e politiche più restrittive nel mondo. Dall’Afghanistan arriva l’allarme UNICEF: i tagli ai finanziamenti chiudono centri sanitari e mettono a rischio altri bambini, dopo un milione di cure per malnutrizione acuta nel 2026. A Gaza, José Andrés, fondatore di World Central Kitchen, avverte che la ricostruzione non può aspettare. Sul fronte climatico, il Guardian riferisce di 21 morti per una frana in Perù e oltre trentamila nuclei familiari sfollati dalle inondazioni in Paraguay. A Windhoek, in Namibia, si preparano restrizioni idriche più severe.",
+      "sources": [
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "date": "2026-12-18",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
+          "date": "2026-12-18",
+          "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Zuppi, 'a Lampedusa una strage che si ripete, non possiamo abituarci'",
+          "date": "2026-12-18",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/zuppi-a-lampedusa-una-strage-che-si-ripete-non-possiamo-abituarci_06f082c6-7f12-4629-a5bc-78704ac2bfd2.html"
+        },
+        {
+          "source": "news.un.org",
+          "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+          "date": "2026-12-18",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025"
+        },
+        {
+          "source": "news.un.org",
+          "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+          "date": "2026-12-18",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
+        },
+        {
+          "source": "feeds.npr.org",
+          "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+          "date": "2026-12-18",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "date": "2026-12-18",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
+          "date": "2026-12-18",
+          "url": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 53.689886621315196
+    },
+    {
+      "title": "Stati Uniti, giustizia e Cuba",
+      "deck": "Dossier Epstein, sentenza Mangione e nuove sanzioni",
+      "tab": "Americhe",
+      "text": "Negli Stati Uniti è entrata in vigore la nuova legge sulla trasparenza dei dossier Epstein, dopo che giovedì 17 dicembre il Congresso ha superato il veto di Trump con voti democratici e repubblicani. Il presidente dichiara di non avere nulla da nascondere. Sul fronte giudiziario, il 18 dicembre Luigi Mangione è stato condannato: secondo il resoconto dettagliato del Guardian, la pena è di 35 anni e cinque mesi per l’uccisione nel 2024 di Brian Thompson, amministratore delegato di UnitedHealthcare. In aula Mangione ha chiesto scusa, respingendo l’idea di essere un eroe. Oggi la BBC riferisce inoltre che il soldato Gannon Ken Van Dyke è stato riconosciuto colpevole di frode telematica nel caso della scommessa da quattrocentomila dollari sulla destituzione di Maduro, ma assolto da altre quattro accuse. Intanto Washington impone nuove sanzioni a Cuba, colpendo undici organizzazioni e cinque persone. Il ministro cubano dell’Economia Alonso annuncia un calo del PIL del 12 per cento nel 2026: una crisi che definisce senza precedenti dal 1993.",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+          "date": "2026-12-18",
+          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+          "date": "2026-12-18",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+          "date": "2026-12-18",
+          "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+          "date": "2026-12-18",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
+          "date": "2026-12-18",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_30526a21-00dc-4f96-89a6-950ab4bb9e1f.html"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "date": "2026-12-19",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Cuba, 'il Pil crollerà del 12% nel 2026'",
+          "date": "2026-12-18",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/cuba-il-pil-crollera-del-12-nel-2026_a6e5cdcc-f1f9-437c-9647-8cc3b7a7ff31.html"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+          "date": "2026-12-18",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Gli Usa impongono nuove sanzioni a Cuba",
+          "date": "2026-12-18",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/gli-usa-impongono-nuove-sanzioni-a-cuba_dea2b491-a2e5-4a61-ac8b-7686686494ce.html"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 55.527528344671204
+    },
+    {
+      "title": "Europa e istituzioni globali",
+      "deck": "Bilancio francese, riforme europee e futuro delle Nazioni Unite",
+      "tab": "Politica",
+      "text": "In Francia, il governo di Sébastien Lecornu ha superato il 18 dicembre quattro ultime mozioni di sfiducia, aprendo la strada all’adozione del bilancio 2027. Nel Regno Unito, il premier Andy Burnham propone di sostituire la Camera dei Lord, non elettiva, con un Senato delle Nazioni e delle Regioni eletto. In Germania, dodici Länder su sedici sostengono una commissione per valutare se sia costituzionalmente possibile vietare l’AfD; secondo le informazioni riportate da ANSA, il ministro Dobrindt si oppone al gruppo di lavoro. Passiamo alle Nazioni Unite: António Guterres presenta il rapporto finale sui progressi di UN80 e chiede di proseguire le riforme. Si dice profondamente preoccupato per il mondo, ma conferma fiducia nel multilateralismo. A due settimane dalla fine del mandato, riferisce Deutsche Welle, il Consiglio di sicurezza non ha ancora concordato un successore. A Nairobi, infine, il Forum sulla governance di Internet si chiude chiedendo un’intelligenza artificiale inclusiva, responsabile e centrata sulle persone, mentre miliardi restano offline.\n\nDa Radio Vulkan è tutto. Grazie per l’ascolto, un caro saluto e buona giornata.",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "French government passes 2027 budget after surviving all no-confidence votes",
+          "date": "2026-12-18",
+          "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
+        },
+        {
+          "source": "feeds.npr.org",
+          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+          "date": "2026-12-18",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "German states back commission to assess possible ban on far-right AfD",
+          "date": "2026-12-18",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Media, 'il ministro tedesco vuole bloccare sul nascere la Commissione sull'Afd'",
+          "date": "2026-12-18",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/media-il-ministro-tedesco-vuole-bloccare-sul-nascere-la-commissione-sullafd_19ac733c-1036-4daa-9f67-76e703d71c1c.html"
+        },
+        {
+          "source": "news.un.org",
+          "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+          "date": "2026-12-18",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
+        },
+        {
+          "source": "feeds.npr.org",
+          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+          "date": "2026-12-18",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Why UN's search for a new leader has proven to be so difficult",
+          "date": "2026-12-18",
+          "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "news.un.org",
+          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "date": "2026-12-18",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 60.415238095238095
+    }
+  ]
+}
