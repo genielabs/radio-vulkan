@@ -6,11 +6,43 @@ The [Web Publisher](automation/Radio-Vulkan-Web-Publisher.hgx) is an optional au
 ## Set up the publisher
 
 1. Install Radio Vulkan with its News Publisher program. Set its language to **Italiano**, select the feeds and choose a daily schedule. Configure AI Genie and speech synthesis for the Italian edition.
-2. Install FFmpeg with the libmp3lame encoder on the same host. The HomeGenie service account must be able to run `ffmpeg` through PATH.
+2. Use FFmpeg with the libmp3lame encoder. Web Publisher first asks HomeGenie for the executable via `Media.Video/service/FFmpeg.Executables`. If unavailable, it runs `ffmpeg` from the HomeGenie service PATH.
 3. Import the HGX in HomeGenie under Automation → Programs, review the code and enable it. The English voice defaults to `en_GB-alba-medium`. Confirm that this voice is available in the synthesizer.
 4. Generate an Italian edition. When News Publisher emits `News.Status` with state `completed` and step `published`, Web Publisher prepares that date automatically. Only News Publisher needs a schedule.
 
-The publisher reads News.Edition, News.Audio and News.Image through HomeGenie. It reuses the Italian narration, validates the illustrations and sends the section titles, subtitles, labels and scripts to the default AI Genie provider for translation. Sources stay attached to their original sections. English speech uses the selected voice. Both languages are encoded as mono MP3 at 64 kbps.
+The publisher reads News.Edition, News.Audio and News.Image through HomeGenie. It reuses the Italian narration, validates the illustrations and sends the section titles, subtitles, labels and scripts to the default AI Genie provider for translation. Sources stay attached to their original sections. English speech uses the selected voice. Both languages are encoded as mono MP3 at 64 kbps. WAV input and MP3 output travel through pipes. Only the completed MP3 is written to staging.
+
+## Publish to GitHub Pages
+
+Use the orphan branch `gh-pages` of `genielabs/radio-vulkan` as the Pages source, with the site root at `/`. Keep the initial empty commit. The program writes to that branch only.
+
+1. Create a fine-grained GitHub token for this repository only. Grant **Contents → Read and write**. Obtain organization approval if required.
+2. Enter the token in the Web Publisher password field in HomeGenie. Keep credentials out of the HGX, repository and API URLs.
+3. Leave **Publish new editions automatically** off for the first run. Prepare a date locally and review the result. Run `Web.Push/YYYY-MM-DD` once ready to publish. Verify `index.json` on Pages after deployment.
+4. Switch automatic publishing on to publish on new News Publisher events. Web.Prepare and Web.Rebuild always remain local. If publishing fails after staging, use Web.Push to retry without generating audio or translating again.
+
+The default retention is seven published dates. Each push combines the selected local date with the complete dates on the branch, keeping the newest dates up to that limit. Dates outside the window cannot be pushed. Only generated media and manifests are rotated. Unrelated paths, local files and Git history are preserved. Monitor repository size over time.
+
+The program uploads changed blobs, builds a tree and creates one commit, then updates the branch without forcing. An interrupted upload cannot expose a partial edition. If another writer advances the branch, retry Web.Push. Identical pushes create no new commits. The branch includes `.nojekyll` and the public index. A successful push confirms the Git update. Pages deployment is asynchronous.
+
+## Station page
+
+[Listen to Radio Vulkan](https://genielabs.github.io/radio-vulkan/) or [copy the player HTML](https://genielabs.github.io/radio-vulkan/#embed). The standalone page uses the same remote widget as homegenie.it. It reads the live index from GitHub Pages.
+
+The page source is `site/index.html` on `main`. After committing the source, start with a clean working tree. Update the publication branch before copying the page because the automation may have published new editions.
+
+```sh
+git fetch origin
+git switch gh-pages
+git merge --ff-only origin/gh-pages
+git show main:site/index.html > index.html
+git add index.html
+git commit -m "Publish Radio Vulkan listening page and embed guide" -- index.html
+git push origin gh-pages
+git switch main
+```
+
+If the push is rejected because a new edition arrived, rebase the page commit on the latest remote branch before retrying. Never force the publication branch.
 
 ## Manual operations
 
@@ -18,11 +50,12 @@ Use the HomeGenie API under `System.Utility/RadioVulkanWeb/`.
 
 | Command | Result |
 | --- | --- |
+| `Web.Push/YYYY-MM-DD` | Publish an already staged date. This makes its contents public. |
 | `Web.Status` | Current state, step, date, message and update time. Changes also emit Web.Status events. |
 | `Web.Prepare/YYYY-MM-DD` | Prepare an existing Italian edition. Skip a date already staged in both languages. |
 | `Web.Rebuild/YYYY-MM-DD` | Replace a date, including translation and speech synthesis. May incur provider costs. |
 
-Only one job runs at a time. A request during a job returns its status. Retry a missed date with Web.Prepare. Use Web.Rebuild after changing an already staged edition. Check for `completed` or `unchanged` with step `staged`. After a failure, check the message, correct the cause and retry.
+Only one job runs at a time. A request during a job returns its status. Retry a missed date with Web.Prepare. Use Web.Rebuild after changing an already staged edition. Check for `completed` or `unchanged` with step `staged` (local) or `published` (GitHub). After a failure, check the message, correct the cause and retry.
 
 ## Static output
 
@@ -40,4 +73,4 @@ editions/YYYY-MM-DD/
 
 Files are numbered from 01 for each section. The index contains schemaVersion (1), languages, latest and editions (newest date first). Each edition includes day, language, period, since and tracks. Resolve each track's audio and image paths relative to its edition.json. Display text as plain text and load illustrations as images.
 
-A new index is written only after both languages are complete. A failed translation or encoding leaves the previous edition available. Review generated content before public distribution. This version stages files locally. It does not push to GitHub or prune older editions.
+A new index is written only after both languages are complete. A failed translation or encoding leaves the previous edition available. Review generated content before public distribution.

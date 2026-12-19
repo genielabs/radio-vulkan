@@ -2,7 +2,10 @@
 <ProgramBlock>
   <ScriptSetup>Program.Setup(() =&gt;
 {
-    Program.AddOption("Voice", "en_GB-alba-medium", "English voice (Piper model)", "text");
+    Program.AddOption("Voice", "en_GB-alba-medium", "English voice (Piper model)", "text")
+        .AddOption("GitHubToken", "", "GitHub token (genielabs/radio-vulkan)", "password")
+        .AddOption("Keep", "7", "Editions to keep on GitHub Pages", "text")
+        .AddOption("AutoPublish", "off", "Publish new editions automatically", "select:Off=off,On=on");
     Program.Implements("@Multimedia:NewsWebPublisher", WebService, new { version = 1 });
 });
 Program.Run();
@@ -24,13 +27,13 @@ void Report(string status, string phase, string detail = "")
         Program.Emit("Web.Status", Newtonsoft.Json.JsonConvert.SerializeObject(Snapshot()));
     }
 }
-object QueueWeb(string date, bool force)
+object QueueWeb(string date, bool force, bool pushOnly = false, bool automatic = false)
 {
     if (!IsDay(date)) return new { error = "Expected YYYY-MM-DD" };
     lock (gate) {
         if (token.IsCancellationRequested || worker != null &amp;&amp; !worker.IsCompleted) return Snapshot();
         day = date;
-        Report("running","preparing");
+        Report("running",pushOnly ? "publishing" : "preparing");
         worker = Task.Run(() =&gt; {
             bool voiceUsed = false;
             try {
@@ -49,9 +52,19 @@ object QueueWeb(string date, bool force)
                     return Api.Call("Audio.VoiceSynthesizer/radio-vulkan-web/Voice.Synthesize/1/" + voice + "/0",
                         Encoding.UTF8.GetBytes(text)) as byte[];
                 }
-                bool changed = PrepareWeb(root,date,force,route =&gt; Api.Call(NewsService + route),Ask,Speak,
+                bool changed = !pushOnly &amp;&amp; PrepareWeb(root,date,force,route =&gt; Api.Call(NewsService + route),Ask,Speak,
+                    () =&gt; Api.Call("Media.Video/service/FFmpeg.Executables", true),
                     phase =&gt; Report("running",phase),token);
-                Report(changed ? "completed" : "unchanged","staged");
+                if (voiceUsed) {
+                    voiceUsed = false;
+                    Api.Call("Audio.VoiceSynthesizer/service/Model.Load");
+                }
+                if (pushOnly || (automatic &amp;&amp; Program.Option("AutoPublish").Value == "on")) {
+                    Report("running","publishing");
+                    bool published = PushWeb(root,date,Program.Option("GitHubToken").Value?.Trim(),
+                        Program.Option("Keep").Value,phase =&gt; Report("running",phase),token);
+                    Report(published ? "completed" : "unchanged","published");
+                } else Report(changed ? "completed" : "unchanged","staged");
             } catch (OperationCanceledException) { Report("cancelled",step); }
             catch (Exception ex) { Report("failed",step,ex.Message); }
             finally {
@@ -69,7 +82,7 @@ When.ModuleParameterChanged((module,parameter) =&gt;
         try {
             var news = JObject.Parse(parameter.Value);
             if ((string)news["state"] == "completed" &amp;&amp; (string)news["step"] == "published")
-                QueueWeb((string)news["day"],false);
+                QueueWeb((string)news["day"],false,false,true);
         } catch (Newtonsoft.Json.JsonException) { /* Ignore unrelated status payloads. */ }
     }
     return true;
@@ -78,6 +91,7 @@ When.ProgramStopping(() =&gt; { stop.Cancel(); return true; });
 Api.Handle(WebService + "/Web.Status", _ =&gt; { lock (gate) return Snapshot(); });
 Api.Handle(WebService + "/Web.Prepare", args =&gt; QueueWeb(Api.Parse(args).OriginalRequest.Trim('/'),false));
 Api.Handle(WebService + "/Web.Rebuild", args =&gt; QueueWeb(Api.Parse(args).OriginalRequest.Trim('/'),true));
+Api.Handle(WebService + "/Web.Push", args =&gt; QueueWeb(Api.Parse(args).OriginalRequest.Trim('/'),false,true));
 try { Program.GoBackground(); }
 finally { stop.Cancel(); }
 </ScriptSource>
@@ -85,32 +99,64 @@ finally { stop.Cancel(); }
 const string NewsService = "System.Utility/RadioVulkan/";
 static readonly string[] Fields = { "title", "deck", "tab", "text" };
 
-static double EncodeAudio(byte[] wav, string destination, CancellationToken token)
+static string ResolveFfmpeg(Func&lt;object&gt; lookup)
+{
+    try {
+        if (lookup() is ValueTuple&lt;string,string&gt; paths &amp;&amp; File.Exists(paths.Item1))
+            return paths.Item1;
+    } catch (Exception) {
+        // Media.Video is optional. Standalone hosts can use the system installation.
+    }
+    return "ffmpeg";
+}
+
+static double EncodeAudio(string ffmpeg, byte[] wav, string destination, CancellationToken token)
 {
     token.ThrowIfCancellationRequested();
     double seconds = Duration(wav);
-    string input = destination + ".wav";
-    File.WriteAllBytes(input, wav);
-    var info = new System.Diagnostics.ProcessStartInfo("ffmpeg") {
-        UseShellExecute = false, CreateNoWindow = true, RedirectStandardError = true
+    var info = new System.Diagnostics.ProcessStartInfo(ffmpeg) {
+        UseShellExecute = false, CreateNoWindow = true,
+        RedirectStandardInput = true, RedirectStandardOutput = true, RedirectStandardError = true
     };
-    foreach (var arg in new[] { "-nostdin", "-loglevel", "error", "-i", input, "-map_metadata", "-1",
-        "-ac", "1", "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "64k", destination })
+    foreach (var arg in new[] { "-nostdin", "-loglevel", "error", "-f", "wav", "-i", "pipe:0",
+        "-map_metadata", "-1", "-ac", "1", "-ar", "24000", "-codec:a", "libmp3lame",
+        "-b:a", "64k", "-f", "mp3", "pipe:1" })
         info.ArgumentList.Add(arg);
-    using var process = System.Diagnostics.Process.Start(info);
-    var errors = process.StandardError.ReadToEndAsync();
-    try {
-        var clock = System.Diagnostics.Stopwatch.StartNew();
-        while (!process.WaitForExit(200)) {
-            token.ThrowIfCancellationRequested();
-            if (clock.Elapsed.TotalMinutes &gt; 2) throw new TimeoutException("FFmpeg timeout");
-        }
-    } finally {
-        if (!process.HasExited) { process.Kill(true); process.WaitForExit(); }
-        File.Delete(input);
+
+    using var process = new System.Diagnostics.Process { StartInfo = info };
+    try { process.Start(); }
+    catch (System.ComponentModel.Win32Exception ex) {
+        throw new InvalidOperationException("Cannot start FFmpeg. Check Media.Video or the HomeGenie service PATH.", ex);
     }
-    if (process.ExitCode != 0 || !File.Exists(destination) || new FileInfo(destination).Length &lt; 1000)
-        throw new InvalidDataException("MP3 encoding failed. " + errors.GetAwaiter().GetResult());
+    using var output = new MemoryStream();
+    using var limit = CancellationTokenSource.CreateLinkedTokenSource(token);
+    limit.CancelAfter(TimeSpan.FromMinutes(2));
+    // Drain both pipes while feeding the WAV. Closing stdin signals end of input.
+    var errors = process.StandardError.ReadToEndAsync();
+    var drain = process.StandardOutput.BaseStream.CopyToAsync(output);
+    async Task Feed()
+    {
+        using var input = process.StandardInput.BaseStream;
+        await input.WriteAsync(wav,0,wav.Length,limit.Token).ConfigureAwait(false);
+    }
+    var feed = Feed();
+    try {
+        process.WaitForExitAsync(limit.Token).GetAwaiter().GetResult();
+    } catch (OperationCanceledException) when (limit.IsCancellationRequested) {
+        if (!process.HasExited) { process.Kill(true); process.WaitForExit(); }
+    }
+    // Observe an early input pipe closure after collecting the encoder diagnostic.
+    drain.GetAwaiter().GetResult();
+    var diagnostic = errors.GetAwaiter().GetResult();
+    try { feed.GetAwaiter().GetResult(); }
+    catch (IOException) when (process.ExitCode != 0 || limit.IsCancellationRequested) { }
+    catch (OperationCanceledException) when (limit.IsCancellationRequested) { }
+    token.ThrowIfCancellationRequested();
+    if (limit.IsCancellationRequested) throw new TimeoutException("FFmpeg timeout");
+    if (process.ExitCode != 0 || output.Length &lt; 1000)
+        throw new InvalidDataException("MP3 encoding failed. " + diagnostic);
+    using var file = File.Create(destination);
+    output.WriteTo(file);
     return seconds;
 }
 
@@ -160,7 +206,7 @@ static void UpdateIndex(string web)
 }
 
 static bool PrepareWeb(string root, string day, bool force, Func&lt;string,object&gt; read,
-    Func&lt;string,string&gt; ask, Func&lt;string,byte[]&gt; speak, Action&lt;string&gt; phase, CancellationToken token)
+    Func&lt;string,string&gt; ask, Func&lt;string,byte[]&gt; speak, Func&lt;object&gt; lookup, Action&lt;string&gt; phase, CancellationToken token)
 {
     if (!IsDay(day)) throw new InvalidDataException("Expected YYYY-MM-DD");
     var web = Path.Combine(root,"web");
@@ -177,6 +223,7 @@ static bool PrepareWeb(string root, string day, bool force, Func&lt;string,objec
         throw new InvalidDataException("Italian edition unavailable for " + day);
     if (!Regex.IsMatch((string)edition["language"] ?? "", @"^(it(-IT)?|italian|italiano)$", RegexOptions.IgnoreCase))
         throw new InvalidDataException("Expected Italian source language");
+    var ffmpeg = ResolveFfmpeg(lookup);
     var tmp = Path.Combine(root, "stage-" + Guid.NewGuid().ToString("N"));
     var previous = tmp + "-previous";
     try {
@@ -210,7 +257,7 @@ static bool PrepareWeb(string root, string day, bool force, Func&lt;string,objec
             item["audio"]=number + ".mp3";
             var svg = ValidateScene(Encoding.UTF8.GetString(Asset("image","News.Image")));
             File.WriteAllText(Path.Combine(tmp,"images",number+".svg"),svg);
-            item["seconds"]=EncodeAudio(Asset("audio","News.Audio"),Path.Combine(tmp,"it",number+".mp3"),token);
+            item["seconds"]=EncodeAudio(ffmpeg,Asset("audio","News.Audio"),Path.Combine(tmp,"it",number+".mp3"),token);
             ((JArray)it["tracks"]).Add(item);
         }
         phase("translation");
@@ -221,7 +268,7 @@ static bool PrepareWeb(string root, string day, bool force, Func&lt;string,objec
             var item = translated[i];
             var original = it["tracks"][i];
             foreach (var field in new[]{"sources","image","audio"}) item[field]=original[field].DeepClone();
-            item["seconds"]=EncodeAudio(speak((string)item["text"]),Path.Combine(tmp,"en",(string)item["audio"]),token);
+            item["seconds"]=EncodeAudio(ffmpeg,speak((string)item["text"]),Path.Combine(tmp,"en",(string)item["audio"]),token);
             ((JArray)en["tracks"]).Add(item);
         }
         WriteJson(Path.Combine(tmp,"it","edition.json"),it);
@@ -242,6 +289,153 @@ static bool PrepareWeb(string root, string day, bool force, Func&lt;string,objec
     } finally {
         if (Directory.Exists(tmp)) Directory.Delete(tmp,true);
     }
+}
+
+const string GitBase = "https://api.github.com/repos/genielabs/radio-vulkan/git/";
+const string PagesBranch = "heads/gh-pages";
+
+static JObject GitRequest(System.Net.Http.HttpClient client, string method, string path, object payload, CancellationToken token)
+{
+    using var req = new System.Net.Http.HttpRequestMessage(new System.Net.Http.HttpMethod(method), path);
+    if (payload != null)
+        req.Content = new System.Net.Http.StringContent(Newtonsoft.Json.JsonConvert.SerializeObject(payload), Encoding.UTF8, "application/json");
+    using var response = client.SendAsync(req,token).GetAwaiter().GetResult();
+    if (!response.IsSuccessStatusCode) {
+        var code = (int)response.StatusCode;
+        var hint = code == 401 ? "Check token and expiration." :
+            code == 403 ? "Check Contents write access, organization approval and API limits." :
+            code == 404 ? "Check repository access and gh-pages." :
+            code == 409 || code == 422 ? "Check branch rules and retry Web.Push against the latest commit." :
+            "Retry Web.Push.";
+        throw new InvalidOperationException("GitHub " + method + " " + path + " (" + code + "). " + hint);
+    }
+    return JObject.Parse(response.Content.ReadAsStringAsync(token).GetAwaiter().GetResult());
+}
+
+static string GitSha(JToken obj)
+{
+    var sha = (string)obj?["sha"];
+    if (!Regex.IsMatch(sha ?? "", @"\A[0-9a-f]{40}\z")) throw new InvalidDataException("Invalid GitHub response.");
+    return sha;
+}
+
+static string BlobId(byte[] data)
+{
+    // Match Git's blob object ID to skip files already present on the branch.
+    using var hash = System.Security.Cryptography.IncrementalHash.CreateHash(System.Security.Cryptography.HashAlgorithmName.SHA1);
+    hash.AppendData(Encoding.ASCII.GetBytes("blob " + data.Length.ToString(CultureInfo.InvariantCulture) + "\0"));
+    hash.AppendData(data);
+    return Convert.ToHexString(hash.GetHashAndReset()).ToLowerInvariant();
+}
+
+static List&lt;string&gt; PublicFiles(string folder, string day)
+{
+    var files = new List&lt;string&gt;();
+    int count = 0;
+    foreach (var lang in new[]{"it","en"}) {
+        string manifest = lang + "/edition.json";
+        var edition = JObject.Parse(File.ReadAllText(Path.Combine(folder,manifest)));
+        if ((string)edition["day"] != day || (string)edition["language"] != lang ||
+            !(edition["tracks"] is JArray tracks) || tracks.Count &lt; 1 || tracks.Count &gt; 8 ||
+            (count != 0 &amp;&amp; tracks.Count != count)) throw new InvalidDataException("Invalid " + manifest);
+        count = tracks.Count;
+        files.Add(manifest);
+        for (int i=0; i&lt;count; ++i) {
+            var n = (i+1).ToString("00",CultureInfo.InvariantCulture);
+            var image = "images/" + n + ".svg";
+            if ((string)tracks[i]["audio"] != n + ".mp3" || (string)tracks[i]["image"] != "../" + image)
+                throw new InvalidDataException("Invalid media references in " + manifest);
+            files.Add(lang + "/" + n + ".mp3");
+            if (lang == "it") files.Add(image);
+        }
+    }
+    foreach (var path in files) {
+        var file = new FileInfo(Path.Combine(folder,path));
+        if (!file.Exists || file.Length == 0 || file.LinkTarget != null)
+            throw new InvalidDataException("Missing or invalid " + path);
+    }
+    return files;
+}
+
+static bool PublishDay(string root, string day, int keep, Func&lt;string,string,object,JObject&gt; request,
+    Action&lt;string&gt; phase, CancellationToken token)
+{
+    if (!IsDay(day) || keep &lt; 1) throw new InvalidDataException("Invalid date or retention.");
+    string folder = Path.Combine(root,"web","editions",day);
+    phase("checking files");
+    var files = PublicFiles(folder,day);
+    phase("reading gh-pages");
+    string head = GitSha(request("GET","ref/" + PagesBranch,null)["object"]);
+    string tree = GitSha(request("GET","commits/" + head,null)["tree"]);
+    // GitHub can return 404 for the canonical empty Git tree on an orphan branch.
+    bool empty = tree == "4b825dc642cb6eb9a060e54bf8d69288fbee4904";
+    var listing = empty ? new JObject { ["truncated"]=false, ["tree"]=new JArray() }
+        : request("GET","trees/" + tree + "?recursive=1",null);
+    if ((bool?)listing["truncated"] != false || !(listing["tree"] is JArray entries))
+        throw new InvalidDataException("Incomplete GitHub tree.");
+    var remote = entries.Where(e =&gt; (string)e["type"]=="blob").ToDictionary(e =&gt; (string)e["path"],e =&gt; GitSha(e));
+    var days = new HashSet&lt;string&gt;{day};
+    var managed = new Dictionary&lt;string,string&gt;();
+    foreach (var path in remote.Keys) {
+        var match = Regex.Match(path,@"\Aeditions/([0-9-]{10})/(?:(?:it|en)/(?:edition\.json|[0-9]{2}\.mp3)|images/[0-9]{2}\.svg)\z");
+        if (!match.Success) continue;
+        var date = match.Groups[1].Value;
+        if (!IsDay(date)) continue;
+        managed[path]=date;
+        if (date != day &amp;&amp; remote.ContainsKey("editions/"+date+"/it/edition.json") &amp;&amp;
+            remote.ContainsKey("editions/"+date+"/en/edition.json")) days.Add(date);
+    }
+    var selected = days.OrderByDescending(d=&gt;d,StringComparer.Ordinal).Take(keep).ToArray();
+    if (!selected.Contains(day)) throw new InvalidOperationException("Date outside the retention window.");
+    var changes = new JArray();
+    void Put(string path, byte[] bytes) {
+        token.ThrowIfCancellationRequested();
+        string id = BlobId(bytes);
+        if (remote.TryGetValue(path,out var current) &amp;&amp; current == id) return;
+        var blob = request("POST","blobs",new {encoding="base64",content=Convert.ToBase64String(bytes)});
+        if (GitSha(blob) != id) throw new InvalidDataException("GitHub blob mismatch for " + path);
+        changes.Add(new JObject { ["path"]=path, ["mode"]="100644", ["type"]="blob", ["sha"]=id });
+    }
+    string prefix = "editions/" + day + "/";
+    for (int i=0;i&lt;files.Count;++i) {
+        phase("upload " + (i+1) + "/" + files.Count);
+        Put(prefix + files[i], File.ReadAllBytes(Path.Combine(folder,files[i])));
+    }
+    foreach (var old in managed) {
+        if (old.Value == day ? !files.Contains(old.Key.Substring(prefix.Length)) :
+            days.Contains(old.Value) &amp;&amp; !selected.Contains(old.Value))
+            changes.Add(new JObject { ["path"]=old.Key, ["mode"]="100644", ["type"]="blob", ["sha"]=JValue.CreateNull() });
+    }
+    var index = new JObject { ["schemaVersion"]=1, ["languages"]=new JArray("it","en"),
+        ["latest"]=selected[0], ["editions"]=new JArray(selected) };
+    phase("publishing index");
+    Put("index.json",Encoding.UTF8.GetBytes(index.ToString(Newtonsoft.Json.Formatting.None)));
+    if (!remote.ContainsKey(".nojekyll")) Put(".nojekyll",Encoding.UTF8.GetBytes("\n"));
+    if (changes.Count==0) return false;
+    var patch = new JObject { ["tree"]=changes };
+    if (!empty) patch["base_tree"]=tree;
+    string nextTree = GitSha(request("POST","trees",patch));
+    string commit = GitSha(request("POST","commits",new {
+        message="Publish Radio Vulkan " + day + " (IT, EN)", tree=nextTree, parents=new[]{head}
+    }));
+    token.ThrowIfCancellationRequested();
+    phase("updating gh-pages");
+    var updated = request("PATCH","refs/"+PagesBranch,new {sha=commit,force=false});
+    if (GitSha(updated["object"]) != commit) throw new InvalidDataException("Could not verify branch update.");
+    return true;
+}
+
+static bool PushWeb(string root, string date, string secret, string retention, Action&lt;string&gt; phase, CancellationToken token)
+{
+    if (!int.TryParse(retention,out int keep) || keep &lt; 1) throw new InvalidDataException("Enter a positive number of editions to publish.");
+    if (!Regex.IsMatch(secret ?? "",@"\A[a-zA-Z0-9_]+\z")) throw new InvalidOperationException("Configure the GitHub token in Web Publisher.");
+    using var client = new System.Net.Http.HttpClient(new System.Net.Http.HttpClientHandler { AllowAutoRedirect=false }) {
+        BaseAddress=new Uri(GitBase), Timeout=TimeSpan.FromSeconds(90)
+    };
+    client.DefaultRequestHeaders.UserAgent.ParseAdd("HomeGenie-RadioVulkan/1.0");
+    client.DefaultRequestHeaders.Accept.ParseAdd("application/vnd.github+json");
+    client.DefaultRequestHeaders.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer",secret);
+    return PublishDay(root,date,keep,(method,path,data)=&gt;GitRequest(client,method,path,data,token),phase,token);
 }
 
 
@@ -412,7 +606,7 @@ static void WriteJson(string path, JObject value)
   <Domain>HomeAutomation.HomeGenie.Automation</Domain>
   <Address>0</Address>
   <Name>Radio Vulkan - Web Publisher</Name>
-  <Description>Prepare Italian and English editions for the Radio Vulkan website. Local output only.</Description>
+  <Description>Prepare bilingual Radio Vulkan editions and publish them to genielabs/radio-vulkan on GitHub Pages.</Description>
   <Group>Multimedia</Group>
   <Features />
   <AutoRestartEnabled>false</AutoRestartEnabled>
