@@ -2,261 +2,207 @@
   "day": "2026-12-19",
   "language": "en",
   "period": "manual",
-  "since": "2026-12-18T01:05:39.8132769+01:00",
+  "since": "2026-12-18T22:35:37.5089638+01:00",
   "tracks": [
     {
-      "title": "War and security",
-      "deck": "Black Sea attacks, UN withdrawal and tensions in Asia",
-      "tab": "World",
-      "text": "Welcome to Radio Vulkan. It’s 19 December 2026, and here are the main stories from the past 24 hours.\n\nShipping routes are at the centre of international tensions. According to Al Jazeera, drones struck three ships near the Romanian port of Sulina on 18 December. One captain is missing. Moscow has also reported a Ukrainian attack on the bridge to Crimea, which temporarily halted rail services. The extent of the damage remains unclear. German minister Wadephul brought together representatives of eight countries to discuss the safety of shipping in the Black Sea and the Straits of Hormuz and Bab el-Mandeb. Today, Tehran is accusing the United States of arming dissidents and says it’s seized nearly five hundred weapons in a month. In Lebanon, the UN Security Council has approved the gradual withdrawal of UNIFIL, allowing some operations to continue beyond the end of its mandate. In Asia, Japan has revised its security strategy, sharply increasing military spending, while Beijing has warned Tokyo over Taiwan. According to ANSA, Trump is threatening to withdraw troops from South Korea unless Seoul resolves the trade deficit with the US. He’s also announced a meeting with Kim Jong Un in 2027.",
+      "title": "Gaza: freezing conditions and tensions over the truce",
+      "deck": "More than a million Palestinians living in tents in the pouring rain",
+      "tab": "Middle East",
+      "text": "Good evening and welcome to Radio Vulkan. It’s Saturday 19 December 2026, and here’s the news from the past 24 hours.\n\nThree babies have died from the cold in the Gaza Strip since November, according to reports from the ANSA news agency. The latest died yesterday, aged just 33 days. Weeks of rain have caused flooding, and displaced families are facing a growing risk of disease. More than a million Palestinians are living in tents. Meanwhile, Al Jazeera reports that a 15-year-old girl and her mother were killed in an Israeli strike on their home. On the future of the truce, Israeli Prime Minister Gadi Eisenkot said yesterday that troops would remain in the Gaza Strip for a long time. Today, a senior Hamas official accused him of ignoring the commitments made under the October 2025 ceasefire. In the occupied West Bank, Israel has launched a major military operation, closing more than 50 checkpoints. And Syria and Nepal are calling for an independent United Nations investigation into the Israeli strike that killed four Nepalese peacekeepers on Wednesday.",
       "sources": [
         {
-          "source": "www.aljazeera.com",
-          "title": "Drones hit three ships off Romania, leaving one captain missing",
-          "date": "2026-12-18",
-          "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
-        },
-        {
-          "source": "feeds.bbci.co.uk",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "date": "2026-12-18",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "rss.dw.com",
-          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-          "date": "2026-12-18",
-          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "source": "www.aljazeera.com",
-          "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+          "source": "www.ansa.it",
+          "title": "Media, tre i neonati morti di freddo a Gaza da novembre",
           "date": "2026-12-19",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss"
-        },
-        {
-          "source": "feeds.bbci.co.uk",
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "date": "2026-12-18",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "www.aljazeera.com",
-          "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-          "date": "2026-12-18",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss"
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_c83cdee3-a59b-4cbb-ab78-c3730cdfab38.html"
         },
         {
           "source": "www.france24.com",
-          "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-          "date": "2026-12-18",
-          "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+          "title": "War in Gaza: Displaced families face flooding and risk of disease",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza"
         },
         {
-          "source": "rss.dw.com",
-          "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-          "date": "2026-12-18",
-          "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
+          "source": "www.aljazeera.com",
+          "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+          "date": "2026-12-19",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
         },
         {
-          "source": "www.ansa.it",
-          "title": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
-          "date": "2026-12-18",
-          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html"
+          "source": "www.france24.com",
+          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
         },
         {
-          "source": "www.ansa.it",
-          "title": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'",
-          "date": "2026-12-18",
-          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_d5ec16f3-408f-4a66-9e98-20ac4cda2d99.html"
+          "source": "www.france24.com",
+          "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Israel imposes sweeping movement restrictions across West Bank",
+          "date": "2026-12-19",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers"
         }
       ],
       "image": "../images/01.svg",
       "audio": "01.mp3",
-      "seconds": 65.02009070294784
+      "seconds": 57.67410430839002
     },
     {
-      "title": "Migrants and humanitarian crises",
-      "deck": "Lampedusa, Afghanistan and communities affected by climate change",
-      "tab": "Crises",
-      "text": "Eight women and seven children died off Lampedusa on 18 December when an inflatable boat struck rocks and capsized. Thirty-two people were rescued, and others are still missing. Save the Children says the boat went down just metres from safety, on International Migrants Day. Cardinal Zuppi is urging people not to become numb to such loss of life. On the same day, the head of the International Organization for Migration spoke out against growing hostility and increasingly restrictive policies around the world. In Afghanistan, UNICEF warns that funding cuts are forcing health centres to close and putting more children at risk, after a million treatments for acute malnutrition were given in 2026. In Gaza, José Andrés, founder of World Central Kitchen, warns that rebuilding can’t wait. On climate-related news, the Guardian reports that a landslide in Peru has killed 21 people and flooding in Paraguay has displaced more than thirty thousand households. In Windhoek, Namibia, preparations are under way for tighter restrictions on water use.",
+      "title": "Three ships hit in the Black Sea",
+      "deck": "Bucharest blames Moscow as Costa condemns drone attacks",
+      "tab": "Eastern Europe",
+      "text": "Romania has accused Russia of carrying out drone attacks on three merchant ships in Romanian waters in the Black Sea yesterday. European Council President António Costa condemned the attacks today, describing them as a serious threat to the safety of shipping. The defence ministry in Bucharest also announced that a Romanian F-16 fighter jet had shot down a drone over the Black Sea. Moscow, for its part, reports a Ukrainian attack on the bridge linking Russia to Crimea. Rail traffic was temporarily suspended, but the extent of the damage is still unclear. Meanwhile, in Kyiv, the Ukrainian security services have accused a 66-year-old man, who was born in Russia and fled to Belarus, of organising the car bombing that killed a general and three other people earlier this month. Investigators believe the man brought the vehicle into Ukraine on instructions from Russia. The authorities have not released his name.",
       "sources": [
         {
           "source": "feeds.bbci.co.uk",
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "date": "2026-12-18",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "date": "2026-12-19",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "www.france24.com",
-          "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
-          "date": "2026-12-18",
-          "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa"
+          "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
         },
         {
           "source": "www.ansa.it",
-          "title": "Zuppi, 'a Lampedusa una strage che si ripete, non possiamo abituarci'",
-          "date": "2026-12-18",
-          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/zuppi-a-lampedusa-una-strage-che-si-ripete-non-possiamo-abituarci_06f082c6-7f12-4629-a5bc-78704ac2bfd2.html"
+          "title": "Media, F-16 romeno abbatte un drone sul Mar Nero",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html"
         },
         {
-          "source": "news.un.org",
-          "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-          "date": "2026-12-18",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025"
+          "source": "feeds.bbci.co.uk",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "date": "2026-12-19",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "news.un.org",
-          "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-          "date": "2026-12-18",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
-        },
-        {
-          "source": "feeds.npr.org",
-          "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-          "date": "2026-12-18",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account"
+          "source": "feeds.bbci.co.uk",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "date": "2026-12-19",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "www.theguardian.com",
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "date": "2026-12-18",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
-        },
-        {
-          "source": "www.france24.com",
-          "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-          "date": "2026-12-18",
-          "url": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing"
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "date": "2026-12-19",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
         }
       ],
       "image": "../images/02.svg",
       "audio": "02.mp3",
-      "seconds": 57.68943310657596
+      "seconds": 47.88938775510204
     },
     {
-      "title": "The US, justice and Cuba",
-      "deck": "Epstein files, Mangione’s sentence and new sanctions",
-      "tab": "Americas",
-      "text": "In the United States, the new law on transparency over the Epstein files has come into force after Congress overrode Trump’s veto on Thursday 17 December, with votes from both Democrats and Republicans. The president says he has nothing to hide. In the courts, Luigi Mangione was sentenced on 18 December. According to a detailed report in the Guardian, he was given 35 years and five months in prison for the killing of UnitedHealthcare chief executive Brian Thompson in 2024. Mangione apologised in court and rejected the idea that he was a hero. Today, the BBC also reports that soldier Gannon Ken Van Dyke has been found guilty of wire fraud in connection with a four-hundred-thousand-dollar bet on Maduro’s removal from office, but was acquitted of four other charges. Meanwhile, Washington has imposed new sanctions on Cuba, targeting eleven organisations and five individuals. Cuba’s economy minister, Alonso, has announced a 12 per cent fall in GDP in 2026. He describes it as a crisis unlike anything the country has seen since 1993.",
+      "title": "Sudan: millions at risk of hunger",
+      "deck": "War and drought deepen the crisis as Nigeria is plunged into darkness again",
+      "tab": "Humanitarian crises",
+      "text": "In Sudan, war and drought are pushing millions of people towards famine. According to Deutsche Welle, Sudan is still facing the world’s worst humanitarian crisis. A peace deal still appears a long way off, as foreign powers continue to back one side or the other in the conflict. In West Africa, thousands of Mahamid Arabs expelled en masse from Niger have had to seek refuge in Chad and Nigeria. Questions about their nationality and safety remain unresolved. Meanwhile, in Nigeria, the national electricity grid has collapsed for the second time in just 48 hours, leaving much of the country without power, France 24 reports. Thousands of Somali refugees in the United States are now at risk of deportation. Yesterday, the State Department announced that the measure could apply to those who have not been granted permanent residency. Secretary of State Marco Rubio considers them a potential threat to national security. The authorities can now begin deportation proceedings.",
       "sources": [
         {
           "source": "www.france24.com",
-          "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-          "date": "2026-12-18",
-          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
+          "title": "Nigeria faces widespread electricity outage",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
         },
         {
           "source": "rss.dw.com",
-          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-          "date": "2026-12-18",
-          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
+          "title": "Sudan war still world's largest humanitarian crisis",
+          "date": "2026-12-19",
+          "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+          "date": "2026-12-19",
+          "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
         },
         {
           "source": "www.france24.com",
-          "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-          "date": "2026-12-18",
-          "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto"
-        },
-        {
-          "source": "www.theguardian.com",
-          "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-          "date": "2026-12-18",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
-        },
-        {
-          "source": "www.ansa.it",
-          "title": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
-          "date": "2026-12-18",
-          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_30526a21-00dc-4f96-89a6-950ab4bb9e1f.html"
+          "title": "US says Somali refugees without permanent residence can be deported",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
         },
         {
           "source": "feeds.bbci.co.uk",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "title": "US says thousands of Somali refugees could be deported",
           "date": "2026-12-19",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "www.ansa.it",
-          "title": "Cuba, 'il Pil crollerà del 12% nel 2026'",
-          "date": "2026-12-18",
-          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/cuba-il-pil-crollera-del-12-nel-2026_a6e5cdcc-f1f9-437c-9647-8cc3b7a7ff31.html"
-        },
-        {
-          "source": "www.aljazeera.com",
-          "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-          "date": "2026-12-18",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
-        },
-        {
-          "source": "www.ansa.it",
-          "title": "Gli Usa impongono nuove sanzioni a Cuba",
-          "date": "2026-12-18",
-          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/gli-usa-impongono-nuove-sanzioni-a-cuba_dea2b491-a2e5-4a61-ac8b-7686686494ce.html"
+          "source": "www.theguardian.com",
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+          "date": "2026-12-19",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
         }
       ],
       "image": "../images/03.svg",
       "audio": "03.mp3",
-      "seconds": 60.555419501133784
+      "seconds": 50.948526077097505
     },
     {
-      "title": "Europe and global institutions",
-      "deck": "France’s budget, European reforms and the future of the United Nations",
-      "tab": "Politics",
-      "text": "In France, Sébastien Lecornu’s government survived the final four motions of no confidence on 18 December, paving the way for the 2027 budget to be adopted. In the UK, Prime Minister Andy Burnham is proposing to replace the unelected House of Lords with an elected Senate of the Nations and Regions. In Germany, twelve of the sixteen federal states back setting up a commission to assess whether the constitution allows the AfD to be banned. According to ANSA, minister Dobrindt opposes setting up the working group. Turning to the United Nations, António Guterres has presented the final progress report on UN80 and called for reforms to continue. He says he’s deeply concerned about the state of the world but remains confident in multilateralism. With two weeks to go until his term ends, Deutsche Welle reports that the Security Council has yet to agree on a successor. Finally, in Nairobi, the Internet Governance Forum has ended with a call for artificial intelligence that’s inclusive, responsible and puts people first, while billions of people remain offline.\n\nThat’s all from Radio Vulkan. Thanks for listening. Goodbye, and have a good day.",
+      "title": "Budget: changes to the Superbonus scheme",
+      "deck": "Original deadlines to stay in place. Venice entry fee could rise to €20",
+      "tab": "Economy",
+      "text": "The original deadlines for Superbonus tax credits will stay in place. During its scrutiny of the budget, the committee approved a move to scrap the arrangement for spreading the credits over ten years, ANSA reports. Another change concerns Venice, where the city’s entry fee could rise to as much as €20, with additional services provided free of charge. The aim is to spread visitor numbers more evenly. For families, pre-filled tax returns will now include school expenses reported by local councils, from school meals and transport to before- and after-school care. On funding for the bridge across the Strait of Messina, sources at the infrastructure ministry have made it clear that the cost remains unchanged. It’s the timetable for releasing funds already earmarked for the project that’s changing. Meanwhile, in France, 73,000 people have taken to the streets to protest against the high cost of living, according to France 24. The authorities deployed 70,000 police officers and banned demonstrations in several cities, including a march in Paris. Police used tear gas to disperse groups of protesters.\n\nThat’s all for this bulletin. Thank you for joining us on Radio Vulkan. We wish you a pleasant evening and a peaceful weekend.",
       "sources": [
         {
-          "source": "www.france24.com",
-          "title": "French government passes 2027 budget after surviving all no-confidence votes",
-          "date": "2026-12-18",
-          "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
-        },
-        {
-          "source": "feeds.npr.org",
-          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-          "date": "2026-12-18",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
-        },
-        {
-          "source": "feeds.bbci.co.uk",
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "date": "2026-12-18",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+          "source": "www.ansa.it",
+          "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_2cfe8979-071d-4449-820a-f941a552e98a.html"
         },
         {
           "source": "www.ansa.it",
-          "title": "Media, 'il ministro tedesco vuole bloccare sul nascere la Commissione sull'Afd'",
-          "date": "2026-12-18",
-          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/media-il-ministro-tedesco-vuole-bloccare-sul-nascere-la-commissione-sullafd_19ac733c-1036-4daa-9f67-76e703d71c1c.html"
+          "title": "Manovra, il ticket per entrare a Venezia potrà salire fino a 20 euro",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_aaffe444-67aa-46f6-ae1a-676db19cac04.html"
         },
         {
-          "source": "news.un.org",
-          "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-          "date": "2026-12-18",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
+          "source": "www.ansa.it",
+          "title": "Le spese per la scuola nella precompilata, dai Comuni i dati",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/le-spese-per-la-scuola-nella-precompilata-dai-comuni-i-dati_96dc092e-45ca-48e0-b557-a16d6a7ddec0.html"
         },
         {
-          "source": "feeds.npr.org",
-          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-          "date": "2026-12-18",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+          "source": "www.ansa.it",
+          "title": "Fonti Mit, costo Ponte Stretto non cambia, fondi già previsti rimodulati",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_fc60f265-5916-4784-95a7-8ad044723f47.html"
         },
         {
-          "source": "rss.dw.com",
-          "title": "Why UN's search for a new leader has proven to be so difficult",
-          "date": "2026-12-18",
-          "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf"
+          "source": "www.france24.com",
+          "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
         },
         {
-          "source": "news.un.org",
-          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-          "date": "2026-12-18",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
+          "source": "www.france24.com",
+          "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Police and courts crack down on France’s pre-Christmas protests",
+          "date": "2026-12-19",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
         }
       ],
       "image": "../images/04.svg",
       "audio": "04.mp3",
-      "seconds": 61.124807256235826
+      "seconds": 65.79233560090702
     }
   ]
 }
