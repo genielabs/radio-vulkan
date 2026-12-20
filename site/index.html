@@ -99,7 +99,7 @@ h1{font-size:clamp(36px,11vw,68px)}
 <p id="action-note" role="status"></p>
 <input id="station-url" aria-label="Radio Vulkan link" readonly hidden>
 <article>
-<div><h2>Choose your edition</h2><p>Pick a date and language above. Play the full briefing or jump to a chapter. Use the text button to read along.</p></div>
+<div><h2>Choose your edition</h2><p>Pick a date and language above, or choose <a href="?edition=about">About Radio Vulkan</a> to hear how it works. Play the full briefing or jump to a chapter. Use the text button to read along.</p></div>
 <div><h2>Behind the broadcast</h2><p><a href="https://homegenie.it/">HomeGenie</a> collects news feeds, uses AI to write and translate the briefing, then turns it into speech. AI can make mistakes. Check important details with the original sources.</p></div>
 </article>
 <details id="embed"><summary>Embed Radio Vulkan on your site</summary>
@@ -115,9 +115,16 @@ h1{font-size:clamp(36px,11vw,68px)}
 const $=id=>document.getElementById(id);
 const station=document.querySelector('link[rel="canonical"]').href;
 const shareData={title:'Radio Vulkan',text:'Listen to Radio Vulkan in English or Italian.',url:station};
-const message=encodeURIComponent(shareData.text+' '+station);
-$('whatsapp').href='https://wa.me/?text='+message;
-$('mail').href='mailto:?subject=Radio%20Vulkan&body='+message;
+function updateShare(about){
+  shareData.url=station+(about?'?edition=about':'');
+  shareData.text=about?'Discover how Radio Vulkan works.':'Listen to Radio Vulkan in English or Italian.';
+  const message=encodeURIComponent(shareData.text+' '+shareData.url);
+  $('whatsapp').href='https://wa.me/?text='+message;
+  $('mail').href='mailto:?subject=Radio%20Vulkan&body='+message;
+  $('station-url').value=shareData.url;
+}
+const intro=new URLSearchParams(location.search).get('edition')==='about';
+updateShare(intro);
 const resetActions=()=>{
   $('action-note').textContent='';
   $('station-url').hidden=true;
@@ -144,11 +151,11 @@ $('share').onclick=async()=>{
 $('copy-link').onclick=async()=>{
   resetActions();
   try{
-    await navigator.clipboard.writeText(station);
+    await navigator.clipboard.writeText(shareData.url);
     $('action-note').textContent='Link copied!';
   }catch{
     const field=$('station-url');
-    field.value=station;
+    field.value=shareData.url;
     field.hidden=false;
     field.select();
     $('action-note').textContent='Copy the selected link.';
@@ -194,6 +201,15 @@ $('save').onclick=async()=>{
 const player=document.querySelector('multimedia-radio-vulkan');
 const code=document.querySelector('code');
 code.textContent=[$('zuix'),player,$('module')].map(e=>e.outerHTML.replace(/ id="(zuix|module)"/,'')).join('\n');
+if(intro)player.setAttribute(':edition',"'about'");
+player.addEventListener('radio-edition',event=>{
+  const about=event.detail.day==='about';
+  updateShare(about);
+  const url=new URL(location.href);
+  if(about)url.searchParams.set('edition','about');
+  else if(url.searchParams.get('edition')==='about')url.searchParams.delete('edition');
+  if(url.href!==location.href)history.replaceState(history.state,'',url);
+});
 $('copy').onclick=async()=>{
   try{await navigator.clipboard.writeText(code.textContent);$('copy').textContent='Copied!'}
   catch{window.getSelection().selectAllChildren(code);$('copy').textContent='Copy the selected HTML'}
