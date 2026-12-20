@@ -3,7 +3,8 @@
   <ScriptSetup>Program.Setup(() =&gt;
 {
     Program.AddOption("Voice", "en_GB-alba-medium", "English voice (Piper model)", "text")
-        .AddOption("GitHubToken", "", "GitHub token (genielabs/radio-vulkan)", "password")
+        .AddOption("GitHubRepository", "genielabs/radio-vulkan", "GitHub repository (owner/repo)", "text")
+        .AddOption("GitHubToken", "", "GitHub token", "password")
         .AddOption("Keep", "7", "Editions to keep on GitHub Pages", "text")
         .AddOption("AutoPublish", "off", "Publish new editions automatically", "select:Off=off,On=on");
     Program.Implements("@Multimedia:NewsWebPublisher", WebService, new { version = 1 });
@@ -61,7 +62,8 @@ object QueueWeb(string date, bool force, bool pushOnly = false, bool automatic =
                 }
                 if (pushOnly || (automatic &amp;&amp; Program.Option("AutoPublish").Value == "on")) {
                     Report("running","publishing");
-                    bool published = PushWeb(root,date,Program.Option("GitHubToken").Value?.Trim(),
+                    bool published = PushWeb(root,date,Program.Option("GitHubRepository").Value,
+                        Program.Option("GitHubToken").Value?.Trim(),
                         Program.Option("Keep").Value,phase =&gt; Report("running",phase),token);
                     Report(published ? "completed" : "unchanged","published");
                 } else Report(changed ? "completed" : "unchanged","staged");
@@ -291,7 +293,13 @@ static bool PrepareWeb(string root, string day, bool force, Func&lt;string,objec
     }
 }
 
-const string GitBase = "https://api.github.com/repos/genielabs/radio-vulkan/git/";
+static Uri GitBase(string repository)
+{
+    var name = repository?.Trim();
+    if (!Regex.IsMatch(name ?? "", @"\A[A-Za-z0-9][A-Za-z0-9-]*/(?!\.{1,2}\z)[A-Za-z0-9_.-]+\z"))
+        throw new InvalidOperationException("Set GitHub repository to owner/repo in Web Publisher.");
+    return new Uri("https://api.github.com/repos/" + name + "/git/");
+}
 const string PagesBranch = "heads/gh-pages";
 
 static JObject GitRequest(System.Net.Http.HttpClient client, string method, string path, object payload, CancellationToken token)
@@ -425,12 +433,12 @@ static bool PublishDay(string root, string day, int keep, Func&lt;string,string,
     return true;
 }
 
-static bool PushWeb(string root, string date, string secret, string retention, Action&lt;string&gt; phase, CancellationToken token)
+static bool PushWeb(string root, string date, string repository, string secret, string retention, Action&lt;string&gt; phase, CancellationToken token)
 {
     if (!int.TryParse(retention,out int keep) || keep &lt; 1) throw new InvalidDataException("Enter a positive number of editions to publish.");
     if (!Regex.IsMatch(secret ?? "",@"\A[a-zA-Z0-9_]+\z")) throw new InvalidOperationException("Configure the GitHub token in Web Publisher.");
     using var client = new System.Net.Http.HttpClient(new System.Net.Http.HttpClientHandler { AllowAutoRedirect=false }) {
-        BaseAddress=new Uri(GitBase), Timeout=TimeSpan.FromSeconds(90)
+        BaseAddress=GitBase(repository), Timeout=TimeSpan.FromSeconds(90)
     };
     client.DefaultRequestHeaders.UserAgent.ParseAdd("HomeGenie-RadioVulkan/1.0");
     client.DefaultRequestHeaders.Accept.ParseAdd("application/vnd.github+json");
@@ -606,7 +614,7 @@ static void WriteJson(string path, JObject value)
   <Domain>HomeAutomation.HomeGenie.Automation</Domain>
   <Address>0</Address>
   <Name>Radio Vulkan - Web Publisher</Name>
-  <Description>Prepare bilingual Radio Vulkan editions and publish them to genielabs/radio-vulkan on GitHub Pages.</Description>
+  <Description>Prepare bilingual Radio Vulkan editions and publish them to GitHub Pages.</Description>
   <Group>Multimedia</Group>
   <Features />
   <AutoRestartEnabled>false</AutoRestartEnabled>

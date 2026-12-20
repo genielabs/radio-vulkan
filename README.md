@@ -14,9 +14,9 @@ The publisher reads News.Edition, News.Audio and News.Image through HomeGenie. I
 
 ## Publish to GitHub Pages
 
-Use the orphan branch `gh-pages` of `genielabs/radio-vulkan` as the Pages source, with the site root at `/`. Keep the initial empty commit. The program writes to that branch only.
+Use the orphan branch `gh-pages` of the destination repository as the Pages source, with the site root at `/`. Keep the initial empty commit. The program writes to that branch only.
 
-1. Create a fine-grained GitHub token for this repository only. Grant **Contents → Read and write**. Obtain organization approval if required.
+1. Set **GitHub repository** to `owner/repo` (default `genielabs/radio-vulkan`). Both manual and automatic publishing use this destination. Create a fine-grained GitHub token for this repository only. Grant **Contents → Read and write**. Obtain organization approval if required.
 2. Enter the token in the Web Publisher password field in HomeGenie. Keep credentials out of the HGX, repository and API URLs.
 3. Leave **Publish new editions automatically** off for the first run. Prepare a date locally and review the result. Run `Web.Push/YYYY-MM-DD` once ready to publish. Verify `index.json` on Pages after deployment.
 4. Switch automatic publishing on to publish on new News Publisher events. Web.Prepare and Web.Rebuild always remain local. If publishing fails after staging, use Web.Push to retry without generating audio or translating again.
