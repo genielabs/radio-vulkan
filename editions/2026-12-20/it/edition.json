@@ -1,0 +1,202 @@
+{
+  "day": "2026-12-20",
+  "language": "it",
+  "period": "daily",
+  "since": "2026-12-19T06:00:00.8392238+01:00",
+  "tracks": [
+    {
+      "title": "Israele, scontri a Tel Aviv",
+      "deck": "Arrestati 45 manifestanti. Eisenkot conferma la presenza a Gaza",
+      "tab": "Medio Oriente",
+      "text": "Buongiorno e benvenuti a Radio Vulkan. È domenica 20 dicembre 2026. Ecco le notizie delle ultime ventiquattr’ore.\n\nA Tel Aviv è salito a 45 il numero dei manifestanti arrestati e a 43 quello degli agenti feriti negli scontri di sabato. Secondo l’ANSA, l’autostrada Ayalon è stata riaperta dopo sei ore di chiusura. Migliaia di persone hanno partecipato alla più grande protesta contro il governo di Gadi Eisenkot dal suo insediamento, all’inizio del mese. L’ex premier Benjamin Netanyahu ha invitato i sostenitori a contrastare il nuovo governo ovunque. Alcuni manifestanti hanno lanciato pietre contro gli agenti e acceso falò. Eisenkot ha rivolto un appello alla calma. Quanto a Gaza, il premier ha dichiarato che le forze israeliane resteranno nella Striscia ancora a lungo. Un alto esponente di Hamas lo ha accusato di ignorare il cessate il fuoco. Intanto, dopo settimane di piogge intense, le inondazioni espongono al rischio di malattie oltre un milione di palestinesi che vivono nelle tende. Secondo i media citati ieri dall’ANSA, da novembre tre neonati sono morti di freddo. L’ultimo aveva appena 33 giorni.",
+      "sources": [
+        {
+          "source": "www.ansa.it",
+          "title": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+          "date": "2026-12-20",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Police officers injured as Israel anti-government protests turn violent",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Thousands join Israel’s biggest protest yet against new government",
+          "date": "2026-12-20",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+          "date": "2026-12-19",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "War in Gaza: Displaced families face flooding and risk of disease",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Media, tre i neonati morti di freddo a Gaza da novembre",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_c83cdee3-a59b-4cbb-ab78-c3730cdfab38.html"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 57.39523809523809
+    },
+    {
+      "title": "Serbia, indagini sull’esplosione",
+      "deck": "Belgrado chiede aiuto internazionale. Tensioni sul Mar Nero",
+      "tab": "Europa",
+      "text": "La Serbia chiede aiuto alla comunità internazionale per indagare sull’esplosione che ha ucciso sedici persone in una fabbrica. Belgrado ha precisato oggi di non escludere alcuna ipotesi. Ieri il New York Times aveva riferito che, secondo l’intelligence americana, dietro l’esplosione ci sarebbe il Gru, il servizio di spionaggio militare russo. Sul Mar Nero, la Romania ha accusato la Russia di aver attaccato tre navi da carico nelle acque romene. Il ministero della Difesa di Bucarest ha anche reso noto che un caccia F-16 romeno ha abbattuto un drone sul mare. Mosca, dal canto suo, ha denunciato un attacco ucraino al ponte che collega la Russia alla Crimea. Il traffico ferroviario è stato sospeso temporaneamente e l’entità dei danni resta incerta. A Kiev, intanto, i servizi di sicurezza ucraini hanno incriminato un uomo di 66 anni per aver organizzato l’attentato con un’autobomba che all’inizio del mese ha ucciso un alto comandante militare e altre tre persone. Il sospettato è fuggito in Bielorussia.",
+      "sources": [
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_e7df3b1a-56cb-4aa6-b70d-3ca8529303d7.html"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "date": "2026-12-19",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Media, F-16 romeno abbatte un drone sul Mar Nero",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "date": "2026-12-19",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "date": "2026-12-19",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "date": "2026-12-19",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 50.459274376417234
+    },
+    {
+      "title": "Sudan, milioni a rischio fame",
+      "deck": "Guerra e siccità aggravano la crisi. Nuovo blackout in Nigeria",
+      "tab": "Africa",
+      "text": "In Sudan, la guerra e la siccità aggravano la crisi alimentare e milioni di persone rischiano la carestia. Secondo il quadro tracciato ieri da Deutsche Welle, quella sudanese resta la più grave crisi umanitaria al mondo. Un accordo di pace appare ancora lontano, mentre il sostegno di potenze straniere all’una o all’altra parte alimenta il conflitto. Nell’Africa occidentale, migliaia di persone hanno dovuto cercare riparo tra il Ciad e la Nigeria dopo l’espulsione in massa degli arabi Mahamid dal Niger. Per queste comunità nomadi restano aperte le questioni della sicurezza e del riconoscimento della loro identità. La Nigeria deve intanto fare i conti con un nuovo blackout. France 24 ha riferito ieri che, per la seconda volta in appena quarantotto ore, la rete elettrica nazionale è collassata, lasciando al buio gran parte del Paese. Le interruzioni della fornitura di elettricità colpiscono il Paese più popoloso dell’Africa, che è anche il maggiore produttore di petrolio del continente.",
+      "sources": [
+        {
+          "source": "rss.dw.com",
+          "title": "Sudan war still world's largest humanitarian crisis",
+          "date": "2026-12-19",
+          "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Nigeria faces widespread electricity outage",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+          "date": "2026-12-19",
+          "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Why has Nigeria’s national power grid crashed again?",
+          "date": "2026-12-19",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 48.677233560090706
+    },
+    {
+      "title": "Manovra, novità sul Superbonus",
+      "deck": "Restano le scadenze originarie. In Francia proteste sul carovita",
+      "tab": "Economia",
+      "text": "In Italia, novità per chi ha crediti legati al Superbonus. Ieri, durante l’esame della manovra, la commissione ha approvato lo stop alla ripartizione dei crediti in dieci anni. Come riferisce l’ANSA, restano quindi le scadenze originarie. In Francia, dopo settimane di mobilitazioni contro il caro vita, sabato sono scese in piazza 73 mila persone in tutto il Paese, secondo France 24. Le autorità hanno schierato circa 70 mila agenti e vietato manifestazioni in diverse città, compreso il corteo previsto a Parigi. La polizia ha controllato i bagagli nelle stazioni e usato gas lacrimogeni per disperdere gruppi di dimostranti. E per chi si prepara a viaggiare a Natale, negli Stati Uniti è scattata l’allerta per una tempesta. Neve, vento e forti temporali potrebbero rallentare gli spostamenti di milioni di persone. In Australia, invece, Qantas sta cancellando alcuni voli delle feste per la vertenza dei piloti regionali sulle retribuzioni e sulle condizioni di lavoro.\n\nGrazie per essere stati con noi. Da Radio Vulkan un caro saluto e l’augurio di una serena domenica.",
+      "sources": [
+        {
+          "source": "www.ansa.it",
+          "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+          "date": "2026-12-19",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_2cfe8979-071d-4449-820a-f941a552e98a.html"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
+          "date": "2026-12-19",
+          "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Police and courts crack down on France’s pre-Christmas protests",
+          "date": "2026-12-19",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+          "date": "2026-12-20",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi_cab3f799-46eb-4d1e-acb7-2322d51142bf.html"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+          "date": "2026-12-20",
+          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 54.944263038548755
+    }
+  ]
+}
