@@ -1,0 +1,81 @@
+name: Sync Radio Vulkan site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/sync-site.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: radio-vulkan-site
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+      - name: Sync site files to gh-pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          site=$(git rev-parse HEAD:site)
+          git cat-file -e "$site:index.html"
+          for path in editions index.json CNAME .nojekyll .github .idea .gitignore .site-files; do
+            if git cat-file -e "$site:$path" 2>/dev/null; then
+              echo "::error::Reserved path in site/ ($path)"
+              exit 1
+            fi
+          done
+
+          # Work in the Git index only. Never check out daily audio files.
+          for attempt in 1 2 3; do
+            git fetch --depth=1 --filter=blob:none origin refs/heads/gh-pages
+            base=$(git rev-parse FETCH_HEAD)
+            git read-tree "$base"
+            if git cat-file -e "$base:.site-files" 2>/dev/null; then
+              git show "$base:.site-files" | git update-index -z --force-remove --stdin
+            fi
+            git ls-tree -rz "$site" | git update-index -z --index-info
+            list=$(git ls-tree -rz --name-only "$site" | git hash-object -w --stdin)
+            git update-index --add --cacheinfo "100644,$list,.site-files"
+
+            git ls-files -z -- .idea | git update-index -z --force-remove --stdin
+            if git cat-file -e "$base:.gitignore" 2>/dev/null; then
+              git show "$base:.gitignore" | awk '1' > .gitignore
+            else
+              : > .gitignore
+            fi
+            grep -Fxq '.idea/' .gitignore || printf '.idea/\n' >> .gitignore
+            git add -f .gitignore
+
+            tree=$(git write-tree)
+            git diff --quiet "$base" "$tree" -- editions index.json .nojekyll CNAME
+            if [[ "$tree" == "$(git rev-parse "$base^{tree}")" ]]; then
+              echo "Site already up to date"
+              exit 0
+            fi
+            commit=$(git commit-tree "$tree" -p "$base" -m "Sync Radio Vulkan site from $(git rev-parse --short HEAD)")
+            if git push origin "$commit:refs/heads/gh-pages"; then exit 0; fi
+            echo "Push failed, checking for a concurrent publication (attempt $attempt)"
+          done
+          exit 1
+
+      # A push with GITHUB_TOKEN does not trigger a branch-based Pages build.
+      - name: Request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+

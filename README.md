@@ -29,20 +29,15 @@ The program uploads changed blobs, builds a tree and creates one commit, then up
 
 [Listen to Radio Vulkan](https://genielabs.github.io/radio-vulkan/) or [copy the player HTML](https://genielabs.github.io/radio-vulkan/#embed). The standalone page uses the same remote widget as homegenie.it. It reads the live index from GitHub Pages.
 
-The page source is `site/index.html` on `main`. After committing the source, start with a clean working tree. Update the publication branch before copying the page because the automation may have published new editions.
+Edit the website in `site/` on `main`. Pushing changes there or to the workflow runs **Sync Radio Vulkan site**.
+To retry manually, use **Actions → Sync Radio Vulkan site → Run workflow** on `main`.
+Keep Pages configured to deploy from the root of `gh-pages`. The workflow uses the built-in GitHub token
+with Contents and Pages write permissions and requests a Pages build after syncing.
 
-```sh
-git fetch origin
-git switch gh-pages
-git merge --ff-only origin/gh-pages
-git show main:site/index.html > index.html
-git add index.html
-git commit -m "Publish Radio Vulkan listening page and embed guide" -- index.html
-git push origin gh-pages
-git switch main
-```
-
-If the push is rejected because a new edition arrived, rebase the page commit on the latest remote branch before retrying. Never force the publication branch.
+The workflow publishes the contents of `site/` at the branch root. It records managed paths in `.site-files`
+so deleting a site asset also removes its published copy. Leave `index.json` and `editions/` to the news publisher.
+If a new edition arrives during a push, the workflow retries on the latest revision without force-pushing.
+Rider settings in `.idea/` stay local on both branches.
 
 ## Manual operations
 
