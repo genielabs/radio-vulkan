@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radio Vulkan · Daily news in English and Italian</title>
 <meta name="description" content="Listen to Radio Vulkan, an AI-generated news briefing in four chapters, in English and Italian. Powered by HomeGenie.">
+<link rel="canonical" href="https://genielabs.github.io/radio-vulkan/">
+<meta name="theme-color" content="#060c18">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radio Vulkan">
+<meta property="og:title" content="Radio Vulkan · Daily news in English and Italian">
+<meta property="og:description" content="Listen to the latest AI-generated news briefing in four chapters. Produced by HomeGenie.">
+<meta property="og:url" content="https://genielabs.github.io/radio-vulkan/">
+<meta property="og:image" content="https://genielabs.github.io/radio-vulkan/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Radio Vulkan — a turquoise volcano beneath a coral sun.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--a:#62f5e6;--ink:#f3f6ff;--muted:#a9bbd1;--line:#25354c}
@@ -44,6 +59,17 @@ article{grid-template-columns:1fr;gap:18px;margin:24px 6px}
 nav svg{width:28px}nav,footer{gap:6px;flex-wrap:wrap}
 h1{font-size:clamp(36px,11vw,68px)}
 }
+.actions{display:flex;justify-content:center;gap:12px;margin:18px 0 0}
+.actions button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;background:#0e1c2f;color:var(--ink);border:1px solid #30445c;border-radius:24px}
+.actions svg{width:18px;height:18px;stroke:var(--a);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.actions button:hover,.actions button[aria-expanded=true]{border-color:var(--a);background:#12303e}
+.actions [hidden]{display:none}
+#action-note:not(:empty),.hint{margin:12px auto;text-align:center;color:var(--muted);font-size:15px}
+.hint a{display:inline-block;padding:8px 14px;color:var(--a)}
+#station-url{width:min(100%,400px);display:block;margin:12px auto;padding:10px;background:#102239;border:1px solid var(--a);border-radius:8px;font-size:16px}
+#station-url[hidden]{display:none}
+@media(max-width:420px){.actions{gap:6px}.actions button{padding:9px 10px;gap:5px;font-size:13px}}
+@media(max-width:340px){.actions button{padding:8px}.actions svg{width:15px}}
 </style>
 </head>
 <body>
@@ -60,6 +86,18 @@ h1{font-size:clamp(36px,11vw,68px)}
 <multimedia-radio-vulkan :source="'https://genielabs.github.io/radio-vulkan/'"></multimedia-radio-vulkan>
 <p id="fallback" hidden>Player unavailable. <a href="https://genielabs.github.io/radio-vulkan/index.json">View the edition index</a> or reload this page.</p>
 </section>
+<div class="actions" role="group" aria-label="Share or save Radio Vulkan">
+<button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="5" cy="12" r="3"/><path d="M8 11l7-5M8 13l7 5"/></svg>Share</button>
+<button id="copy-link" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6m-4-2 2-2a5 5 0 0 1 7 7l-2 2m-5 3-2 2a5 5 0 0 1-7-7l2-2"/></svg>Copy link</button>
+<button id="save" type="button" aria-controls="save-help" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4q0-1 1-1h12q1 0 1 1v17l-7-5-7 5Z"/></svg><span>Save</span></button>
+</div>
+<div class="hint" id="share-links" hidden>
+<a id="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+<a id="mail">Email</a>
+</div>
+<p class="hint" id="save-help" hidden></p>
+<p id="action-note" role="status"></p>
+<input id="station-url" aria-label="Radio Vulkan link" readonly hidden>
 <article>
 <div><h2>Choose your edition</h2><p>Pick a date and language above. Play the full briefing or jump to a chapter. Use the text button to read along.</p></div>
 <div><h2>Behind the broadcast</h2><p><a href="https://homegenie.it/">HomeGenie</a> collects news feeds, uses AI to write and translate the briefing, then turns it into speech. AI can make mistakes. Check important details with the original sources.</p></div>
@@ -75,6 +113,84 @@ h1{font-size:clamp(36px,11vw,68px)}
 <script id="module" type="module" src="https://genielabs.github.io/HomeGenie/widgets/radio-vulkan/radio-vulkan.module.js"></script>
 <script>
 const $=id=>document.getElementById(id);
+const station=document.querySelector('link[rel="canonical"]').href;
+const shareData={title:'Radio Vulkan',text:'Listen to Radio Vulkan in English or Italian.',url:station};
+const message=encodeURIComponent(shareData.text+' '+station);
+$('whatsapp').href='https://wa.me/?text='+message;
+$('mail').href='mailto:?subject=Radio%20Vulkan&body='+message;
+const resetActions=()=>{
+  $('action-note').textContent='';
+  $('station-url').hidden=true;
+  $('share-links').hidden=$('save-help').hidden=true;
+  $('save').setAttribute('aria-expanded','false');
+  if($('share').hasAttribute('aria-controls'))$('share').setAttribute('aria-expanded','false');
+};
+const nativeShare=!!navigator.share && (!navigator.canShare || navigator.canShare(shareData));
+if(!nativeShare){
+  $('share').setAttribute('aria-controls','share-links');
+  $('share').setAttribute('aria-expanded','false');
+}
+$('share').onclick=async()=>{
+  const open=$('share-links').hidden;
+  resetActions();
+  if(nativeShare){
+    try{await navigator.share(shareData);return}
+    catch(error){if(error.name==='AbortError')return}
+  }
+  $('share').setAttribute('aria-controls','share-links');
+  $('share').setAttribute('aria-expanded',String(open));
+  $('share-links').hidden=!open;
+};
+$('copy-link').onclick=async()=>{
+  resetActions();
+  try{
+    await navigator.clipboard.writeText(station);
+    $('action-note').textContent='Link copied!';
+  }catch{
+    const field=$('station-url');
+    field.value=station;
+    field.hidden=false;
+    field.select();
+    $('action-note').textContent='Copy the selected link.';
+  }
+};
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent) ||
+  (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
+$('save-help').textContent=ios
+  ? 'In Safari, open the Share menu and choose Add to Home Screen or Add Bookmark.'
+  : /Android/.test(navigator.userAgent)
+    ? 'Open your browser menu and choose Add to Home screen or Bookmark.'
+    : 'Press '+(/Mac/.test(navigator.platform)?'⌘':'Ctrl')+' + D to bookmark Radio Vulkan.';
+let installPrompt;
+const displayMode=matchMedia('(display-mode: standalone)');
+function refreshSave(){
+  $('save').hidden=displayMode.matches || !!navigator.standalone;
+  $('save').querySelector('span').textContent=installPrompt?'Install':'Save';
+}
+refreshSave();
+displayMode.addEventListener?.('change',refreshSave);
+window.addEventListener('beforeinstallprompt',event=>{
+  event.preventDefault();
+  installPrompt=event;
+  refreshSave();
+});
+window.addEventListener('appinstalled',()=>{
+  installPrompt=null;
+  resetActions();
+  refreshSave();
+});
+$('save').onclick=async()=>{
+  const open=$('save-help').hidden;
+  resetActions();
+  if(installPrompt){
+    const prompt=installPrompt;
+    installPrompt=null;
+    refreshSave();
+    try{await prompt.prompt();return}catch{/* Offer manual instructions. */}
+  }
+  $('save-help').hidden=!open;
+  $('save').setAttribute('aria-expanded',String(open));
+};
 const player=document.querySelector('multimedia-radio-vulkan');
 const code=document.querySelector('code');
 code.textContent=[$('zuix'),player,$('module')].map(e=>e.outerHTML.replace(/ id="(zuix|module)"/,'')).join('\n');
