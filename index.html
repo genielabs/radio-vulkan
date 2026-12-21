@@ -35,6 +35,7 @@ nav{border-bottom:1px solid var(--line)}
 header{position:relative;isolation:isolate;overflow:hidden;padding-bottom:72px;margin-bottom:-72px}
 #sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1;background:linear-gradient(#060c18,#172043 60%,#060c18)}
 .intro{width:min(94%,940px);margin:auto;padding:40px 0 46px}
+small svg{flex:none}
 small{display:flex;align-items:center;gap:10px;color:var(--a);font:bold 12px monospace;letter-spacing:2px}
 h1{font:italic 1000 clamp(42px,6.6vw,80px)/1 Arial,sans-serif;letter-spacing:-.058em;margin:12px 0 14px;text-transform:uppercase;-webkit-text-stroke:.025em}
 h1 span{color:var(--a)}
@@ -44,7 +45,8 @@ p{margin:0;color:var(--muted)}
 multimedia-radio-vulkan{display:block;width:100%;min-height:380px}
 #fallback{padding:24px;text-align:center}
 #fallback a,article a,summary,button{color:var(--a)}
-article{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin:34px 0;font-size:15px}
+article p+p{margin-top:12px}
+article{display:grid;grid-template-columns:1fr 1.65fr;gap:44px;margin:34px 0;font-size:15px}
 h2{font-size:19px;margin:0 0 8px;letter-spacing:-.03em}
 details,footer{border-top:1px solid var(--line);padding:20px 0}
 summary,button{font-weight:650;cursor:pointer}
@@ -77,7 +79,7 @@ h1{font-size:clamp(36px,11vw,68px)}
 <div class="links"><a href="#embed" id="jump">Embed</a><a href="https://genielabs.github.io/HomeGenie/#radio">Playground ↗</a></div></nav>
 <header>
 <canvas id="sky" aria-hidden="true"></canvas>
-<div class="intro"><small><svg width="32" height="22" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 9v4m7-8v12M16 0v22M23 4v14m7-10v6"/></svg>DAILY BRIEFING</small>
+<div class="intro"><small><svg width="32" height="22" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 9v4m7-8v12M16 0v22M23 4v14m7-10v6"/></svg>AI-POWERED AUTOMATION DEMO</small>
 <h1>Radio <span>Vulkan</span></h1>
 <p>Four chapters of news. Choose your language.</p></div>
 </header>
@@ -100,7 +102,12 @@ h1{font-size:clamp(36px,11vw,68px)}
 <input id="station-url" aria-label="Radio Vulkan link" readonly hidden>
 <article>
 <div><h2>Choose your edition</h2><p>The player starts in your browser’s language when available. Choose a date to see its languages, or listen to <a id="about" href="?edition=about">About Radio Vulkan</a>. Share a link to the edition and language you’re listening to.</p></div>
-<div><h2>Behind the broadcast</h2><p><a href="https://homegenie.it/">HomeGenie</a> collects news feeds, uses AI to write and translate the briefing, then turns it into speech. AI can make mistakes. Check important details with the original sources.</p></div>
+<div>
+<h2>Behind the broadcast</h2>
+<p>Radio Vulkan is a non-commercial experiment that shows what you can build with <a href="https://homegenie.it/">HomeGenie</a>, automation and AI.</p>
+<p>Each day, HomeGenie gathers news from international RSS feeds. It uses AI to write and translate a four-part briefing, then adds synthetic voices and animated illustrations. A Raspberry Pi runs the whole process automatically.</p>
+<p><strong>Radio Vulkan is not a journalistic publication.</strong> The briefing is generated without human editorial review and may contain errors. Open the transcript for each chapter to check the original sources.</p>
+</div>
 </article>
 <details id="embed"><summary>Embed Radio Vulkan on your site</summary>
 <p>Paste this HTML where you want the player. It follows the latest edition automatically. If your site already loads zuix.js, omit the first script.</p>
