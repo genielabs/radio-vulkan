@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radio Vulkan · Daily news in English and Italian</title>
-<meta name="description" content="Listen to Radio Vulkan, an AI-generated news briefing in four chapters, in English and Italian. Powered by HomeGenie.">
+<title>Radio Vulkan · Multilingual daily news</title>
+<meta name="description" content="Listen to Radio Vulkan, an AI-generated news briefing in four chapters. Choose your edition and language. Powered by HomeGenie.">
 <link rel="canonical" href="https://genielabs.github.io/radio-vulkan/">
 <meta name="theme-color" content="#060c18">
 <link rel="manifest" href="./site.webmanifest">
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="./icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Radio Vulkan">
-<meta property="og:title" content="Radio Vulkan · Daily news in English and Italian">
+<meta property="og:title" content="Radio Vulkan · Multilingual daily news">
 <meta property="og:description" content="Listen to the latest AI-generated news briefing in four chapters. Produced by HomeGenie.">
 <meta property="og:url" content="https://genielabs.github.io/radio-vulkan/">
 <meta property="og:image" content="https://genielabs.github.io/radio-vulkan/social.png">
@@ -79,7 +79,7 @@ h1{font-size:clamp(36px,11vw,68px)}
 <canvas id="sky" aria-hidden="true"></canvas>
 <div class="intro"><small><svg width="32" height="22" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 9v4m7-8v12M16 0v22M23 4v14m7-10v6"/></svg>DAILY BRIEFING</small>
 <h1>Radio <span>Vulkan</span></h1>
-<p>Four chapters of news in English and Italian.</p></div>
+<p>Four chapters of news. Choose your language.</p></div>
 </header>
 <main>
 <section id="player" aria-label="Listen to Radio Vulkan">
@@ -99,7 +99,7 @@ h1{font-size:clamp(36px,11vw,68px)}
 <p id="action-note" role="status"></p>
 <input id="station-url" aria-label="Radio Vulkan link" readonly hidden>
 <article>
-<div><h2>Choose your edition</h2><p>Pick a date and language above, or choose <a href="?edition=about">About Radio Vulkan</a> to hear how it works. Play the full briefing or jump to a chapter. Use the text button to read along.</p></div>
+<div><h2>Choose your edition</h2><p>The player starts in your browser’s language when available. Choose a date to see its languages, or listen to <a id="about" href="?edition=about">About Radio Vulkan</a>. Share a link to the edition and language you’re listening to.</p></div>
 <div><h2>Behind the broadcast</h2><p><a href="https://homegenie.it/">HomeGenie</a> collects news feeds, uses AI to write and translate the briefing, then turns it into speech. AI can make mistakes. Check important details with the original sources.</p></div>
 </article>
 <details id="embed"><summary>Embed Radio Vulkan on your site</summary>
@@ -114,17 +114,24 @@ h1{font-size:clamp(36px,11vw,68px)}
 <script>
 const $=id=>document.getElementById(id);
 const station=document.querySelector('link[rel="canonical"]').href;
-const shareData={title:'Radio Vulkan',text:'Listen to Radio Vulkan in English or Italian.',url:station};
-function updateShare(about){
-  shareData.url=station+(about?'?edition=about':'');
-  shareData.text=about?'Discover how Radio Vulkan works.':'Listen to Radio Vulkan in English or Italian.';
+const params=new URLSearchParams(location.search);
+const editionParam=params.get('edition');
+const edition=/^(about|\d{4}-\d\d-\d\d)$/.test(editionParam)?editionParam:'';
+const languageParam=params.get('lang');
+const language=/^[a-z]{2}(-[a-z]{2})?$/i.test(languageParam)?languageParam:'';
+const shareData={title:'Radio Vulkan'};
+function updateShare(day,lang){
+  const url=new URL(station);
+  if(day)url.searchParams.set('edition',day);
+  if(lang)url.searchParams.set('lang',lang);
+  shareData.url=url.href;
+  shareData.text=day==='about'?'Discover how Radio Vulkan works.':'Listen to the daily news on Radio Vulkan.';
   const message=encodeURIComponent(shareData.text+' '+shareData.url);
   $('whatsapp').href='https://wa.me/?text='+message;
   $('mail').href='mailto:?subject=Radio%20Vulkan&body='+message;
   $('station-url').value=shareData.url;
 }
-const intro=new URLSearchParams(location.search).get('edition')==='about';
-updateShare(intro);
+updateShare(edition,language);
 const resetActions=()=>{
   $('action-note').textContent='';
   $('station-url').hidden=true;
@@ -201,13 +208,20 @@ $('save').onclick=async()=>{
 const player=document.querySelector('multimedia-radio-vulkan');
 const code=document.querySelector('code');
 code.textContent=[$('zuix'),player,$('module')].map(e=>e.outerHTML.replace(/ id="(zuix|module)"/,'')).join('\n');
-if(intro)player.setAttribute(':edition',"'about'");
+if(edition)player.setAttribute(':edition',JSON.stringify(edition));
+if(language)player.setAttribute(':language',JSON.stringify(language));
+let firstEdition=true;
 player.addEventListener('radio-edition',event=>{
-  const about=event.detail.day==='about';
-  updateShare(about);
+  const {day,lang,latest}=event.detail;
+  updateShare(day,lang);
   const url=new URL(location.href);
-  if(about)url.searchParams.set('edition','about');
-  else if(url.searchParams.get('edition')==='about')url.searchParams.delete('edition');
+  // A visit to the station root should keep following the latest bulletin.
+  if(day==='about' || day!==latest || edition===day)url.searchParams.set('edition',day);
+  else url.searchParams.delete('edition');
+  if(lang && (language || !firstEdition))url.searchParams.set('lang',lang);
+  else url.searchParams.delete('lang');
+  firstEdition=false;
+  $('about').href='?edition=about'+(lang?'&lang='+encodeURIComponent(lang):'');
   if(url.href!==location.href)history.replaceState(history.state,'',url);
 });
 $('copy').onclick=async()=>{
