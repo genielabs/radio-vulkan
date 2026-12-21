@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "title": "黎巴嫩局势日趋紧张",
+      "deck": "真主党游行结束后发生枪击事件，霍尔木兹海峡油轮起火",
+      "tab": "中东",
+      "text": "早上好，欢迎收听Radio Vulkan。今天是2026年12月21日，星期一。以下是过去24小时的主要新闻。\n\n星期天，在贝鲁特，有人向参加反政府示威后正在返回途中的真主党支持者开枪，造成至少1人死亡、4人受伤。据法新社援引一名安全部门消息人士的话报道，超过15万人参加了这次游行。黎巴嫩政府与真主党之间的争议焦点，是解除这个由伊朗支持的组织的武装。真主党领导人纳伊姆·卡西姆表示，抗议活动将不设限。黎巴嫩总理纳瓦夫·萨拉姆呼吁全国团结。法国总统埃马纽埃尔·马克龙预计今天将访问黎巴嫩，看望参加联合国维和行动的法国军人。这项维和行动正准备结束。与此同时，据伊朗军方消息，霍尔木兹海峡又有两艘油轮触雷起火。伊朗外长阿拉格齐表示，伊朗人民不会向美国的制裁低头。",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
+          "date": "2026-12-20",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_5a4688e0-4613-4e33-917d-4f1a070b3a58.html"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "date": "2026-12-21",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "date": "2026-12-20",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+          "date": "2026-12-21",
+          "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 60.62013605442177
+    },
+    {
+      "title": "战争与人道主义危机",
+      "deck": "达尔富尔一处营地遭无人机袭击，克里米亚交通中断",
+      "tab": "冲突",
+      "text": "联合国星期天通报说，在苏丹尼亚拉市附近，一处流离失所者营地遭无人机袭击，据报有数十人死亡，其中包括多名儿童。尼亚拉是南达尔富尔州首府，目前由准军事组织快速支援部队控制。在乌克兰战事方面，基辅方面昨天宣布，克里米亚大桥再次遭到袭击，俄罗斯与被占领的克里米亚半岛之间经由这座大桥的交通已完全中断。据英国广播公司报道，铁路运输已暂停，以便检查大桥结构的受损情况。在梵蒂冈，教皇利奥在星期天的降福仪式结束后，对在乌克兰实行圣诞停火的倡议表示欢迎。再来看海地，国际救援委员会就当地局势发出警告。该组织驻海地项目副主任艾莉·帕西卡在接受美国全国公共广播电台采访时表示，帮派暴力阻碍了援助物资的发放，而饥饿和儿童营养不良问题正日益严重。",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "date": "2026-12-20",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "feeds.npr.org",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "date": "2026-12-20",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+        },
+        {
+          "source": "feeds.npr.org",
+          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+          "date": "2026-12-20",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 58.37265306122449
+    },
+    {
+      "title": "美国收紧芯片出口管制",
+      "deck": "参议院表决出口管制措施，批准百项人事提名",
+      "tab": "美国",
+      "text": "美国参议院星期天凌晨通过了多项新措施，限制中国获取美国最先进的半导体。这些措施现在将提交众议院审议。如果获得通过，国会将拥有更大的出口管制权，企业也必须遵守新的芯片追踪规定。此次表决之际，涉及英伟达的丑闻正让国会议员面临越来越大的压力。同样在星期天，参议院批准了唐纳德·特朗普总统提名的100多名行政部门官员的人选。共和党人正加快审批进度，因为明年1月，民主党将接替共和党成为参议院多数党。获得批准的提名人选包括第一资本金融公司高管布赖恩·约翰逊，他将出任消费者金融保护局局长。与此同时，即将卸任的众议院议长、共和党人迈克·约翰逊为众议院推翻特朗普对爱泼斯坦案文件相关法案的否决这一决定进行了辩护。众议院的表决结果是415票赞成，仅5票反对。",
+      "sources": [
+        {
+          "source": "www.theguardian.com",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "date": "2026-12-21",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "US Senate passes chip export controls amid Nvidia scandal",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "US Senate confirms more than 100 Trump's executive branch nominees",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+          "date": "2026-12-20",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 58.579954648526076
+    },
+    {
+      "title": "洪灾与圣诞节天气预警",
+      "deck": "厄瓜多尔19人死亡，澳大利亚预计气温将超过40摄氏度",
+      "tab": "天气",
+      "text": "厄瓜多尔因厄尔尼诺气候现象引发的严重洪灾，死亡人数已比此前增加了一倍多，升至19人。救援人员仍在搜寻一名失踪者。据法国24电视台报道，一座沿海小镇在两周内第二次遭到暴雨重创。再往南看，在智利，一座铜矿的受污染水仍在不断流入一条河流。负责运营这座铜矿的英国英美资源集团表示，安第斯山脉积雪融化导致水流量增大，造成了这次泄漏。与此同时，在美国，一场风暴可能会给数百万人的圣诞出行带来麻烦。据英国广播公司报道，本周将有雨雪和大风天气。而在澳大利亚，从塔斯马尼亚州到西澳大利亚州，共有5个州因高温发布预警。预计明天，也就是12月22日星期二，墨尔本的气温将达到41摄氏度。\n\n本期新闻就播送到这里。感谢您的收听，Radio Vulkan祝您度过愉快的一天。",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+          "date": "2026-12-21",
+          "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Copper mine in Chile still spilling contaminated water into river",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "date": "2026-12-21",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Storm to cause 'problems with Christmas travel' in the US",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+          "date": "2026-12-21",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 58.636371882086166
+    }
+  ],
+  "day": "2026-12-21",
+  "period": "daily",
+  "since": "2026-12-20T06:00:00.5898482+01:00",
+  "language": "zh-CN"
+}

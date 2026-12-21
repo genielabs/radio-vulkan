@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "title": "Aumenta a tensão no Líbano",
+      "deck": "Tiros após manifestação do Hezbollah. Petroleiros em chamas no estreito de Ormuz",
+      "tab": "Oriente Médio",
+      "text": "Bom dia e sejam bem-vindos à Rádio Vulkan. Hoje é segunda-feira, 21 de dezembro de 2026. Estas são as principais notícias das últimas 24 horas.\n\nEm Beirute, pelo menos uma pessoa morreu e quatro ficaram feridas no domingo, quando alguém abriu fogo contra apoiadores do Hezbollah que voltavam de uma manifestação contra o governo. Segundo uma fonte da área de segurança citada pela agência France Presse, mais de 150 mil pessoas participaram da passeata. No centro do confronto com o governo libanês está o desarmamento do grupo apoiado pelo Irã. O líder do Hezbollah, Naim Qassem, declarou que o protesto não terá limites. O primeiro-ministro Nawaf Salam fez um apelo à união nacional. Está prevista para hoje, no Líbano, uma visita do presidente francês Emmanuel Macron aos militares franceses que integram a missão de paz das Nações Unidas, que se prepara para encerrar as operações. Enquanto isso, no estreito de Ormuz, segundo as forças iranianas, outros dois petroleiros atingiram minas marítimas e pegaram fogo. O ministro das Relações Exteriores do Irã, Araghchi, declarou que os iranianos não vão se curvar às sanções americanas.",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+        },
+        {
+          "source": "www.ansa.it",
+          "title": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
+          "date": "2026-12-20",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_5a4688e0-4613-4e33-917d-4f1a070b3a58.html"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "date": "2026-12-21",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "date": "2026-12-20",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+          "date": "2026-12-21",
+          "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 64.54281179138322
+    },
+    {
+      "title": "Guerras e crises humanitárias",
+      "deck": "Drones atacam campo em Darfur. Transporte interrompido na Crimeia",
+      "tab": "Conflitos",
+      "text": "No Sudão, dezenas de pessoas, entre elas várias crianças, teriam morrido em ataques com drones contra um campo de deslocados perto da cidade de Nyala. A informação foi divulgada no domingo pelas Nações Unidas. Nyala, capital de Darfur do Sul, está sob o controle dos paramilitares das Forças de Apoio Rápido. Na frente de batalha ucraniana, Kiev anunciou ontem que os novos ataques à ponte da Crimeia interromperam completamente o tráfego pela ponte que liga a Rússia à península ocupada. Segundo a BBC, o tráfego ferroviário foi suspenso para permitir a avaliação dos danos à estrutura. No Vaticano, ao fim da bênção de domingo, o papa Leão recebeu com satisfação a iniciativa de uma trégua de Natal na Ucrânia. E do Haiti vem um alerta do International Rescue Committee. Em entrevista à rádio americana NPR, a vice-diretora de programas da organização no país, Allie Pasieka, explicou que a violência das gangues dificulta a distribuição de ajuda, enquanto se agravam a fome e a desnutrição infantil.",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "date": "2026-12-20",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "feeds.npr.org",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "date": "2026-12-20",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+        },
+        {
+          "source": "feeds.npr.org",
+          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+          "date": "2026-12-20",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 54.04031746031746
+    },
+    {
+      "title": "Washington aperta o cerco aos chips",
+      "deck": "Senado vota medidas de controle das exportações e confirma cem indicações",
+      "tab": "EUA",
+      "text": "Nos Estados Unidos, o Senado aprovou na madrugada de domingo novas medidas para limitar o acesso da China aos semicondutores americanos mais avançados. As medidas, que seguem agora para a Câmara dos Representantes, dariam ao Congresso mais poderes sobre as exportações e imporiam às empresas novas regras para rastrear os chips. A votação ocorre em meio à crescente pressão sobre os parlamentares por causa do escândalo que envolve a Nvidia. Também no domingo, o Senado confirmou mais de cem indicações do presidente Donald Trump para cargos no Executivo. Os republicanos aceleram o ritmo antes de perderem a maioria para os democratas em janeiro. Entre as indicações aprovadas está a de Brian Johnson, executivo da Capital One, para chefiar a agência de proteção financeira do consumidor. Enquanto isso, o presidente da Câmara, o republicano Mike Johnson, que está de saída do cargo, defendeu a decisão de derrubar o veto de Trump à lei sobre os documentos do caso Epstein. Na Câmara, foram 415 votos a favor e apenas cinco contra.",
+      "sources": [
+        {
+          "source": "www.theguardian.com",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "date": "2026-12-21",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "US Senate passes chip export controls amid Nvidia scandal",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats"
+        },
+        {
+          "source": "www.france24.com",
+          "title": "US Senate confirms more than 100 Trump's executive branch nominees",
+          "date": "2026-12-20",
+          "url": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+          "date": "2026-12-20",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 57.717551020408166
+    },
+    {
+      "title": "Enchentes e alertas de Natal",
+      "deck": "Dezenove mortos no Equador. Na Austrália, previsão de temperaturas acima dos 40 graus",
+      "tab": "Tempo",
+      "text": "No Equador, mais que dobrou o número de mortos nas graves enchentes associadas ao fenômeno climático El Niño. O total de mortes subiu para 19, e as equipes de resgate continuam à procura de uma pessoa desaparecida. Segundo a France 24, as chuvas torrenciais devastaram uma pequena cidade no litoral pela segunda vez em duas semanas. Mais ao sul, no Chile, água contaminada de uma mina de cobre continua vazando para um rio. A empresa britânica Anglo American, que opera a mina, atribui o vazamento ao aumento da vazão de água provocado pelo derretimento da neve nos Andes. Enquanto isso, nos Estados Unidos, uma tempestade pode complicar o deslocamento de milhões de pessoas que viajam para o Natal. Segundo a BBC, há previsão de chuva, neve e ventos fortes para esta semana. Já na Austrália, é o calor que coloca cinco estados em alerta, da Tasmânia à Austrália Ocidental. Em Melbourne, a previsão para amanhã, terça-feira, 22 de dezembro, é de 41 graus.\n\nPor hoje, esta edição fica por aqui. A Rádio Vulkan agradece a sua companhia e deseja a você um ótimo dia.",
+      "sources": [
+        {
+          "source": "www.france24.com",
+          "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+          "date": "2026-12-21",
+          "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
+        },
+        {
+          "source": "www.aljazeera.com",
+          "title": "Copper mine in Chile still spilling contaminated water into river",
+          "date": "2026-12-21",
+          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "date": "2026-12-21",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "feeds.bbci.co.uk",
+          "title": "Storm to cause 'problems with Christmas travel' in the US",
+          "date": "2026-12-20",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "www.theguardian.com",
+          "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+          "date": "2026-12-21",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 61.09056689342404
+    }
+  ],
+  "day": "2026-12-21",
+  "period": "daily",
+  "since": "2026-12-20T06:00:00.5898482+01:00",
+  "language": "pt-BR"
+}
