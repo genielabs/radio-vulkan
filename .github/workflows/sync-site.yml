@@ -25,6 +25,25 @@ jobs:
         with:
           ref: main
           filter: blob:none
+      - name: Validate station dictionaries
+        shell: python
+        run: |
+          import json, pathlib, re
+          root = pathlib.Path('site/i18n')
+          def read(code):
+              return json.loads((root / (code + '.json')).read_text(encoding='utf-8'))
+          def markers(value):
+              return sorted(re.findall(r'\*\*|\[HomeGenie\]|\{key\}', value))
+          reference = read('en')
+          for code in ('en', 'it', 'fr', 'de', 'es', 'pt-BR', 'zh-CN', 'hi'):
+              messages = read(code)
+              diff = messages.keys() ^ reference.keys()
+              if diff:
+                  raise SystemExit(f'{code}: mismatched keys {sorted(diff)}')
+              for key, value in messages.items():
+                  if not isinstance(value, str) or not value.strip() or markers(value) != markers(reference[key]):
+                      raise SystemExit(f'{code}: invalid translation for {key}')
+
       - name: Sync site files to gh-pages
         shell: bash
         run: |

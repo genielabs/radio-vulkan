@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radio Vulkan · Multilingual daily news</title>
+<title data-locale-id="title">Radio Vulkan · Multilingual daily news</title>
 <meta name="description" content="Listen to Radio Vulkan, an AI-generated news briefing in four chapters. Choose your edition and language. Powered by HomeGenie.">
 <link rel="canonical" href="https://genielabs.github.io/radio-vulkan/">
 <meta name="theme-color" content="#060c18">
@@ -46,7 +46,7 @@ multimedia-radio-vulkan{display:block;width:100%;min-height:380px}
 #fallback{padding:24px;text-align:center}
 #fallback a,article a,summary,button{color:var(--a)}
 article p+p{margin-top:12px}
-article{display:grid;grid-template-columns:1fr 1.65fr;gap:44px;margin:34px 0;font-size:15px}
+article{margin:34px 0;font-size:15px}
 h2{font-size:19px;margin:0 0 8px;letter-spacing:-.03em}
 details,footer{border-top:1px solid var(--line);padding:20px 0}
 summary,button{font-weight:650;cursor:pointer}
@@ -57,7 +57,7 @@ footer{color:var(--muted)}
 @media(max-width:680px){
 nav,footer{font-size:13px}.links{gap:12px}
 .intro{padding:28px 0 64px}.intro p{max-width:60%}
-article{grid-template-columns:1fr;gap:18px;margin:24px 6px}
+article{margin:24px 6px}
 nav svg{width:28px}nav,footer{gap:6px;flex-wrap:wrap}
 h1{font-size:clamp(36px,11vw,68px)}
 }
@@ -72,58 +72,184 @@ h1{font-size:clamp(36px,11vw,68px)}
 #station-url[hidden]{display:none}
 @media(max-width:420px){.actions{gap:6px}.actions button{padding:9px 10px;gap:5px;font-size:13px}}
 @media(max-width:340px){.actions button{padding:8px}.actions svg{width:15px}}
+details a{color:var(--a);text-decoration:underline;text-underline-offset:3px}
+details a:hover{color:white}
+details strong{color:var(--ink)}
+details[open] summary{margin-bottom:20px}
+.studio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+.studio section{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0b1527}
+.studio svg{display:block;width:100%;background:#101833}
+.studio h3{margin:16px 18px 4px;font-size:19px;letter-spacing:-.03em}
+.studio p{margin:0 18px 20px;font-size:15px}
+.guide{margin:24px 0 0;padding:20px;background:#0d1b2c;border-left:3px solid var(--a);border-radius:0 12px 12px 0}
+.guide ol{padding-left:22px;color:var(--muted);margin:10px 0 14px}
+.guide li+li{margin-top:6px}
+.guide li::marker{font-weight:bold;color:var(--a)}
+.flow{display:flex;list-style:none;padding:20px 0;margin:20px 0;background:linear-gradient(115deg,#102438,#191932);border-radius:14px}
+.flow li{flex:1;position:relative;text-align:center;font-size:14px;font-weight:600}
+.flow svg{display:block;margin:0 auto 8px;width:32px;height:32px;fill:none;stroke:var(--a);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.flow li+li:before{content:"";position:absolute;left:0;top:12px;width:8px;height:8px;border:solid #ffab92;border-width:2px 2px 0 0;transform:rotate(45deg)}
+@media(max-width:720px){
+.studio{grid-template-columns:1fr}
+.studio svg{width:38%;float:left;margin-right:18px}
+.studio p{overflow:hidden}
+.flow{flex-direction:column;gap:26px;padding:20px 12%}
+.flow li{display:flex;gap:18px;align-items:center;text-align:left}
+.flow svg{margin:0}
+.flow li+li:before{left:11px;top:-20px;transform:rotate(135deg)}
+}
+@media(max-width:500px){
+.studio svg{width:100%;float:none;margin:0}
+}
+.actions,.links{flex-wrap:wrap}
+.flow li{min-width:0;overflow-wrap:anywhere;padding:0 6px}
+.studio,details{overflow-wrap:anywhere}
+@media(max-width:500px){small{letter-spacing:1px}.actions button{font-size:13px}}
 </style>
 </head>
 <body>
 <nav><a href="https://homegenie.it/"><svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 32 17 14l5 4 5-4 15 18H2Z M15 8Q22 1 29 8 M10 4Q22-6 34 4"/></svg>HomeGenie</a>
-<div class="links"><a href="#embed" id="jump">Embed</a><a href="https://genielabs.github.io/HomeGenie/#radio">Playground ↗</a></div></nav>
+<div class="links"><a href="#embed" id="jump"><span data-locale-id="embedNav">Embed</span></a><a href="https://genielabs.github.io/HomeGenie/#radio">Playground ↗</a></div></nav>
 <header>
 <canvas id="sky" aria-hidden="true"></canvas>
-<div class="intro"><small><svg width="32" height="22" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 9v4m7-8v12M16 0v22M23 4v14m7-10v6"/></svg>AI-POWERED AUTOMATION DEMO</small>
+<div class="intro"><small><svg width="32" height="22" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 9v4m7-8v12M16 0v22M23 4v14m7-10v6"/></svg><span data-locale-id="demo">AI-POWERED AUTOMATION DEMO</span></small>
 <h1>Radio <span>Vulkan</span></h1>
-<p>Four chapters of news. Choose your language.</p></div>
+<p data-locale-id="intro">Four chapters of news. Choose your language.</p></div>
 </header>
 <main>
-<section id="player" aria-label="Listen to Radio Vulkan">
+<section id="player" data-locale-id="listen" data-locale-target="aria-label" aria-label="Listen to Radio Vulkan">
 <multimedia-radio-vulkan :source="'https://genielabs.github.io/radio-vulkan/'"></multimedia-radio-vulkan>
-<p id="fallback" hidden>Player unavailable. <a href="https://genielabs.github.io/radio-vulkan/index.json">View the edition index</a> or reload this page.</p>
+<p id="fallback" hidden><span data-locale-id="unavailable">Player unavailable.</span> <a href="https://genielabs.github.io/radio-vulkan/index.json"><span data-locale-id="index">View the edition index</span></a> <span data-locale-id="reload">or reload this page.</span></p>
 </section>
-<div class="actions" role="group" aria-label="Share or save Radio Vulkan">
-<button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="5" cy="12" r="3"/><path d="M8 11l7-5M8 13l7 5"/></svg>Share</button>
-<button id="copy-link" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6m-4-2 2-2a5 5 0 0 1 7 7l-2 2m-5 3-2 2a5 5 0 0 1-7-7l2-2"/></svg>Copy link</button>
+<div class="actions" role="group" data-locale-id="actions" data-locale-target="aria-label" aria-label="Share or save Radio Vulkan">
+<button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="5" cy="12" r="3"/><path d="M8 11l7-5M8 13l7 5"/></svg><span data-locale-id="share">Share</span></button>
+<button id="copy-link" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6m-4-2 2-2a5 5 0 0 1 7 7l-2 2m-5 3-2 2a5 5 0 0 1-7-7l2-2"/></svg><span data-locale-id="copyLink">Copy link</span></button>
 <button id="save" type="button" aria-controls="save-help" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4q0-1 1-1h12q1 0 1 1v17l-7-5-7 5Z"/></svg><span>Save</span></button>
 </div>
 <div class="hint" id="share-links" hidden>
 <a id="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
-<a id="mail">Email</a>
+<a id="mail"><span data-locale-id="email">Email</span></a>
 </div>
 <p class="hint" id="save-help" hidden></p>
 <p id="action-note" role="status"></p>
-<input id="station-url" aria-label="Radio Vulkan link" readonly hidden>
+<input id="station-url" data-locale-id="url" data-locale-target="aria-label" aria-label="Radio Vulkan link" readonly hidden>
 <article>
-<div><h2>Choose your edition</h2><p>The player starts in your browser’s language when available. Choose a date to see its languages, or listen to <a id="about" href="?edition=about">About Radio Vulkan</a>. Share a link to the edition and language you’re listening to.</p></div>
-<div>
-<h2>Behind the broadcast</h2>
-<p>Radio Vulkan is a non-commercial experiment that shows what you can build with <a href="https://homegenie.it/">HomeGenie</a>, automation and AI.</p>
-<p>Each day, HomeGenie gathers news from international RSS feeds. It uses AI to write and translate a four-part briefing, then adds synthetic voices and animated illustrations. A Raspberry Pi runs the whole process automatically.</p>
-<p><strong>Radio Vulkan is not a journalistic publication.</strong> The briefing is generated without human editorial review and may contain errors. Open the transcript for each chapter to check the original sources.</p>
-</div>
+<h2><span data-locale-id="behind">Behind the broadcast</span></h2>
+<p data-locale-id="experiment">Radio Vulkan is an experiment that shows what you can build with <a href="https://homegenie.it/">HomeGenie</a>, automation and AI.</p>
+<p data-locale-id="daily">Each day, HomeGenie gathers news from international RSS feeds. It uses AI to write and translate a four-part briefing, then adds synthetic voices and animated illustrations. A Raspberry Pi runs the whole process automatically.</p>
+<p data-locale-id="disclaimer"><strong>Radio Vulkan is not a journalistic publication.</strong> The briefing is generated without human editorial review and may contain errors. Open the transcript for each chapter to check the original sources.</p>
 </article>
-<details id="homegenie"><summary>Using Radio Vulkan in HomeGenie</summary>
-<p>Build your own briefing with Radio Vulkan 1.0.7 or later. In HomeGenie, install Radio Vulkan from the widget catalog and enable <strong>Radio Vulkan - News Publisher</strong>. Configure AI Genie and speech synthesis, then open the widget’s preferences and select <strong>Configure</strong>.</p>
-<p><strong>Choose what goes on air.</strong> Add your preferred RSS or Atom feeds, one URL per line. Choose a language and up to eight sections. Generate an edition on demand or schedule it daily, weekly or monthly. Set the time and how many editions to keep.</p>
-<p><strong>Give your station its own style.</strong> Edit the editorial prompt to name your sections, choose topics and set the tone. Edit the illustration prompt to guide the colors, composition and animation. For example, try a science briefing with a conversational host and illustrations inspired by vintage space posters.</p>
-<p>Choose the voice and speaking speed in HomeGenie’s speech synthesis settings. Changes apply to the next edition you generate. Your settings only affect your own station.</p>
-<p>Default prompts on GitHub · <a href="https://github.com/genielabs/radio-vulkan/blob/main/automation/prompts/editorial_prompt.txt">Editorial prompt</a> · <a href="https://github.com/genielabs/radio-vulkan/blob/main/automation/prompts/illustration_prompt.txt">Illustration prompt</a></p>
+<details id="homegenie" open>
+<summary><span data-locale-id="personal">Your personal radio with HomeGenie</span></summary>
+<p data-locale-id="morning"><strong>What would you like to hear over breakfast?</strong> Imagine a quick update from your town, a look at the night sky and a science story for the kids, all in one morning show.</p>
+<p data-locale-id="widget">The player on this page is a HomeGenie widget. Some HomeGenie widgets can also run on ordinary websites. Here you can listen to Radio Vulkan. Inside HomeGenie, the same widget lets you create a station for your own home.</p>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+  <linearGradient id="dusk" x2="0" y2="1">
+    <stop stop-color="#0b1532"/><stop offset=".62" stop-color="#522753"/><stop offset="1" stop-color="#ff886d"/>
+  </linearGradient>
+  <linearGradient id="sunset" x2="0" y2="1">
+    <stop stop-color="#ffdf91"/><stop offset="1" stop-color="#ff537e"/>
+  </linearGradient>
+  <linearGradient id="steel" x2="1" y2="1">
+    <stop stop-color="#a7fff5"/><stop offset=".48" stop-color="#41c5c6"/><stop offset="1" stop-color="#224669"/>
+  </linearGradient>
+  <g id="horizon">
+    <rect width="300" height="150" fill="url(#dusk)"/>
+    <path stroke="#fff" opacity=".8" stroke-linecap="round" stroke-width="1.5" d="M21 57h.5M40 23h.5M58 67h.5M91 15h.5M77 40h.5M110 32h.5M181 14h.5M225 28h.5M279 62h.5M261 39h.5M240 13h.5M36 87h.5M161 22h.5"/>
+    <path fill="#292443" d="M0 85l34 10 32-14 40 14 51-16 60 17 58-19 25 7v66H0Z"/>
+    <path fill="#09162a" stroke="#ba607d" d="M-1 88l30 17 33-10 57 17 93-15 33 4 56-15v66H-1Z"/>
+    <path fill="none" stroke="#27516a" stroke-width=".8" d="M0 114H300M0 120H300M0 130H300M0 145H300M150 103L0 145M150 103L66 150M150 103L124 150M150 103L176 150M150 103L234 150M150 103L300 145"/>
+  </g>
+  <g id="disc">
+    <circle r="35" fill="url(#sunset)"/>
+    <path stroke="#532449" stroke-width="2" d="M-35 1h70M-35 7h70M-34 13h68M-31 19h62M-26 25h52M-20 31h40"/>
+  </g>
+</defs>
+</svg>
+<div class="studio">
+<section>
+  <svg viewBox="0 0 300 150" aria-hidden="true">
+    <use href="#horizon"/><use href="#disc" x="226" y="61"/>
+    <path d="M92 128l22-47h11l19 47z" fill="#10223b" stroke="#55ddd9" stroke-width="2"/>
+    <path d="M83 129h70" stroke="#73fff0" stroke-width="4"/>
+    <g transform="translate(0 9) rotate(32 123 61)">
+      <path d="M64 61a59 46 0 0 0 118 0" fill="url(#steel)" stroke="#aefff6" stroke-width="2"/>
+      <ellipse cx="123" cy="61" rx="59" ry="11" fill="#15243f" stroke="#a2fff5" stroke-width="2"/>
+      <path d="M74 63l49-33 48 33M123 30v36" fill="none" stroke="#ffcb8f" stroke-width="2"/>
+      <circle cx="123" cy="30" r="5" fill="#ffe5ae"/>
+      <path d="M113 20q10-9 20 0M106 13q17-16 34 0M99 6q24-23 48 0" stroke="#74fff4" stroke-width="2" fill="none"/>
+    </g>
+  </svg>
+  <h3><span data-locale-id="sources">Your sources</span></h3>
+  <p data-locale-id="feeds">Add your favorite RSS or Atom feeds. Pick up to eight sections and decide what belongs in each one.</p>
+</section>
+<section>
+  <svg viewBox="0 0 300 150" aria-hidden="true">
+    <use href="#horizon"/><use href="#disc" x="206" y="56"/>
+    <g fill="none" stroke="#66f7eb" stroke-width="1.5">
+      <path d="M44 76h35l38 22M74 106h31l24 14M39 121h33l18 11h34M256 76h-35l-38 22M226 106h-31l-24 14M261 121h-33l-18 11h-34"/>
+      <circle cx="40" cy="76" r="4"/><circle cx="70" cy="106" r="4"/><circle cx="35" cy="121" r="4"/>
+      <circle cx="260" cy="76" r="4"/><circle cx="230" cy="106" r="4"/><circle cx="265" cy="121" r="4"/>
+      <path fill="#142945" d="M83 86v12l67 36 67-36V86"/><path fill="#132037" d="M83 86l67-36 67 36-67 36z"/>
+      <path fill="url(#steel)" d="M104 85l46-25 46 25-46 25z"/>
+      <path d="M150 22l32 19v36l-32 19-32-19V41zM118 41l32 19 32-19M150 60v36" fill="#102141" fill-opacity=".85"/>
+      <path stroke="#ffcb96" d="M132 50l18-11 18 11M132 50v18l18 11 18-11V50"/>
+    </g>
+  </svg>
+  <h3><span data-locale-id="ai">Your AI</span></h3>
+  <p data-locale-id="direction">Write instructions for the host and the illustrator. Try a curious, conversational tone and animations inspired by vintage space posters.</p>
+</section>
+<section>
+  <svg viewBox="0 0 300 150" aria-hidden="true">
+    <use href="#horizon"/><use href="#disc" x="76" y="61"/>
+    <path stroke="#6bfff1" stroke-width="3" stroke-linecap="round" d="M22 72v4m8-10v16m8-22v28m8-19v10m8-26v42m8-36v30m8-22v14m8-36v58m8-43v28m8-18v8m8-13v18M198 70v8m8-21v34m8-29v24m8-40v56m8-35v14m8-26v38m8-29v20m8-14v8m8-19v30m8-22v14m8-9v4"/>
+    <path d="M116 64v8a34 34 0 0 0 68 0v-8M150 106v20m-23 1h46" stroke="url(#steel)" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <rect x="128" y="20" width="44" height="74" rx="22" fill="url(#steel)" stroke="#adfff5" stroke-width="2"/>
+    <path stroke="#152945" stroke-width="4" d="M128 42h15m14 0h15M128 51h15m14 0h15M128 60h15m14 0h15M128 69h15m14 0h15"/>
+  </svg>
+  <h3><span data-locale-id="voice">Your voice</span></h3>
+  <p data-locale-id="speech">Speech synthesis runs locally on your HomeGenie server. Choose an available language and voice, then adjust the speaking speed.</p>
+</section>
+</div>
+<p data-locale-id="compute"><strong>Online or local AI?</strong> For writing scripts and generating animated illustrations, we recommend an online provider such as OpenAI. In our tests it produced more detailed scenes in less time. Local AI is also an option if your computer has enough memory to run a large language model and enough processing power to generate each illustration. Even with GPU acceleration, a single scene can take several minutes.</p>
+<div class="guide">
+<h2><span data-locale-id="first">Make your first broadcast</span></h2>
+<ol>
+  <li data-locale-id="installWidget">Install Radio Vulkan from the HomeGenie widget catalog and enable <strong>Radio Vulkan - News Publisher</strong>.</li>
+  <li data-locale-id="setup">Set up your preferred provider in <strong>AI Genie</strong> and choose a voice in HomeGenie’s speech synthesis settings.</li>
+  <li data-locale-id="preferences">Open the widget’s preferences and select <strong>Configure</strong>. Choose the language and number of sections. Add one feed URL per line and edit the two prompts to set the topics, tone and visual style.</li>
+  <li data-locale-id="generate">Generate your first edition. You can make new editions on demand or schedule them daily, weekly or monthly.</li>
+</ol>
+<p><span data-locale-id="prompts">Explore the default prompts on GitHub</span> · <a href="https://github.com/genielabs/radio-vulkan/blob/main/automation/prompts/editorial_prompt.txt"><span data-locale-id="editorial">Editorial prompt</span></a> · <a href="https://github.com/genielabs/radio-vulkan/blob/main/automation/prompts/illustration_prompt.txt"><span data-locale-id="illustration">Illustration prompt</span></a></p>
+<a href="https://homegenie.it/"><span data-locale-id="discover">Discover HomeGenie</span> ↗</a>
+</div>
 </details>
-<details id="embed"><summary>Embed Radio Vulkan on your site</summary>
-<p>Paste this HTML where you want the player. It follows the latest edition automatically. If your site already loads zuix.js, omit the first script.</p>
+<details id="publishing">
+<summary><span data-locale-id="publishing">How we publish Radio Vulkan</span></summary>
+<p data-locale-id="machine"><strong>A Raspberry Pi runs our station.</strong> Each morning, HomeGenie collects stories from international feeds. AI Genie helps write four chapters in Italian and creates an animated illustration for each one. The Raspberry Pi turns the script into speech.</p>
+<ol class="flow" data-locale-id="flow" data-locale-target="aria-label" aria-label="From feeds to listeners">
+  <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5a15 15 0 0 1 15 15M4 11a9 9 0 0 1 9 9M6 17a1.5 1.5 0 1 0 .1 0"/></svg><span data-locale-id="rss">RSS feeds</span></li>
+  <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 11l10-9 10 9M5 10v11h14V10M9 21v-7h6v7"/></svg>HomeGenie</li>
+  <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3Q10 12 2 12Q10 12 10 21Q10 12 18 12Q10 12 10 3ZM19 2v6m-3-3h6"/></svg>AI Genie</li>
+  <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 10v4m4-7v10m4-14v18m4-14v10m4-12v14m4-9v4"/></svg><span data-locale-id="local">Local speech</span></li>
+  <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v16H2ZM2 9h20M6 6.5h1M9 6.5h1M12 18v-6m-3 3 3-3 3 3"/></svg>GitHub Pages</li>
+  <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H5q-2 0-2-2zM21 13h-4v8h2q2 0 2-2z"/></svg><span data-locale-id="listeners">Listeners</span></li>
+</ol>
+<p data-locale-id="translations"><strong>One edition, eight languages.</strong> When the Italian edition is ready, a separate HomeGenie automation called Web Publisher asks AI Genie to translate the titles and scripts into seven more languages. It pairs each language with a local voice, creates MP3 tracks and keeps the same illustrations and sources for every translation.</p>
+<p data-locale-id="hosting"><strong>From home to the web.</strong> Web Publisher can push the finished edition and its index files to GitHub Pages automatically. The player reads the index, offers the languages available for the selected date and starts in your browser’s language when possible. Everything is served as static files.</p>
+<p data-locale-id="optional">Publishing is optional. You can listen at home without setting up GitHub Pages or installing Web Publisher.</p>
+<a href="https://github.com/genielabs/radio-vulkan/blob/main/automation/Radio-Vulkan-Web-Publisher.hgx"><span data-locale-id="publisher">Explore Web Publisher</span> ↗</a> · <a href="https://github.com/genielabs/radio-vulkan#readme"><span data-locale-id="guide">Setup guide</span> ↗</a>
+</details>
+<details id="embed"><summary><span data-locale-id="embed">Embed Radio Vulkan on your site</span></summary>
+<p data-locale-id="paste">Paste this HTML where you want the player. It follows the latest edition automatically. If your site already loads zuix.js, omit the first script.</p>
 <pre><code></code></pre><button type="button" id="copy">Copy HTML</button>
-<p>Serve your page over HTTPS. Allow scripts from cdn.jsdelivr.net and genielabs.github.io, and allow requests, images and audio from genielabs.github.io in your content security policy. If you host the files elsewhere, enable CORS on the servers that serve the module and editions.</p>
+<p data-locale-id="security">Serve your page over HTTPS. Allow scripts from cdn.jsdelivr.net and genielabs.github.io, and allow requests, images and audio from genielabs.github.io in your content security policy. If you host the files elsewhere, enable CORS on the servers that serve the module and editions.</p>
 </details>
-<footer><span>Radio Vulkan · GenieLabs</span><a href="https://github.com/genielabs/radio-vulkan">View on GitHub ↗</a></footer>
+<footer><span>Radio Vulkan · GenieLabs</span><a href="https://github.com/genielabs/radio-vulkan"><span data-locale-id="github">View on GitHub</span> ↗</a></footer>
 </main>
 <script id="zuix" src="https://cdn.jsdelivr.net/npm/zuix-dist@1.2.7/js/zuix.min.js"></script>
+<script src="./locale.js"></script>
 <script id="module" type="module" src="https://genielabs.github.io/HomeGenie/widgets/radio-vulkan/radio-vulkan.module.js"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -133,13 +259,16 @@ const editionParam=params.get('edition');
 const edition=/^(about|\d{4}-\d\d-\d\d)$/.test(editionParam)?editionParam:'';
 const languageParam=params.get('lang');
 const language=/^[a-z]{2}(-[a-z]{2})?$/i.test(languageParam)?languageParam:'';
+const t=stationLocale.text;
+let currentDay, currentLang;
 const shareData={title:'Radio Vulkan'};
 function updateShare(day,lang){
+  currentDay=day; currentLang=lang;
   const url=new URL(station);
   if(day)url.searchParams.set('edition',day);
   if(lang)url.searchParams.set('lang',lang);
   shareData.url=url.href;
-  shareData.text=day==='about'?'Discover how Radio Vulkan works.':'Listen to the daily news on Radio Vulkan.';
+  shareData.text=day==='about'?t('shareAbout','Discover how Radio Vulkan works.'):t('shareNews','Listen to the daily news on Radio Vulkan.');
   const message=encodeURIComponent(shareData.text+' '+shareData.url);
   $('whatsapp').href='https://wa.me/?text='+message;
   $('mail').href='mailto:?subject=Radio%20Vulkan&body='+message;
@@ -173,27 +302,30 @@ $('copy-link').onclick=async()=>{
   resetActions();
   try{
     await navigator.clipboard.writeText(shareData.url);
-    $('action-note').textContent='Link copied!';
+    $('action-note').textContent=t('linkDone','Link copied!');
   }catch{
     const field=$('station-url');
     field.value=shareData.url;
     field.hidden=false;
     field.select();
-    $('action-note').textContent='Copy the selected link.';
+    $('action-note').textContent=t('linkManual','Copy the selected link.');
   }
 };
 const ios=/iPhone|iPad|iPod/.test(navigator.userAgent) ||
   (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
-$('save-help').textContent=ios
-  ? 'In Safari, open the Share menu and choose Add to Home Screen or Add Bookmark.'
+function refreshHelp(){
+  $('save-help').textContent=ios
+  ? t('ios','In Safari, open the Share menu and choose Add to Home Screen or Add Bookmark.')
   : /Android/.test(navigator.userAgent)
-    ? 'Open your browser menu and choose Add to Home screen or Bookmark.'
-    : 'Press '+(/Mac/.test(navigator.platform)?'⌘':'Ctrl')+' + D to bookmark Radio Vulkan.';
+    ? t('android','Open your browser menu and choose Add to Home screen or Bookmark.')
+    : t('desktop','Press {key} + D to bookmark Radio Vulkan.').replace('{key}',/Mac/.test(navigator.platform)?'⌘':'Ctrl');
+}
+refreshHelp();
 let installPrompt;
 const displayMode=matchMedia('(display-mode: standalone)');
 function refreshSave(){
   $('save').hidden=displayMode.matches || !!navigator.standalone;
-  $('save').querySelector('span').textContent=installPrompt?'Install':'Save';
+  $('save').querySelector('span').textContent=installPrompt?t('install','Install'):t('save','Save');
 }
 refreshSave();
 displayMode.addEventListener?.('change',refreshSave);
@@ -223,7 +355,14 @@ const player=document.querySelector('multimedia-radio-vulkan');
 const code=document.querySelector('code');
 code.textContent=[$('zuix'),player,$('module')].map(e=>e.outerHTML.replace(/ id="(zuix|module)"/,'')).join('\n');
 if(edition)player.setAttribute(':edition',JSON.stringify(edition));
-if(language)player.setAttribute(':language',JSON.stringify(language));
+player.setAttribute(':language',JSON.stringify(stationLocale.language));
+// Only an explicit selection changes the site language. Older editions
+// may temporarily play in a different language.
+player.addEventListener('radio-edition',()=>{
+  const ctx=zuix.context(player);
+  ctx.field('language').on('change',event=>stationLocale.setLanguage(event.target.value));
+},{once:true});
+
 let firstEdition=true;
 player.addEventListener('radio-edition',event=>{
   const {day,lang,latest}=event.detail;
@@ -232,19 +371,32 @@ player.addEventListener('radio-edition',event=>{
   // A visit to the station root should keep following the latest bulletin.
   if(day==='about' || day!==latest || edition===day)url.searchParams.set('edition',day);
   else url.searchParams.delete('edition');
-  if(lang && (language || !firstEdition))url.searchParams.set('lang',lang);
+  // Preserve the preferred language on reload even when this date lacks it.
+  if(language || !firstEdition)url.searchParams.set('lang',stationLocale.language);
   else url.searchParams.delete('lang');
   firstEdition=false;
-  $('about').href='?edition=about'+(lang?'&lang='+encodeURIComponent(lang):'');
   if(url.href!==location.href)history.replaceState(history.state,'',url);
 });
 $('copy').onclick=async()=>{
-  try{await navigator.clipboard.writeText(code.textContent);$('copy').textContent='Copied!'}
-  catch{window.getSelection().selectAllChildren(code);$('copy').textContent='Copy the selected HTML'}
-  setTimeout(()=>$('copy').textContent='Copy HTML',2500);
+  try{await navigator.clipboard.writeText(code.textContent);$('copy').textContent=t('copied','Copied!')}
+  catch{window.getSelection().selectAllChildren(code);$('copy').textContent=t('htmlManual','Copy the selected HTML')}
+  setTimeout(()=>$('copy').textContent=t('copy','Copy HTML'),2500);
 };
+window.addEventListener('station-localized',()=>{
+  updateShare(currentDay,currentLang);
+  refreshSave();
+  refreshHelp();
+  $('copy').textContent=t('copy','Copy HTML');
+  $('action-note').textContent='';
+});
+stationLocale.start();
 $('jump').onclick=()=>{$('embed').open=true};
-if(['#embed','#homegenie'].includes(location.hash))$(location.hash.slice(1)).open=true;
+function openSection(){
+  const section = document.getElementById(location.hash.slice(1));
+  if(section instanceof HTMLDetailsElement) section.open = true;
+}
+openSection();
+window.addEventListener('hashchange', openSection);
 setTimeout(()=>{$('fallback').hidden=!!player.widgetRoot},12000);
 function draw(){
  const canvas=$('sky'),w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
