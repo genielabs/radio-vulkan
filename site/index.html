@@ -109,6 +109,13 @@ h1{font-size:clamp(36px,11vw,68px)}
 <p><strong>Radio Vulkan is not a journalistic publication.</strong> The briefing is generated without human editorial review and may contain errors. Open the transcript for each chapter to check the original sources.</p>
 </div>
 </article>
+<details id="homegenie"><summary>Using Radio Vulkan in HomeGenie</summary>
+<p>Build your own briefing with Radio Vulkan 1.0.7 or later. In HomeGenie, install Radio Vulkan from the widget catalog and enable <strong>Radio Vulkan - News Publisher</strong>. Configure AI Genie and speech synthesis, then open the widget’s preferences and select <strong>Configure</strong>.</p>
+<p><strong>Choose what goes on air.</strong> Add your preferred RSS or Atom feeds, one URL per line. Choose a language and up to eight sections. Generate an edition on demand or schedule it daily, weekly or monthly. Set the time and how many editions to keep.</p>
+<p><strong>Give your station its own style.</strong> Edit the editorial prompt to name your sections, choose topics and set the tone. Edit the illustration prompt to guide the colors, composition and animation. For example, try a science briefing with a conversational host and illustrations inspired by vintage space posters.</p>
+<p>Choose the voice and speaking speed in HomeGenie’s speech synthesis settings. Changes apply to the next edition you generate. Your settings only affect your own station.</p>
+<p>Default prompts on GitHub · <a href="https://github.com/genielabs/radio-vulkan/blob/main/automation/prompts/editorial_prompt.txt">Editorial prompt</a> · <a href="https://github.com/genielabs/radio-vulkan/blob/main/automation/prompts/illustration_prompt.txt">Illustration prompt</a></p>
+</details>
 <details id="embed"><summary>Embed Radio Vulkan on your site</summary>
 <p>Paste this HTML where you want the player. It follows the latest edition automatically. If your site already loads zuix.js, omit the first script.</p>
 <pre><code></code></pre><button type="button" id="copy">Copy HTML</button>
@@ -237,7 +244,7 @@ $('copy').onclick=async()=>{
   setTimeout(()=>$('copy').textContent='Copy HTML',2500);
 };
 $('jump').onclick=()=>{$('embed').open=true};
-if(location.hash==='#embed')$('embed').open=true;
+if(['#embed','#homegenie'].includes(location.hash))$(location.hash.slice(1)).open=true;
 setTimeout(()=>{$('fallback').hidden=!!player.widgetRoot},12000);
 function draw(){
  const canvas=$('sky'),w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
