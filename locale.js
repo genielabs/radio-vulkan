@@ -22,18 +22,25 @@ const stationLocale = (() => {
     return dictionaries.get(code);
   }
 
-  // Dictionaries contain text only. Allow emphasis and a fixed HomeGenie link.
+  // Keep link destinations outside the translation dictionaries.
+  const links = new Map(Object.entries({
+    "[HomeGenie]": "https://homegenie.it/",
+    "[Radio Vulkan]": "https://genielabs.github.io/HomeGenie/#radio",
+    "[AI Genie]": "https://github.com/genielabs/ai-genie#readme",
+    "[Web Publisher]": "https://github.com/genielabs/radio-vulkan/blob/main/automation/Radio-Vulkan-Web-Publisher.hgx",
+    "[GitHub Pages]": "https://pages.github.com/"
+  }));
   function render(el, value) {
     if (el.dataset.localeTarget === 'aria-label') {
       el.setAttribute('aria-label', value);
       return;
     }
-    const parts = value.split(/(\*\*[^*]+\*\*|\[HomeGenie\])/g);
+    const parts = value.split(/(\*\*[^*]+\*\*|\[[^\]]+\])/g);
     el.replaceChildren(...parts.map(part => {
-      if (part === '[HomeGenie]') {
+      if (links.has(part)) {
         const a = document.createElement('a');
-        a.href = 'https://homegenie.it/';
-        a.textContent = 'HomeGenie';
+        a.href = links.get(part);
+        a.textContent = part.slice(1, -1);
         return a;
       }
       if (!part.startsWith('**')) return part;
