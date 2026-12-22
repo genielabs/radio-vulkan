@@ -1,0 +1,172 @@
+{
+  "day": "2026-12-22-060000",
+  "period": "daily",
+  "since": "2026-12-21T06:00:00.4292649+01:00",
+  "language": "it",
+  "tracks": [
+    {
+      "title": "Mondo",
+      "deck": "Esplosioni a Hormuz, vittime in Iraq e aiuti per Gaza",
+      "tab": "Mondo",
+      "text": "Buongiorno e benvenuti a Radio Vulkan. Questa è l’edizione delle sei del mattino di martedì 22 dicembre 2026.\n\nApriamo Mondo con le tensioni nel Golfo. Nelle prime ore di martedì, i Guardiani della rivoluzione iraniani hanno riferito che due petroliere sono esplose dopo aver urtato delle mine. Un episodio sarebbe avvenuto nella parte occidentale dello Stretto di Hormuz, l’altro in quella orientale. In Kuwait, lo stato maggiore ha annunciato operazioni per intercettare missili e droni. La coalizione guidata dall’Arabia Saudita afferma invece di aver distrutto due droni degli Houthi diretti verso la regione di Riad.\n\nNel sud dell’Iraq, il gruppo armato Kataib Hezbollah, sostenuto dall’Iran, attribuisce agli Stati Uniti e a Israele la morte di quattro suoi membri. Lunedì il loro veicolo è stato colpito nella provincia di Dhi Qar. Il console generale iraniano a Bassora riferisce anche della morte di tre cittadini iraniani. Baghdad ne ha condannato l’uccisione. Secondo un funzionario locale citato dall’agenzia di stampa irachena, resta da accertare se si sia trattato di un attacco aereo.\n\nA Gaza, il ministro degli Esteri francese Jean-Noël Barrot ha fatto una breve visita nella Striscia. Ha detto di aver agevolato il passaggio di sette camion carichi di tende per le famiglie palestinesi. Intanto Hamas ha chiesto l’intervento dei mediatori. Il gruppo sostiene che le violazioni del cessate il fuoco siano aumentate con il nuovo governo israeliano guidato da Gadi Eisenkot.",
+      "sources": [
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Two tankers explode in Hormuz, Iran says",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Kuwait says it intercepts missiles and drones",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-says-it-intercepts-missiles-drones"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Saudi-led coalition says it intercepted drones targeting Riyadh",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Baghdad condemns 'assassination' of Iranian citizens in Iraq",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "French foreign minister briefly enters Gaza to help deliver aid",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 73.17573696145125
+    },
+    {
+      "title": "Futuro",
+      "deck": "Dati pubblici sul web, nuovi modelli di IA e chip taiwanesi",
+      "tab": "Futuro",
+      "text": "Per Futuro partiamo da New York, dove la governatrice Kathy Hochul ha posto il veto a una legge sulla raccolta automatizzata di informazioni dal web. Il testo riguardava anche i dati accessibili a tutti. Secondo la Electronic Frontier Foundation, per raccoglierli con programmi automatici sarebbe stato necessario dichiarare chi c’era dietro quegli strumenti e per quale scopo li utilizzava. L’organizzazione, che difende i diritti digitali, ha accolto con favore il veto.\n\nNel campo dell’intelligenza artificiale, OpenAI ha lanciato lunedì un programma chiamato Voyager. Secondo Impact Newswire, consentirà a una selezione di imprese e ricercatori di accedere in anticipo a modelli avanzati di intelligenza artificiale. L’accesso sarà quindi riservato ai partecipanti scelti per il programma.\n\nPer chi usa un traduttore automatico, una difficoltà è dover spiegare più volte il significato dello stesso termine tecnico. È il problema su cui sta lavorando Timekettle, riferisce Impact Newswire. L’obiettivo è permettere ai dispositivi di ricordare informazioni emerse in conversazioni precedenti, come il nome di un prodotto o i dettagli di un progetto aziendale.\n\nA Taiwan suscitano proteste le dichiarazioni del presidente americano Donald Trump sulla produzione di semiconduttori. Secondo New Bloom, parlando dell’origine dei chip, Trump ha indicato prima la Cina e poi Taiwan. Proprio questo riferimento alla Cina ha sollevato obiezioni sull’isola.",
+      "sources": [
+        {
+          "source": "www.eff.org",
+          "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+          "date": "2026-12-21",
+          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+        },
+        {
+          "source": "impactnews-wire.com",
+          "title": "OpenAI Gives Select Firms Early Access to Advanced AI",
+          "date": "2026-12-21",
+          "url": "https://impactnews-wire.com/openai-gives-select-firms-early-access-to-advanced-ai/"
+        },
+        {
+          "source": "impactnews-wire.com",
+          "title": "Timekettle is Tackling a Persistent Problem in AI Translation: Forgetting Past Conversations",
+          "date": "2026-12-21",
+          "url": "https://impactnews-wire.com/timekettle-is-tackling-a-persistent-problem-in-ai-translation-forgetting-past-conversations/"
+        },
+        {
+          "source": "newbloommag.net",
+          "title": "Trump Comments On Semiconductors Lead to Pushback From Taiwan",
+          "date": "2026-12-21",
+          "url": "https://newbloommag.net/2026/12/21/trump-semiconductor-comments/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 72.12358276643991
+    },
+    {
+      "title": "Pianeta",
+      "deck": "MERS in Cina, cianuro in Amazzonia e allevamenti a Calcutta",
+      "tab": "Pianeta",
+      "text": "Pianeta si apre con la salute. La Cina ha comunicato all’Organizzazione mondiale della sanità tre casi confermati di MERS, la sindrome respiratoria mediorientale causata da un coronavirus. Una delle persone contagiate è morta. Secondo l’OMS, che ha dato la notizia domenica, i casi sono stati accertati a Urumqi, capoluogo dello Xinjiang, nel nordovest della Cina. Sono i primi segnalati nel Paese dal 2015.\n\nIn Amazzonia, un’inchiesta della testata brasiliana Agência Pública segnala un pericolo per le comunità indigene. Nelle pozze d’acqua delle aree di estrazione mineraria è presente cianuro. La sostanza, meno costosa del mercurio, può contaminare sia il terreno sia l’acqua. Il rischio per la salute è anche immediato: l’avvelenamento può provocare la morte per asfissia nel giro di pochi minuti.\n\nIn India, nelle zone umide a est di Calcutta, gli allevatori di pesce fanno i conti con la riduzione del flusso di acque reflue che alimenta i loro bacini. Dialogue Earth descrive due problemi lungo i canali: la scarsa manutenzione e il progressivo accumulo di sedimenti. Insieme al calo della portata, rendono più difficile allevare il pesce.\n\nIn Argentina, il Senato ha dato il primo via libera al Trattato di Budapest. Al centro del dibattito ci sono i brevetti nel settore agricolo e nelle biotecnologie. Secondo la testata argentina Tierra Viva, l’accordo è in contrasto con la legislazione nazionale sulle sementi.",
+      "sources": [
+        {
+          "source": "hongkongfp.com",
+          "title": "China tells WHO of first MERS cases since 2015, including death",
+          "date": "2026-12-21",
+          "url": "https://hongkongfp.com/2026/12/21/china-tells-who-of-first-mers-cases-since-2015-including-death/"
+        },
+        {
+          "source": "apublica.org",
+          "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+          "date": "2026-12-21",
+          "url": "https://apublica.org/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/"
+        },
+        {
+          "source": "dialogue.earth",
+          "title": "Kolkata’s sewage-fed fish farming under pressure from canal neglect",
+          "date": "2026-12-21",
+          "url": "https://dialogue.earth/en/water/kolkatas-sewage-fed-fish-farming-under-pressure-from-canal-neglect/"
+        },
+        {
+          "source": "agenciatierraviva.com.ar",
+          "title": "El avance silencioso del Congreso sobre las patentes y semillas en Argentina",
+          "date": "2026-12-21",
+          "url": "https://agenciatierraviva.com.ar/el-avance-silencioso-del-congreso-sobre-las-patentes-y-semillas-en-argentina/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 74.5467120181406
+    },
+    {
+      "title": "Società",
+      "deck": "Rette per anziani, sicurezza in miniera e cinema a Cartagine",
+      "tab": "Società",
+      "text": "Apriamo Società con i costi dell’assistenza agli anziani a Hong Kong. Negli ultimi sette anni, l’85 per cento dei reclami ricevuti dall’autorità per la tutela dei consumatori sulle case di riposo private riguardava contestazioni sulle tariffe. Il dato si riferisce alle segnalazioni arrivate all’autorità, non al totale delle famiglie che utilizzano queste strutture. Lunedì l’organismo ha chiesto ai gestori di rendere più chiari i prezzi e di rafforzare le garanzie per i clienti.\n\nDall’India al Pakistan fino all’Indonesia, un’inchiesta di Deutsche Welle esamina perché il lavoro in miniera continui a costare tante vite. L’analisi si concentra su due aspetti dell’attività estrattiva: le condizioni di sicurezza in cui lavorano i minatori e i controlli sul rispetto delle regole.\n\nNegli Stati Uniti, un giudice del Tennessee ha annullato la condanna per omicidio di Andrew Hayes. L’uomo, originario di Memphis, ha trascorso quasi vent’anni in carcere per un delitto che, secondo quanto riferisce Euronews, non aveva commesso.\n\nChiudiamo con il cinema. A Cartagine, tra i film premiati alla trentasettesima edizione delle Giornate cinematografiche ci sono il siriano Yunan e l’algerino Al-Arabi. Quest’anno il festival ha festeggiato anche i sessant’anni dalla fondazione. A crearlo nel 1966 fu il regista e critico tunisino Taher Cheriaa. Da allora è diventato una delle principali vetrine internazionali per il cinema africano e arabo.\n\nGrazie per essere stati con noi. Un caro saluto da Radio Vulkan e al prossimo appuntamento con le notizie.",
+      "sources": [
+        {
+          "source": "hongkongfp.com",
+          "title": "85% of complaints about Hong Kong elderly care homes involve fee disputes, consumer watchdog says",
+          "date": "2026-12-21",
+          "url": "https://hongkongfp.com/2026/12/21/85-of-complaints-about-hong-kong-elderly-care-homes-involve-fee-disputes-consumer-watchdog-says/"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Why Asia continues to struggle with deadly mining accidents",
+          "date": "2026-12-21",
+          "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "Judge overturns Memphis man's murder conviction after nearly two decades",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/judge-overturns-memphis-mans-murder-conviction-after-nearly-two-decades"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "The end of days: Carthage Film Festival closes with wins for Syria's 'Yunan' and Algeria's 'Al-Arabi'",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/the-end-of-days-carthage-film-festival-closes-with-wins-for-syrias-yunan-and-algerias-al-a"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 77.82131519274377
+    }
+  ]
+}

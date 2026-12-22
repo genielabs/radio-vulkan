@@ -1,0 +1,172 @@
+{
+  "tracks": [
+    {
+      "title": "国际",
+      "deck": "霍尔木兹海峡发生爆炸，伊拉克有人遇难，加沙迎来援助物资",
+      "tab": "国际",
+      "text": "早上好，欢迎收听Radio Vulkan。现在是二〇二六年十二月二十二日，星期二，早上六点的新闻。\n\n国际新闻首先关注海湾地区的紧张局势。星期二凌晨，伊朗伊斯兰革命卫队报告说，两艘油轮触雷后发生爆炸。据称，其中一起发生在霍尔木兹海峡西部，另一起发生在海峡东部。科威特军方总参谋部宣布，已展开拦截导弹和无人机的行动。沙特阿拉伯领导的联军则表示，已摧毁两架飞往利雅得地区的胡塞武装无人机。\n\n在伊拉克南部，伊朗支持的武装组织“真主党旅”指责美国和以色列造成该组织四名成员死亡。星期一，这四人乘坐的车辆在济加尔省遭到袭击。伊朗驻巴士拉总领事还通报说，有三名伊朗公民遇难。伊拉克政府谴责了杀害这三人的行为。伊拉克通讯社援引一名当地官员的话说，这是否是一次空袭，还有待查明。\n\n法国外交部长让-诺埃尔·巴罗对加沙地带进行了短暂访问。他说，在他的协助下，七辆满载帐篷的卡车得以通行，这些帐篷是为巴勒斯坦家庭准备的。与此同时，哈马斯呼吁调解方介入。哈马斯称，自加迪·艾森科特领导的以色列新政府上台以来，违反停火协议的情况有所增加。",
+      "sources": [
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Two tankers explode in Hormuz, Iran says",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Kuwait says it intercepts missiles and drones",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-says-it-intercepts-missiles-drones"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Saudi-led coalition says it intercepted drones targeting Riyadh",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Baghdad condemns 'assassination' of Iranian citizens in Iraq",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "French foreign minister briefly enters Gaza to help deliver aid",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid"
+        },
+        {
+          "source": "www.middleeasteye.net",
+          "title": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+          "date": "2026-12-21",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 81.31795918367347
+    },
+    {
+      "title": "未来",
+      "deck": "网络公开数据、人工智能新模型和台湾芯片",
+      "tab": "未来",
+      "text": "未来板块首先来看美国纽约州。州长凯茜·霍楚尔否决了一项有关自动采集网络信息的法案。法案涵盖的范围也包括所有人都能访问的公开数据。据电子前沿基金会介绍，如果法案生效，使用自动化程序采集这些数据，就必须说明这些工具的使用者是谁，以及使用目的是什么。这个致力于维护数字权利的组织对州长的否决决定表示欢迎。\n\n人工智能方面，OpenAI星期一推出了一项名为“Voyager”的计划。据Impact Newswire报道，这项计划将让部分获选的企业和研究人员提前使用先进的人工智能模型。也就是说，只有入选这项计划的参与者才有提前使用的权限。\n\n对使用自动翻译工具的人来说，有个麻烦就是，同一个专业术语的含义往往得反复解释。据Impact Newswire报道，Timekettle正在着手解决这个问题。目标是让设备记住此前对话中提到的信息，比如产品名称，或是企业某个项目的具体细节。\n\n在台湾，美国总统唐纳德·特朗普有关半导体生产的言论引发抗议。据《破土》报道，特朗普谈到芯片产地时，先提到了中国，随后又提到了台湾。正是他提到中国这一点，在岛内引发了异议。",
+      "sources": [
+        {
+          "source": "www.eff.org",
+          "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+          "date": "2026-12-21",
+          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+        },
+        {
+          "source": "impactnews-wire.com",
+          "title": "OpenAI Gives Select Firms Early Access to Advanced AI",
+          "date": "2026-12-21",
+          "url": "https://impactnews-wire.com/openai-gives-select-firms-early-access-to-advanced-ai/"
+        },
+        {
+          "source": "impactnews-wire.com",
+          "title": "Timekettle is Tackling a Persistent Problem in AI Translation: Forgetting Past Conversations",
+          "date": "2026-12-21",
+          "url": "https://impactnews-wire.com/timekettle-is-tackling-a-persistent-problem-in-ai-translation-forgetting-past-conversations/"
+        },
+        {
+          "source": "newbloommag.net",
+          "title": "Trump Comments On Semiconductors Lead to Pushback From Taiwan",
+          "date": "2026-12-21",
+          "url": "https://newbloommag.net/2026/12/21/trump-semiconductor-comments/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 77.60099773242631
+    },
+    {
+      "title": "地球",
+      "deck": "中国报告中东呼吸综合征病例，亚马孙地区发现氰化物，加尔各答养鱼业面临困难",
+      "tab": "地球",
+      "text": "地球板块首先关注健康话题。中国向世界卫生组织通报了三例中东呼吸综合征确诊病例。这种疾病简称MERS，由一种冠状病毒引起。其中一名感染者已经死亡。世卫组织星期天公布这一消息时说，这些病例是在中国西北部的新疆首府乌鲁木齐确诊的。这是中国自二〇一五年以来首次报告这种疾病的病例。\n\n在亚马孙地区，巴西媒体Agência Pública的一项调查指出，当地原住民社区正面临一种威胁。采矿区的水坑里发现了氰化物。这种物质比汞便宜，既可能污染土壤，也可能污染水源。它还可能对健康构成直接威胁：一旦中毒，短短几分钟内就可能因窒息而死亡。\n\n在印度加尔各答以东的湿地，养鱼户正面临一个难题：流入鱼塘的污水越来越少。据“对话地球”报道，沿途的水渠存在两个问题，一是缺乏维护，二是泥沙不断淤积。加上水流量减少，养鱼变得更加困难。\n\n在阿根廷，参议院初步批准了《布达佩斯条约》。争论的焦点是农业和生物技术领域的专利问题。据阿根廷媒体Tierra Viva报道，这项条约与阿根廷国内的种子法规相抵触。",
+      "sources": [
+        {
+          "source": "hongkongfp.com",
+          "title": "China tells WHO of first MERS cases since 2015, including death",
+          "date": "2026-12-21",
+          "url": "https://hongkongfp.com/2026/12/21/china-tells-who-of-first-mers-cases-since-2015-including-death/"
+        },
+        {
+          "source": "apublica.org",
+          "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+          "date": "2026-12-21",
+          "url": "https://apublica.org/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/"
+        },
+        {
+          "source": "dialogue.earth",
+          "title": "Kolkata’s sewage-fed fish farming under pressure from canal neglect",
+          "date": "2026-12-21",
+          "url": "https://dialogue.earth/en/water/kolkatas-sewage-fed-fish-farming-under-pressure-from-canal-neglect/"
+        },
+        {
+          "source": "agenciatierraviva.com.ar",
+          "title": "El avance silencioso del Congreso sobre las patentes y semillas en Argentina",
+          "date": "2026-12-21",
+          "url": "https://agenciatierraviva.com.ar/el-avance-silencioso-del-congreso-sobre-las-patentes-y-semillas-en-argentina/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 74.22789115646259
+    },
+    {
+      "title": "社会",
+      "deck": "养老院收费、矿山安全和迦太基电影节",
+      "tab": "社会",
+      "text": "社会板块首先关注香港的养老服务费用。过去七年，香港消费者委员会收到的有关私营安老院的投诉中，百分之八十五涉及收费争议。这个比例是根据消委会收到的投诉计算的，并不是说所有使用这些安老院服务的家庭中，有百分之八十五遇到了收费争议。星期一，消委会呼吁安老院经营者更清楚地列明收费标准，并加强对消费者权益的保障。\n\n从印度、巴基斯坦到印度尼西亚，德国之声的一项调查探讨了为什么至今仍有这么多人在矿井作业中丧生。调查重点关注采矿业的两个方面：一是矿工的作业安全条件，二是对安全规定执行情况的监督检查。\n\n在美国，田纳西州一名法官撤销了对安德鲁·海斯的谋杀罪判决。海斯来自孟菲斯，因这起案件坐了将近二十年的牢。据欧洲新闻台报道，这起罪行并不是他犯下的。\n\n最后来看电影方面的消息。在迦太基举行的第三十七届迦太基电影节上，获奖作品包括叙利亚影片《尤南》和阿尔及利亚影片《阿拉比》。今年，电影节还迎来了创办六十周年。一九六六年，突尼斯导演兼影评人塔赫尔·谢里亚创办了这个电影节。如今，它已成为非洲和阿拉伯电影在国际上最重要的展示平台之一。\n\n感谢您的收听。Radio Vulkan向您致以亲切的问候，我们下次新闻节目再见。",
+      "sources": [
+        {
+          "source": "hongkongfp.com",
+          "title": "85% of complaints about Hong Kong elderly care homes involve fee disputes, consumer watchdog says",
+          "date": "2026-12-21",
+          "url": "https://hongkongfp.com/2026/12/21/85-of-complaints-about-hong-kong-elderly-care-homes-involve-fee-disputes-consumer-watchdog-says/"
+        },
+        {
+          "source": "rss.dw.com",
+          "title": "Why Asia continues to struggle with deadly mining accidents",
+          "date": "2026-12-21",
+          "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "Judge overturns Memphis man's murder conviction after nearly two decades",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/judge-overturns-memphis-mans-murder-conviction-after-nearly-two-decades"
+        },
+        {
+          "source": "www.euronews.com",
+          "title": "The end of days: Carthage Film Festival closes with wins for Syria's 'Yunan' and Algeria's 'Al-Arabi'",
+          "date": "2026-12-21",
+          "url": "https://www.euronews.com/2026/12/21/the-end-of-days-carthage-film-festival-closes-with-wins-for-syrias-yunan-and-algerias-al-a"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 87.53111111111112
+    }
+  ],
+  "day": "2026-12-22-060000",
+  "period": "daily",
+  "since": "2026-12-21T06:00:00.4292649+01:00",
+  "language": "zh-CN"
+}
