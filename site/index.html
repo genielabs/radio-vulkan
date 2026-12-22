@@ -140,7 +140,7 @@ details[open] summary{margin-bottom:20px}
 </head>
 <body>
 <nav><a href="https://homegenie.it/"><svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 32 17 14l5 4 5-4 15 18H2Z M15 8Q22 1 29 8 M10 4Q22-6 34 4"/></svg>HomeGenie</a>
-<div class="links"><a href="#embed" id="jump"><span data-locale-id="embedNav">Embed</span></a><a href="https://genielabs.github.io/HomeGenie/#radio">Playground ↗</a></div></nav>
+<div class="links"><a href="?edition=about#player" id="about">About</a><a href="https://genielabs.github.io/HomeGenie/#radio">Playground ↗</a></div></nav>
 <header>
 <canvas id="sky" aria-hidden="true"></canvas>
 <div class="intro"><small><svg width="32" height="22" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 9v4m7-8v12M16 0v22M23 4v14m7-10v6"/></svg><span data-locale-id="demo">AI-POWERED AUTOMATION DEMO</span></small>
@@ -416,16 +416,33 @@ const code=document.querySelector('code');
 code.textContent=[$('zuix'),player,$('module')].map(e=>e.outerHTML.replace(/ id="(zuix|module)"/,'')).join('\n');
 if(edition)player.setAttribute(':edition',JSON.stringify(edition));
 player.setAttribute(':language',JSON.stringify(stationLocale.language));
-// Only an explicit selection changes the site language. Older editions
-// may temporarily play in a different language.
+// Only an explicit About click requests playback. Deep links stay silent.
+let playIntro=false;
 player.addEventListener('radio-edition',()=>{
   const ctx=zuix.context(player);
-  ctx.field('language').on('change',event=>stationLocale.setLanguage(event.target.value));
+  const menu=ctx.field('edition').get();
+  menu.addEventListener('change',()=>{playIntro=false});
+  ctx.field('language').on('change',event=>{
+    playIntro=false;
+    // A date with fewer languages must not change the site preference.
+    stationLocale.setLanguage(event.target.value);
+  });
+  $('about').onclick=event=>{
+    if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+    event.preventDefault();
+    menu.value='about';
+    menu.dispatchEvent(new Event('change',{bubbles:true}));
+    playIntro=true;
+    $('player').scrollIntoView({block:'nearest'});
+  };
 },{once:true});
 
 let firstEdition=true;
 player.addEventListener('radio-edition',event=>{
   const {day,lang,latest}=event.detail;
+  const start=playIntro && day==='about';
+  playIntro=false;
+  if(start)zuix.context(player).field('play').get().click();
   updateShare(day,lang);
   const url=new URL(location.href);
   // A visit to the station root should keep following the latest bulletin.
@@ -450,7 +467,6 @@ window.addEventListener('station-localized',()=>{
   $('action-note').textContent='';
 });
 stationLocale.start();
-$('jump').onclick=()=>{$('embed').open=true};
 function openSection(){
   const section = document.getElementById(location.hash.slice(1));
   if(section instanceof HTMLDetailsElement) section.open = true;

@@ -17,7 +17,6 @@
   "optional": "All you need to listen at home is HomeGenie and Radio Vulkan. Web Publisher is optional and lets you share your editions on the web.",
   "paste": "Paste this HTML where you want the player. It follows the latest edition automatically. If your site already loads zuix.js, omit the first script.",
   "security": "Serve your page over HTTPS. Allow scripts from cdn.jsdelivr.net and genielabs.github.io, and allow requests, images and audio from genielabs.github.io in your content security policy. If you host the files elsewhere, enable CORS on the servers that serve the module and editions.",
-  "embedNav": "Embed",
   "demo": "AI-POWERED AUTOMATION DEMO",
   "unavailable": "Player unavailable.",
   "index": "View the edition index",

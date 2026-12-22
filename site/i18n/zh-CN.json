@@ -17,7 +17,6 @@
   "optional": "在家收听只需 HomeGenie 和 Radio Vulkan。只有想在网上分享节目时才需要 Web Publisher。",
   "paste": "将这段 HTML 粘贴到想放置播放器的位置。播放器会自动加载最新一期。如果网站已加载 zuix.js，请省略第一个脚本。",
   "security": "请通过 HTTPS 提供页面。在网站的内容安全策略中，允许加载来自 cdn.jsdelivr.net 和 genielabs.github.io 的脚本，允许向 genielabs.github.io 发送请求并加载其图片和音频。如果文件托管在其他地方，请在提供模块和节目的服务器上启用 CORS。",
-  "embedNav": "嵌入",
   "demo": "AI 自动化演示",
   "unavailable": "播放器暂不可用。",
   "index": "查看节目列表",

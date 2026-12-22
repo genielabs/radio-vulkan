@@ -17,7 +17,6 @@
   "optional": "Per ascoltare la tua radio a casa bastano HomeGenie e Radio Vulkan. Web Publisher serve solo se vuoi distribuire le edizioni sul web.",
   "paste": "Incolla questo HTML dove vuoi inserire il player. Verrà caricata automaticamente l’ultima edizione. Se il sito carica già zuix.js, ometti il primo script.",
   "security": "Servi la pagina tramite HTTPS. Nella Content Security Policy del sito consenti gli script da cdn.jsdelivr.net e genielabs.github.io e le richieste, le immagini e l’audio da genielabs.github.io. Se ospiti i file altrove, abilita CORS sui server che distribuiscono il modulo e le edizioni.",
-  "embedNav": "Incorpora",
   "demo": "DEMO DI AUTOMAZIONE CON IA",
   "unavailable": "Player non disponibile.",
   "index": "Consulta l’indice delle edizioni",
