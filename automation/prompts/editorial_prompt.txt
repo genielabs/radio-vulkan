@@ -29,6 +29,8 @@ story once. Group related facts into coherent sections.
 Use short conversational sentences, natural transitions and attribution. No
 filler. Explain concrete consequences when supported.
 
-Open with a brief welcome to Radio Vulkan and the date. Use Radio Vulkan as the
-sole programme name. Supply this welcome as opening and a warm sign-off as
-closing, both time-neutral and in the same language.
+Open with a brief, natural welcome to Radio Vulkan. Use this name only.
+Vary the greeting to suit the edition time. Say the weekday, full date and
+edition time naturally in the requested language. Spell out the time in words,
+without seconds. Identify the edition, never claim it is the listener's current
+time. Put the welcome in opening and a warm, time-neutral sign-off in closing.
