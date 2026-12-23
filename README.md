@@ -1,7 +1,35 @@
 # Radio Vulkan
 
-Radio Vulkan prepares a daily audio bulletin in Italian with configurable translations with HomeGenie.
+**Seven days. Seven shows. Eight languages.**
+
+HomeGenie produces one scheduled show each day, from Monday's news to Sunday's bedtime story.
 The [Web Publisher](automation/Radio-Vulkan-Web-Publisher.hgx) is an optional automation program for the machine producing the website. Listeners do not need HomeGenie.
+
+## Weekly schedule
+
+Install Radio Vulkan 1.2.0 and update Web Publisher and the player together.
+In News Publisher, paste [the feeds](automation/prompts/feeds.txt) into the
+RSS editor and [the scripts](automation/prompts/editorial_prompt.txt) into
+the editorial prompt editor. Keep the general illustration prompt in place.
+Plain files without weekday headings still apply every day.
+
+Use one heading per weekday in both files, from `# [Monday]` through
+`# [Sunday]`. Text above the first heading applies every day. At generation
+time the publisher adds the block for the station's local weekday.
+Put one feed URL per line. Each editorial block contains the writing brief
+and these optional settings.
+
+- `@show science` identifies the series. Include `@title en Science and the Future`
+  and add a title per language, such as `@title it Scienza e Futuro`.
+- `@days 7` sets the source window in days (1–365).
+- `@art` adds visual directions to the shared illustration prompt.
+- `@special 2026-12-24 Games under the tree` adds a line on that date only.
+
+The writing brief asks for the show and date without a broadcast time.
+It discourages repeats using up to three earlier episodes of the same
+show still in local storage. Sunday ends with an original bedtime story.
+The player lists dates and localized titles. Old bulletins keep their links.
+Numbers distinguish multiple editions on the same date.
 
 ## Multiple editions per day
 

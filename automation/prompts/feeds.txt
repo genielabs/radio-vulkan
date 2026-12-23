@@ -1,0 +1,71 @@
+# Radio Vulkan - one RSS/Atom URL per line.
+
+# [Monday]
+https://www.euronews.com/rss?format=mrss&level=theme&name=news
+https://rss.dw.com/rdf/rss-en-world
+https://www.middleeasteye.net/rss
+https://globalvoices.org/feed/
+https://impactnews-wire.com/feed/
+https://360info.org/feed/
+https://www.pressenza.com/-/region/asia/feed/
+https://hongkongfp.com/feed/
+https://newbloommag.net/feed/
+https://www.himalmag.com/feed/
+https://daraj.media/en/feed/
+https://apublica.org/feed/
+https://agenciatierraviva.com.ar/feed/
+https://journals.plos.org/plosmedicine/feed/atom
+https://journals.plos.org/plosbiology/feed/atom
+https://dialogue.earth/en/feed/
+https://www.eea.europa.eu/en/rss.xml
+https://www.eff.org/rss/updates.xml
+https://smex.org/feed/
+https://www.linuxfoundation.org/blog/rss.xml
+https://blogs.loc.gov/music/feed/
+https://culture.ec.europa.eu/rss.xml
+
+# [Tuesday]
+https://www.budgetbytes.com/feed/
+https://www.justonecookbook.com/feed/
+https://www.themediterraneandish.com/feed/
+
+# [Wednesday]
+https://www.nasa.gov/feed/
+https://www.esa.int/rssfeed/Our_Activities/Space_Science
+https://journals.plos.org/plosbiology/feed/atom
+https://journals.plos.org/ploscompbiol/feed/atom
+https://news.mit.edu/rss/topic/artificial-intelligence2
+https://www.nist.gov/news-events/news/rss.xml
+https://www.science.org.au/rss.xml
+https://www.usgs.gov/news/all/feed
+
+# [Thursday]
+https://godotengine.org/rss.xml
+https://www.gamingonlinux.com/article_rss.php
+https://www.scummvm.org/feeds/atom/
+https://www.recalbox.com/rss.xml
+https://play0ad.com/feed/
+https://www.raspberrypi.com/news/feed/
+
+# [Friday]
+https://whc.unesco.org/en/news/rss/
+https://www.nps.gov/feeds/getNewsRSS.htm?id=yell
+https://www.theworldinmypocket.co.uk/feed/
+https://www.earthtrekkers.com/feed/
+https://www.nomadicmatt.com/travel-blog/feed/
+https://blogs.loc.gov/international-collections/feed/
+
+# [Saturday]
+https://www.archaeology.org/feed/
+https://www.archaeology.wiki/feed/
+https://blogs.loc.gov/folklife/feed/
+https://blogs.loc.gov/maps/feed/
+https://blogs.loc.gov/inside_adams/feed/
+https://www.usgs.gov/news/all/feed
+
+# [Sunday]
+https://blogs.loc.gov/families/feed/
+https://journals.plos.org/plosbiology/feed/atom
+https://www.nasa.gov/feed/
+https://blogs.loc.gov/folklife/feed/
+https://www.nps.gov/feeds/getNewsRSS.htm?id=yell

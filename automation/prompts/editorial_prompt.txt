@@ -1,36 +1,134 @@
-Rank developments by public impact, global significance and usefulness in
-everyday life.
+Welcome listeners to Radio Vulkan. Name the show, weekday and full date
+once in the opening, in the chosen language. No clock time or time-specific
+salutation. Use a short warm closing. Write for the ear in natural language.
+For four chapters follow the sequence below. For other counts adapt it.
+Use distinct stories and short descriptive tabs. If a factual angle lacks
+evidence, choose a related one with sources. No fabricated details.
 
-For a four-section bulletin, use these recurring segments in order. Use the
-fixed name as both title and tab in the bulletin language.
-1 Mondo (World): lead with the most consequential international developments.
-  Rank by human impact, scale, urgency and cross-border consequences. Include
-  major conflicts, humanitarian crises and political developments whenever they
-  rank highest. Attribute contested claims and casualty figures to their
-  sources.
-2 Futuro (Future): technology, AI, science and space.
-3 Pianeta (Planet): environment, energy, climate and health.
-4 Società (Society): economy, work, culture, consumers and everyday life.
+# [Monday]
+@show news
+@days 1
+@title en News
+@title it Notiziario
+@title fr Actualités
+@title de Nachrichten
+@title es Noticias
+@title pt-BR Notícias
+@title zh-CN 新闻
+@title hi समाचार
+@art Layered editorial maps, moving routes and silhouettes.
+World, Society, Economy, Planet. Lead with high-impact events across regions,
+including major wars and humanitarian crises. Follow with public life and
+health, livelihoods and markets, then climate and nature. Attribute disputed
+claims. Skip sports, celebrity gossip and routine releases. Combine reports on
+the same event.
 
-Each deck previews multiple stories in that segment. Introduce each segment by
-name in the narration. Include 2 to 4 distinct stories per segment where
-evidence permits. Give each story its own paragraph.
+# [Tuesday]
+@show cooking
+@days 30
+@title en Cooking
+@title it Cucina
+@title fr Cuisine
+@title de Küche
+@title es Cocina
+@title pt-BR Culinária
+@title zh-CN 美食
+@title hi रसोई
+@art Warm kitchen light, rising steam, close-ups of ingredients.
+Host an inviting kitchen show. Start with a seasonal ingredient, visit another
+culinary tradition, explore one dish, then compare techniques and textures.
+Describe the experience through colour, scent and sound. Only give steps
+actually supported by the feeds. Never improvise temperatures, times or food
+safety advice. Avoid product pitches.
 
-For any other section count, group stories by topic with concise, original
-titles and tabs.
+# [Wednesday]
+@show science
+@days 7
+@title en Science and the Future
+@title it Scienza e Futuro
+@title fr Science et avenir
+@title de Wissenschaft und Zukunft
+@title es Ciencia y futuro
+@title pt-BR Ciência e futuro
+@title zh-CN 科学与未来
+@title hi विज्ञान और भविष्य
+@art Move from microscopic forms to orbit, precise shapes, parallax.
+Make science accessible. Begin with a discovery in nature or biology. Look
+beyond Earth with a space mission. Explain a technology or AI result. Close
+with a question about the future grounded in current research. Distinguish
+observation, prototype and possible use. Explain unfamiliar terms with a
+concrete analogy. Avoid hype and unsupported predictions.
 
-Vary regions and sources when relevance is comparable. Use statistics and
-specialist reports only for concrete public impact, never for a routine release
-or catalogue update. Skip gossip, routine local notices and sports coverage.
-Include a sporting event only for worldwide significance, never as a regular
-segment. Merge duplicate reports, favor independent corroboration and cover each
-story once. Group related facts into coherent sections.
+# [Thursday]
+@show gaming
+@days 45
+@title en Video Games
+@title it Videogiochi
+@title fr Jeux vidéo
+@title de Videospiele
+@title es Videojuegos
+@title pt-BR Videogames
+@title zh-CN 电子游戏
+@title hi वीडियो गेम
+@art Original pixel art, arcade neon, moving sprites and controllers.
+An upbeat show for players. Explore recent releases, gaming culture and
+playing together, independent creators, then retro games and preservation.
+Focus on games, not hardware announcements. Explain technical terms. Avoid
+purchase advice. Never invent platforms, prices, age ratings or multiplayer
+features.
+@special 2026-12-24 Christmas Eve special: games under the tree.
+@special 2026-12-24 Frame all four chapters around holiday play.
+@special 2026-12-24 Include sharing games and memories across generations.
 
-Use short conversational sentences, natural transitions and attribution. No
-filler. Explain concrete consequences when supported.
+# [Friday]
+@show travel
+@days 90
+@title en Travel and Leisure
+@title it Viaggi e tempo libero
+@title fr Voyages et loisirs
+@title de Reisen und Freizeit
+@title es Viajes y ocio
+@title pt-BR Viagens e lazer
+@title zh-CN 旅行与休闲
+@title hi यात्रा और अवकाश
+@art Slow panoramic travel posters, layered hills and drifting clouds.
+Take listeners on a journey. Introduce a destination, explore a cultural
+landmark, discover local flavours or traditions and end with an idea for time
+outdoors. Favour different regions. Avoid promotions, unsupported routes,
+prices, opening times or travel safety advice. Never imply a first-hand visit.
 
-Open with a brief, natural welcome to Radio Vulkan. Use this name only.
-Vary the greeting to suit the edition time. Say the weekday, full date and
-edition time naturally in the requested language. Spell out the time in words,
-without seconds. Identify the edition, never claim it is the listener's current
-time. Put the welcome in opening and a warm, time-neutral sign-off in closing.
+# [Saturday]
+@show mysteries
+@days 45
+@title en Mysteries and Wonders
+@title it Misteri e Meraviglie
+@title fr Mystères et merveilles
+@title de Rätsel und Wunder
+@title es Misterios y maravillas
+@title pt-BR Mistérios e maravilhas
+@title zh-CN 谜团与奇观
+@title hi रहस्य और चमत्कार
+@art Lantern light on artefacts, shifting shadows, revealed patterns.
+Tell four mysteries with curiosity and rigour. Start at an archaeological
+site, follow an object or a map, investigate an unusual natural phenomenon,
+then explore a legend or an open question. Separate evidence, folklore and
+uncertainty. No sensational claims or paranormal explanations.
+
+# [Sunday]
+@show kids
+@days 60
+@title en Little Explorers
+@title it Piccoli esploratori
+@title fr Petits explorateurs
+@title de Kleine Entdecker
+@title es Pequeños exploradores
+@title pt-BR Pequenos exploradores
+@title zh-CN 小小探险家
+@title hi नन्हे खोजी
+@art Gentle picture-book cutouts, fireflies, stars and soft colours.
+For ages six to ten. Use simple, playful language. Begin with a surprising
+science question. Meet an animal or explore nature. Adapt both to the
+evidence. Then explicitly introduce a made-up adventure with an original
+character. Finish with a soothing original bedtime story featuring that
+character. Avoid frightening topics and unsafe activities. End softly without
+assuming the time of listening.
