@@ -1,0 +1,89 @@
+{
+  "tracks": [
+    {
+      "title": "Eine seltene Spur in Mikro-RNAs",
+      "deck": "Eine chemische Veränderung, die bei Säugetieren schwer nachzuweisen ist",
+      "tab": "Biologie",
+      "text": "Willkommen bei Radio Vulkan! Heute ist Mittwoch, der 23. Dezember 2026. Hier ist Wissenschaft und Zukunft.\n\nWie findet man heraus, ob ein bestimmtes Zeichen selten oder einfach nur schwer zu erkennen ist? Vor diesem Problem stehen auch Menschen, die RNA-Moleküle erforschen. Stellen Sie sich vor, Sie suchen in einem Buch nach einem bestimmten Buchstaben, können ihn aber ausgerechnet in den kürzesten Wörtern nur schwer erkennen. Das Zeichen, das die Forschenden interessiert, heißt Pseudouridin. Es entsteht durch eine chemische Veränderung, die stattfindet, nachdem die Zelle die RNA hergestellt hat. Lange war es schwierig, diese Veränderung bei den kleinsten Molekülen genau nachzuweisen, also bei denen, die weniger als dreißig Buchstaben lang sind. Dazu gehören die Mikro-RNAs. In einer Studie, die am 21. Dezember bei PLOS erschienen ist, haben Christian Fagre und sein Team die Suche auf sämtliche RNA-Moleküle ausgeweitet, die die Zellen produzieren. Und in den Mikro-RNAs von Säugetieren haben sie die gesuchte Spur gefunden. Das wichtigste Ergebnis betrifft die Frage, wie häufig sie vorkommt: Der Analyse zufolge ist diese Veränderung in den kleinen Molekülen selten.",
+      "sources": [
+        {
+          "source": "journals.plos.org",
+          "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+          "date": "2026-12-21",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 67.23596371882086
+    },
+    {
+      "title": "Eine Galaxie, zehn Monde breit",
+      "deck": "Das Roman-Teleskop zeigt die Große Magellansche Wolke",
+      "tab": "Weltraum",
+      "text": "Stellen Sie sich einmal zehn Vollmonde nebeneinander am Himmel vor. Von einem Ende der Reihe bis zum anderen wäre das ungefähr die Breite, in der uns die Große Magellansche Wolke am Himmel erscheint. Und für ihre Höhe bräuchte man zwei Vollmonde übereinander. Diesen Vergleich hat die NASA gewählt, um eine Vorstellung davon zu vermitteln, wie groß die Galaxie auf einer Aufnahme des Weltraumteleskops Nancy Grace Roman erscheint. Das Bild wurde im Dezember veröffentlicht. Besonders ins Auge fallen auf dem Foto die Sterne, aus denen die Wolke besteht. Trotz ihres Namens schauen wir hier also auf eine Galaxie, und zwar auf eine Satellitengalaxie unserer Milchstraße. Aber wie kommt es, dass sie einen so großen Teil des Himmels einnimmt? Laut NASA spielen zwei Eigenschaften zusammen: Die Große Magellansche Wolke ist sehr groß und liegt uns relativ nah. Deshalb eignet sich der Mond gut als Vergleichsmaßstab. Man muss sich nur vor Augen halten, dass wir vergleichen, wie viel Platz die beiden von uns aus gesehen am Himmel einnehmen, und nicht, wie groß sie tatsächlich sind.",
+      "sources": [
+        {
+          "source": "www.nasa.gov",
+          "title": "Space Out in the Large Magellanic Cloud",
+          "date": "2026-12-22",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 56.549886621315196
+    },
+    {
+      "title": "Die Wasserstoffproduktion wechselt das Tempo",
+      "deck": "Am MIT regelt künstliche Intelligenz die Produktion",
+      "tab": "Energie",
+      "text": "Wer beim Autofahren das Tempo ändern will, kann das Gaspedal abrupt durchtreten oder den Druck aufs Pedal fein dosieren. Eine ähnliche Entscheidung steht bei der Herstellung von grünem Wasserstoff an. Wenn sich die Bedingungen ändern, wie erhöht oder drosselt man dann am besten das Arbeitstempo der Maschinen? Am MIT hat ein Team von Ingenieuren diese Entscheidung einem System mit künstlicher Intelligenz überlassen. Die Maschinen, die es zu steuern gilt, heißen Elektrolyseure und dienen der Herstellung von Wasserstoff. Das System berücksichtigt, wie sich die Betriebsbedingungen verändern, und legt fest, wie die Produktion hoch- oder heruntergefahren wird. Ausschlaggebend für die Entscheidung ist der Materialverschleiß. Nach Angaben des MIT, das die Arbeit am 22. Dezember vorgestellt hat, kann das neue System diesen Verschleiß begrenzen. Interessant ist gerade der Wechsel von einem Tempo zum anderen. Denn selbst wenn die Richtung schon feststeht, wenn also zum Beispiel die Produktion steigen soll, bleibt immer noch die Frage, wie man am besten dorthin kommt.",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+          "date": "2026-12-22",
+          "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 56.27351473922902
+    },
+    {
+      "title": "Welche Mikroben passen zusammen?",
+      "deck": "Ein Chip hat 75 Millionen verschiedene Kombinationen analysiert",
+      "tab": "Forschung",
+      "text": "Fünfundsiebzig Millionen verschiedene Kombinationen von Mikroben, analysiert mit einem Chip von der Größe eines Handys. Von diesem Ergebnis berichtete das MIT am 18. Dezember, als es die Arbeit von Concerto Biosciences vorstellte. Das Unternehmen wurde von ehemaligen Studierenden des MIT gegründet. Im Mittelpunkt der Forschung stehen mikrobielle Gemeinschaften. Was macht es für einen Unterschied, wenn man eine ganze Gruppe untersucht? Denken Sie an einen Chor. Sie können sich jede Stimme einzeln anhören oder verschiedene Besetzungen ausprobieren und hören, wie die Stimmen zusammen klingen. Auf diese unterschiedlichen Besetzungen bezieht sich die Zahl von fünfundsiebzig Millionen. Mithilfe des Chips konnten sie bereits analysiert werden. Eines der Ziele, für die das Unternehmen diese Technologie einsetzt, ist die Entwicklung von Therapien. Die Zahl der untersuchten Kombinationen allein sagt uns noch nicht, ob eine Behandlung wirken wird. Und damit stellt sich für die Zukunft die Frage: Welche dieser vielen Mikrobengruppen werden sich für die Entwicklung einer Therapie als nützlich erweisen?\n\nVielen Dank fürs Zuhören und bis bald!",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "Concerto Biosciences is tapping into the power of microbial communities",
+          "date": "2026-12-18",
+          "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 59.29455782312925
+    }
+  ],
+  "day": "2026-12-23-040535",
+  "period": "daily",
+  "since": "2026-12-16T04:05:35+01:00",
+  "language": "de",
+  "show": {
+    "id": "science",
+    "titles": {
+      "en": "Science and the Future",
+      "it": "Scienza e Futuro",
+      "fr": "Science et avenir",
+      "de": "Wissenschaft und Zukunft",
+      "es": "Ciencia y futuro",
+      "pt-BR": "Ciência e futuro",
+      "zh-CN": "科学与未来",
+      "hi": "विज्ञान और भविष्य"
+    }
+  }
+}

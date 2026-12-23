@@ -1,0 +1,89 @@
+{
+  "tracks": [
+    {
+      "title": "Uma marca rara nos microRNAs",
+      "deck": "Nos mamíferos, uma modificação química difícil de detectar",
+      "tab": "Biologia",
+      "text": "Boas-vindas à Rádio Vulkan! Hoje é quarta-feira, 23 de dezembro de 2026. Está no ar Ciência e Futuro.\n\nComo saber se uma marca é rara ou se é apenas difícil de enxergar? Esse é um problema que também aparece para quem estuda as moléculas de RNA. Imagine que você está procurando uma letra específica em um livro, mas tem dificuldade para ler essa letra justamente nas palavras mais curtas. A marca que interessa aos pesquisadores se chama pseudouridina. Ela é o resultado de uma modificação química que acontece depois que a célula produz o RNA. Durante muito tempo, foi difícil identificar com precisão essa modificação nas moléculas menores, aquelas com menos de trinta letras. Entre elas estão os microRNAs. Em um estudo publicado em 21 de dezembro na PLOS, Christian Fagre e seus colegas ampliaram a busca para incluir todo o conjunto de RNAs produzidos pelas células. E, nos microRNAs dos mamíferos, encontraram a marca que procuravam. O principal resultado diz respeito à frequência com que ela aparece: segundo a análise dos pesquisadores, nessas pequenas moléculas, a modificação é rara.",
+      "sources": [
+        {
+          "source": "journals.plos.org",
+          "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+          "date": "2026-12-21",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 65.79210884353742
+    },
+    {
+      "title": "Uma galáxia com dez luas de largura",
+      "deck": "O telescópio Roman registra a Grande Nuvem de Magalhães",
+      "tab": "Espaço",
+      "text": "Tente imaginar dez luas cheias lado a lado no céu. De uma ponta à outra dessa fileira, você teria mais ou menos a largura aparente da Grande Nuvem de Magalhães. E, para cobrir toda a altura, seriam necessárias duas luas, uma em cima da outra. Foi essa a comparação que a NASA escolheu para dar uma ideia das dimensões dessa galáxia em uma imagem do telescópio espacial Nancy Grace Roman, divulgada em dezembro. Na foto, o que chama a atenção são as estrelas que povoam a Nuvem. Apesar do nome, portanto, estamos olhando para uma galáxia e, mais do que isso, uma galáxia satélite da nossa Via Láctea. Mas como é que ela consegue ocupar uma área tão grande do céu? Segundo a NASA, duas características se combinam: a Grande Nuvem é muito grande e fica relativamente perto de nós. É por isso que a Lua é uma boa referência para essa comparação, desde que a gente se lembre de que estamos medindo quanto espaço as duas parecem ocupar no céu, e não o tamanho real de cada uma.",
+      "sources": [
+        {
+          "source": "www.nasa.gov",
+          "title": "Space Out in the Large Magellanic Cloud",
+          "date": "2026-12-22",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 53.09972789115646
+    },
+    {
+      "title": "O hidrogênio muda de ritmo",
+      "deck": "No MIT, a inteligência artificial regula a produção",
+      "tab": "Energia",
+      "text": "Quando a gente dirige, para passar de uma velocidade a outra, pode pisar de uma vez no acelerador ou dosar a pressão no pedal. Uma escolha parecida aparece na produção de hidrogênio verde. Quando as condições mudam, qual é a melhor maneira de aumentar ou diminuir o ritmo de trabalho das máquinas? No MIT, um grupo de engenheiros deixou essa decisão a cargo de um sistema de inteligência artificial. As máquinas que precisam desse ajuste se chamam eletrolisadores e servem para produzir hidrogênio. O sistema leva em conta as mudanças nas condições de operação e determina como aumentar ou reduzir a produção. O critério que orienta essa escolha é o desgaste dos materiais. Segundo o MIT, que apresentou o trabalho em 22 de dezembro, o novo sistema consegue reduzir a deterioração desses materiais. O interessante é justamente a passagem de um ritmo para outro. Mesmo quando já se decidiu o que fazer, por exemplo, aumentar a produção, ainda é preciso escolher como chegar lá.",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+          "date": "2026-12-22",
+          "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 52.88843537414966
+    },
+    {
+      "title": "Quais micróbios combinar?",
+      "deck": "Um chip analisou 75 milhões de combinações diferentes",
+      "tab": "Pesquisa",
+      "text": "Setenta e cinco milhões de combinações diferentes de micróbios, analisadas com um chip do tamanho de um celular. Foi esse o resultado que o MIT divulgou em 18 de dezembro, ao apresentar o trabalho da Concerto Biosciences, uma empresa fundada por ex-alunos do instituto. O foco da pesquisa são as comunidades microbianas. Para entender o que muda quando se estuda um grupo, pense em um coral. Você pode ouvir uma voz de cada vez ou experimentar diferentes formações e ouvir como as vozes soam juntas. É a essas diferentes formações que se refere o número de setenta e cinco milhões. O chip já permitiu analisar todas elas, enquanto o desenvolvimento de tratamentos é um dos objetivos da empresa ao usar essa tecnologia. O número de combinações examinadas, por si só, não diz se um tratamento vai funcionar. E é aí que surge a pergunta para o futuro: entre tantos grupos de micróbios, quais vão se mostrar úteis para desenvolver um tratamento?\n\nObrigado pela audiência e até breve!",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "Concerto Biosciences is tapping into the power of microbial communities",
+          "date": "2026-12-18",
+          "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 54.94358276643991
+    }
+  ],
+  "day": "2026-12-23-040535",
+  "period": "daily",
+  "since": "2026-12-16T04:05:35+01:00",
+  "language": "pt-BR",
+  "show": {
+    "id": "science",
+    "titles": {
+      "en": "Science and the Future",
+      "it": "Scienza e Futuro",
+      "fr": "Science et avenir",
+      "de": "Wissenschaft und Zukunft",
+      "es": "Ciencia y futuro",
+      "pt-BR": "Ciência e futuro",
+      "zh-CN": "科学与未来",
+      "hi": "विज्ञान और भविष्य"
+    }
+  }
+}

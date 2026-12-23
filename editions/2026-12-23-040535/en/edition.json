@@ -1,0 +1,89 @@
+{
+  "tracks": [
+    {
+      "title": "A rare telltale sign in microRNAs",
+      "deck": "A chemical change that’s hard to spot in mammals",
+      "tab": "Biology",
+      "text": "Welcome to Radio Vulkan! It’s Wednesday 23 December 2026. Here’s Science and the Future.\n\nHow can you tell whether something is rare or just hard to spot? It’s a problem that people who study RNA molecules face too. Imagine looking for a particular letter in a book, but finding it especially hard to make out in the shortest words. The telltale sign researchers are interested in is called pseudouridine. It’s the result of a chemical change that takes place after the cell has made the RNA. For a long time, it was difficult to pinpoint this change in the smallest molecules, those fewer than thirty letters long. Among them are microRNAs. In a study published by PLOS on 21 December, Christian Fagre and colleagues broadened their search to include the full range of RNA molecules produced by cells. And in the microRNAs of mammals, they found the telltale sign they were looking for. The key finding is how often it occurs. According to their analysis, this chemical change is rare in these tiny molecules.",
+      "sources": [
+        {
+          "source": "journals.plos.org",
+          "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+          "date": "2026-12-21",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 55.02154195011338
+    },
+    {
+      "title": "A galaxy ten moons across",
+      "deck": "The Roman telescope captures the Large Magellanic Cloud",
+      "tab": "Space",
+      "text": "Try to picture ten full moons side by side in the sky. From one end of the row to the other, you’d have roughly the apparent width of the Large Magellanic Cloud. And to cover its height, you’d need two moons, one above the other. That’s the comparison NASA chose to give us an idea of the size of this galaxy in an image taken by the Nancy Grace Roman Space Telescope and released in December. What stands out in the picture is the stars that make up the Cloud. So despite its name, what we’re looking at is a galaxy, and a satellite galaxy of our own Milky Way at that. But how does it come to take up such a large patch of sky? According to NASA, it’s down to two things: the Large Magellanic Cloud is very big, and it’s relatively close to us. That’s why the Moon makes a good yardstick, as long as we remember that what we’re measuring is how much of the sky each appears to cover, not how big they actually are.",
+      "sources": [
+        {
+          "source": "www.nasa.gov",
+          "title": "Space Out in the Large Magellanic Cloud",
+          "date": "2026-12-22",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 45.700816326530614
+    },
+    {
+      "title": "Hydrogen production changes pace",
+      "deck": "Artificial intelligence regulates production at MIT",
+      "tab": "Energy",
+      "text": "When you’re driving, you can change speed by putting your foot down suddenly or by adjusting the pressure on the accelerator more gradually. There’s a similar choice to be made when producing green hydrogen. When conditions change, what’s the best way to speed up or slow down the machinery? At MIT, a team of engineers has put an artificial intelligence system in charge of that decision. The machines it controls are called electrolysers, and they’re used to produce hydrogen. The system takes changes in operating conditions into account and decides how to increase or decrease production. What guides that decision is the wear and tear on the materials. According to MIT, which presented the work on 22 December, the new system can reduce that wear and tear. What’s particularly interesting is the shift from one pace to another. Even when you’ve already decided which way to go, say, to increase production, you still have to decide how to get there.",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+          "date": "2026-12-22",
+          "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 47.884036281179135
+    },
+    {
+      "title": "Which microbes should go together?",
+      "deck": "A chip has analysed 75 million different combinations",
+      "tab": "Research",
+      "text": "Seventy-five million different combinations of microbes, all analysed using a chip the size of a phone. That’s the achievement MIT reported on 18 December when it presented the work of Concerto Biosciences, a company founded by former MIT students. At the heart of the research are microbial communities. To get a sense of what’s different about studying a group, think of a choir. You can listen to one voice at a time, or try out different line-ups and hear how the voices sound together. It’s those different line-ups that the figure of seventy-five million refers to. The chip has already made it possible to analyse them, and developing treatments is one of the goals the company is pursuing with this technology. The number of combinations examined tells us nothing on its own about whether a treatment will work. And that leaves us with a question for the future: of all those groups of microbes, which will prove useful in developing a treatment?\n\nThanks for listening. Until next time!",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "Concerto Biosciences is tapping into the power of microbial communities",
+          "date": "2026-12-18",
+          "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 50.22226757369614
+    }
+  ],
+  "day": "2026-12-23-040535",
+  "period": "daily",
+  "since": "2026-12-16T04:05:35+01:00",
+  "language": "en",
+  "show": {
+    "id": "science",
+    "titles": {
+      "en": "Science and the Future",
+      "it": "Scienza e Futuro",
+      "fr": "Science et avenir",
+      "de": "Wissenschaft und Zukunft",
+      "es": "Ciencia y futuro",
+      "pt-BR": "Ciência e futuro",
+      "zh-CN": "科学与未来",
+      "hi": "विज्ञान और भविष्य"
+    }
+  }
+}

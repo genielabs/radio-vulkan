@@ -1,0 +1,89 @@
+{
+  "tracks": [
+    {
+      "title": "微小RNA中的罕见印记",
+      "deck": "哺乳动物体内一种难以发现的化学修饰",
+      "tab": "生物",
+      "text": "欢迎收听Radio Vulkan！今天是2026年12月23日，星期三。这里是《科学与未来》。\n\n怎么判断一种印记究竟是很少出现，还是仅仅难以察觉呢？研究RNA分子的科学家也会遇到这个问题。想象一下，你要在一本书里找出某个特定的字母，可偏偏在最短的单词里，你很难看清这个字母。研究人员关注的这种印记叫做假尿苷。它是细胞合成RNA之后，经过一种化学修饰形成的。长期以来，研究人员一直很难在那些长度不到30个“字母”的小分子中准确识别这种修饰。微小RNA就是其中一类。在12月21日发表于PLOS的一项研究中，Christian Fagre和同事们把搜寻范围扩大到了细胞产生的全部RNA。他们在哺乳动物的微小RNA中找到了要找的印记。这项研究的主要发现，在于这种印记出现的频率。根据他们的分析，这种化学修饰在这些微小的分子中并不多见。",
+      "sources": [
+        {
+          "source": "journals.plos.org",
+          "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+          "date": "2026-12-21",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 62.96453514739229
+    },
+    {
+      "title": "一个看起来有十个满月那么宽的星系",
+      "deck": "罗曼太空望远镜拍下大麦哲伦星云",
+      "tab": "太空",
+      "text": "试着想象一下，十个满月在天空中一字排开。从这一排的一头到另一头，差不多就是我们看到的大麦哲伦星云的宽度。而要比出它的高度，就需要把两个满月上下叠在一起。美国国家航空航天局（NASA）用了这个比喻，让大家对南希·格雷斯·罗曼太空望远镜拍下的这个星系有多大有个概念。这张照片于12月公布。照片中，星云里的恒星格外醒目。所以，别看它的名字里有“星云”两个字，我们看到的其实是一个星系，而且还是银河系的一个卫星星系。可它怎么会占据这么大一片天空呢？据NASA介绍，这是两个因素共同作用的结果：大麦哲伦星云本身就很大，而且离我们也比较近。所以，用月亮来打比方很合适。不过别忘了，我们比较的是两者在我们眼中各占多大一片天空，而不是它们的实际大小。",
+      "sources": [
+        {
+          "source": "www.nasa.gov",
+          "title": "Space Out in the Large Magellanic Cloud",
+          "date": "2026-12-22",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 55.83981859410431
+    },
+    {
+      "title": "制氢也要变节奏",
+      "deck": "麻省理工学院用人工智能调节制氢速度",
+      "tab": "能源",
+      "text": "开车时，要改变车速，你可以猛踩一脚油门，也可以慢慢调整踩油门的力度。生产绿氢时，也会面临类似的选择。条件发生变化时，怎样加快或放慢设备的运转速度才合适呢？麻省理工学院的一组工程师把这个决定交给了一套人工智能系统。需要调节的设备叫做电解槽，用来生产氢气。这套系统会考虑运行条件的变化，决定怎样提高或降低产量。做决定时，主要看的是材料的损耗情况。麻省理工学院在12月22日介绍这项研究时表示，新系统能够减缓材料的老化。这里有意思的地方，恰恰在于从一种生产节奏过渡到另一种节奏的过程。即使方向已经定了，比如说要提高产量，究竟怎样达到目标，仍然有得选。",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+          "date": "2026-12-22",
+          "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 50.81092970521542
+    },
+    {
+      "title": "哪些微生物适合搭配在一起？",
+      "deck": "一块芯片分析了7500万种不同的微生物组合",
+      "tab": "科研",
+      "text": "一块手机大小的芯片，分析了7500万种不同的微生物组合。这是麻省理工学院12月18日在介绍Concerto Biosciences公司的研究工作时公布的成果。这家公司由麻省理工学院的校友创办。研究的核心是微生物群落。要理解把微生物放在一起研究有什么不同，不妨想想合唱团。你可以一个一个地听每个人的歌声，也可以试试不同的人员组合，听听大家一起唱是什么效果。7500万这个数字，说的就是这样不同的组合。这块芯片已经帮助研究人员分析了这些组合，而开发治疗方法，是这家公司使用这项技术的目标之一。单凭分析过多少种组合，还不能判断一种疗法是否有效。这也给未来的研究留下了一个问题：在这么多微生物组合中，哪些最终能派上用场，帮助开发出治疗方法呢？\n\n感谢收听，我们下次再见！",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "Concerto Biosciences is tapping into the power of microbial communities",
+          "date": "2026-12-18",
+          "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 58.87043083900227
+    }
+  ],
+  "day": "2026-12-23-040535",
+  "period": "daily",
+  "since": "2026-12-16T04:05:35+01:00",
+  "language": "zh-CN",
+  "show": {
+    "id": "science",
+    "titles": {
+      "en": "Science and the Future",
+      "it": "Scienza e Futuro",
+      "fr": "Science et avenir",
+      "de": "Wissenschaft und Zukunft",
+      "es": "Ciencia y futuro",
+      "pt-BR": "Ciência e futuro",
+      "zh-CN": "科学与未来",
+      "hi": "विज्ञान और भविष्य"
+    }
+  }
+}

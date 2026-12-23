@@ -1,0 +1,89 @@
+{
+  "tracks": [
+    {
+      "title": "Une trace rare dans les microARN",
+      "deck": "Chez les mammifères, une modification chimique difficile à repérer",
+      "tab": "Biologie",
+      "text": "Bienvenue sur Radio Vulkan ! Nous sommes le mercredi 23 décembre 2026. Voici Science et Futur.\n\nComment savoir si un signe est rare ou s’il est tout simplement difficile à voir ? C’est un problème qui se pose aussi à ceux qui étudient les molécules d’ARN. Imaginez que vous cherchiez une lettre particulière dans un livre, mais que vous ayez du mal à la déchiffrer précisément dans les mots les plus courts. Le signe qui intéresse les chercheurs s’appelle la pseudouridine. Il résulte d’une modification chimique qui intervient après que la cellule a produit l’ARN. Pendant longtemps, il a été difficile de repérer avec précision cette modification dans les plus petites molécules, celles qui comptent moins de trente lettres. Les microARN en font partie. Dans une étude publiée le 21 décembre sur PLOS, Christian Fagre et ses collègues ont étendu leurs recherches à l’ensemble des ARN produits par les cellules. Et c’est dans les microARN des mammifères qu’ils ont trouvé la trace qu’ils cherchaient. Le résultat porte surtout sur la fréquence à laquelle elle apparaît : selon leur analyse, cette modification est rare dans ces petites molécules.",
+      "sources": [
+        {
+          "source": "journals.plos.org",
+          "title": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+          "date": "2026-12-21",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 58.0081179138322
+    },
+    {
+      "title": "Une galaxie large comme dix lunes",
+      "deck": "Le télescope Roman tire le portrait du Grand Nuage de Magellan",
+      "tab": "Espace",
+      "text": "Essayez d’imaginer dix pleines lunes côte à côte dans le ciel. D’un bout à l’autre de cette rangée, vous auriez à peu près la largeur apparente du Grand Nuage de Magellan. Et pour couvrir toute sa hauteur, il faudrait deux lunes, l’une au-dessus de l’autre. C’est la comparaison qu’a choisie la NASA pour donner une idée des dimensions de cette galaxie sur une image prise par le télescope spatial Nancy Grace Roman et rendue publique en décembre. Sur la photo, ce sont les étoiles qui peuplent le Nuage qui ressortent particulièrement bien. Malgré son nom, c’est donc une galaxie que nous avons sous les yeux, et qui plus est, une galaxie satellite de notre Voie lactée. Mais comment se fait-il qu’elle occupe une si grande partie du ciel ? Selon la NASA, deux facteurs entrent en jeu : le Grand Nuage est très grand et il est relativement proche de nous. Voilà pourquoi la Lune est un bon point de comparaison, à condition de se rappeler que ce qu’on mesure, c’est la place que chacune occupe dans notre champ de vision, et non sa taille réelle.",
+      "sources": [
+        {
+          "source": "www.nasa.gov",
+          "title": "Space Out in the Large Magellanic Cloud",
+          "date": "2026-12-22",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 52.647392290249435
+    },
+    {
+      "title": "L’hydrogène change de rythme",
+      "deck": "Au MIT, l’intelligence artificielle régule la production",
+      "tab": "Énergie",
+      "text": "Au volant, pour passer d’une vitesse à une autre, on peut appuyer d’un coup sur l’accélérateur ou doser la pression sur la pédale. Un choix similaire se pose pour la production d’hydrogène vert. Quand les conditions changent, quelle est la meilleure façon d’accélérer ou de ralentir la cadence des machines ? Au MIT, une équipe d’ingénieurs a confié cette décision à un système d’intelligence artificielle. Les machines à régler s’appellent des électrolyseurs et servent à produire de l’hydrogène. Le système tient compte des variations des conditions de fonctionnement et détermine comment augmenter ou réduire la production. Le critère qui guide ce choix, c’est l’usure des matériaux. Selon le MIT, qui a présenté ces travaux le 22 décembre, le nouveau système parvient à limiter leur dégradation. Ce qui est intéressant, c’est justement le passage d’un rythme à l’autre. Même quand on sait déjà dans quel sens aller, par exemple augmenter la production, il reste à choisir comment y parvenir.",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+          "date": "2026-12-22",
+          "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 50.91183673469388
+    },
+    {
+      "title": "Quels microbes associer ?",
+      "deck": "Une puce a analysé 75 millions de combinaisons différentes",
+      "tab": "Recherche",
+      "text": "Soixante-quinze millions de combinaisons différentes de microbes, analysées à l’aide d’une puce de la taille d’un téléphone. C’est le résultat qu’a annoncé le MIT le 18 décembre en présentant les travaux de Concerto Biosciences, une entreprise fondée par d’anciens étudiants de l’institut. Au cœur de ces recherches, on trouve les communautés microbiennes. Pour comprendre ce qui change quand on étudie un groupe, pensez à une chorale. Vous pouvez écouter les voix une à une, ou bien essayer différentes formations pour entendre comment les voix se mêlent. C’est à ces différentes formations que correspond le chiffre de soixante-quinze millions. La puce a déjà permis de les analyser. Quant à la mise au point de traitements, c’est l’un des objectifs que poursuit l’entreprise en utilisant cette technologie. À lui seul, le nombre de combinaisons examinées ne nous dit pas si un traitement sera efficace. Et voilà la question qui se pose pour l’avenir : parmi tous ces groupes de microbes, lesquels se révéleront utiles pour mettre au point un traitement ?\n\nMerci de votre écoute, à bientôt !",
+      "sources": [
+        {
+          "source": "news.mit.edu",
+          "title": "Concerto Biosciences is tapping into the power of microbial communities",
+          "date": "2026-12-18",
+          "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 54.41528344671202
+    }
+  ],
+  "day": "2026-12-23-040535",
+  "period": "daily",
+  "since": "2026-12-16T04:05:35+01:00",
+  "language": "fr",
+  "show": {
+    "id": "science",
+    "titles": {
+      "en": "Science and the Future",
+      "it": "Scienza e Futuro",
+      "fr": "Science et avenir",
+      "de": "Wissenschaft und Zukunft",
+      "es": "Ciencia y futuro",
+      "pt-BR": "Ciência e futuro",
+      "zh-CN": "科学与未来",
+      "hi": "विज्ञान और भविष्य"
+    }
+  }
+}
