@@ -42,6 +42,24 @@ Each new edition uses the station's local start time as its ID, for example `202
 - Replacing an edition triggers a fresh web preparation. `Web.Rebuild` also keeps the same ID. Local preparation never changes the website until a push.
 - Local and public retention limits count editions, including multiple editions on the same day. Set them high enough to keep the entries you need.
 
+### Generate a past episode
+
+Radio Vulkan 1.2.4 adds `News.GenerateAt/yyyy-MM-dd-HHmmss` to the News
+Publisher API. For example, to create the Tuesday cooking show at noon
+in the station's local time, call
+`/api/System.Utility/RadioVulkan/News.GenerateAt/2026-12-22-120000`.
+The timestamp identifies a new episode. Generation starts immediately
+and may incur provider costs. Check `News.Status` for progress.
+
+The publisher uses the selected weekday's brief and current feeds. Only
+dated items in the source window up to the requested instant qualify.
+Items that have disappeared from the feeds cannot be recovered.
+The command rejects future or ambiguous local times, existing IDs and
+dates outside the retention window. Normal retention limits still apply.
+To keep the episode private, turn off automatic publishing in Web Publisher
+before generating. Translation and audio preparation still run locally
+using the configured providers. Run `Web.Push/EDITION_ID` only when ready.
+
 ## Set up the publisher
 
 1. Install Radio Vulkan with its News Publisher program. Set its language to **Italiano**, select the feeds and choose a daily schedule. Configure AI Genie and speech synthesis for the Italian edition.
