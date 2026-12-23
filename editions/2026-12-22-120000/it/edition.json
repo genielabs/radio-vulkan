@@ -1,0 +1,113 @@
+{
+  "day": "2026-12-22-120000",
+  "period": "daily",
+  "since": "2026-11-22T12:00:00+01:00",
+  "language": "it",
+  "tracks": [
+    {
+      "title": "L’arancia accanto all’arrosto",
+      "deck": "Mirtilli rossi nella salsa, acero e senape sulla pelle del pollo",
+      "tab": "Agrumi",
+      "text": "Benvenuti a Radio Vulkan! Ecco Cucina, martedì 22 dicembre 2026.\n\nDove mettereste l’arancia in un piatto di pollo arrosto? Sulla pelle, per profumarla, oppure nel fondo di cottura? Per le sovracosce delle feste, Budget Bytes sceglie la seconda strada. Nella ricetta del 18 dicembre, l’arancia incontra in teglia il rosso dei cranberry, i mirtilli rossi americani. Insieme danno alla salsa un gusto che oscilla fra il dolce e l’aspro. E sulla pelle del pollo che cosa va? Una glassa allo sciroppo d’acero e senape di Digione. Immaginate il primo morso, con la pelle che scricchiola e il profumo d’arancia che arriva dalla salsa. La sorpresa è che anche l’uva trova posto in un secondo di carne, in una forma che forse vi aspettereste a colazione. In un’altra ricetta di Budget Bytes, quella del 16 dicembre, è la gelatina d’uva a entrare in una salsa agrodolce di appena tre ingredienti. Stavolta la salsa avvolge le polpette, che si possono preparare sul fornello oppure nella pentola a cottura lenta.",
+      "sources": [
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Cranberry Orange Roast Chicken Thighs",
+          "date": "2026-12-18",
+          "url": "https://www.budgetbytes.com/cranberry-orange-roast-chicken-thighs/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Grape Jelly Meatballs",
+          "date": "2026-12-16",
+          "url": "https://www.budgetbytes.com/grape-jelly-meatballs/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 52.07514739229025
+    },
+    {
+      "title": "Il Capodanno su un piatto",
+      "deck": "Per servire l’osechi si può fare a meno della scatola jubako",
+      "tab": "Giappone",
+      "text": "Una scatola in meno sulla tavola del Capodanno giapponese. Si chiama jubako ed è quella che Just One Cookbook propone di lasciare da parte per presentare l’osechi, l’insieme delle preparazioni tradizionali della festa. La guida del 21 dicembre mostra come disporle tutte su un solo piatto. E qui vale la pena fermarsi su una parola: quando diciamo un piatto solo, viene da pensare a un’unica pietanza. In questo caso, invece, le pietanze restano tante. A cambiare è lo spazio in cui si compone la presentazione. Dal piatto passiamo al bicchiere, dove ritroviamo il profumo degli agrumi. Il 14 dicembre la stessa rivista ha dedicato una ricetta all’otoso, il sakè speziato del Capodanno giapponese. Per l’infusione propone di preparare in casa una miscela di spezie aromatiche e scorze di agrumi. Ecco la parte del frutto che ci interessa qui: per profumare il sakè si parte proprio dalla buccia.",
+      "sources": [
+        {
+          "source": "www.justonecookbook.com",
+          "title": "One-Plate Osechi (Japanese New Year Food) ワンプレートおせち",
+          "date": "2026-12-21",
+          "url": "https://www.justonecookbook.com/one-plate-osechi/"
+        },
+        {
+          "source": "www.justonecookbook.com",
+          "title": "Otoso (Japanese New Year’s Spiced Sake) お屠蘇",
+          "date": "2026-12-14",
+          "url": "https://www.justonecookbook.com/otoso/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 46.02344671201814
+    },
+    {
+      "title": "Al centro, la bagna cauda",
+      "deck": "Aglio, acciughe e olio per intingere verdure e pane croccante",
+      "tab": "Piemonte",
+      "text": "Provate a immaginare il rumore della crosta del pane che si spezza. Poi il profumo dell’aglio e, al centro della tavola, una salsa calda in cui intingere quel pezzo di pane. Siamo in Piemonte, e il nome della salsa racconta già qualcosa del gesto che stiamo per fare. Bagna cauda, alla lettera, vuol dire bagno caldo. A farci il bagno sono anche le verdure, che portano in tavola una varietà di colori. È così che The Mediterranean Dish propone di servire la bagna cauda nella ricetta del 21 dicembre, pensata per ritrovarsi a tavola d’inverno. Dentro la salsa, insieme all’aglio, ci sono le acciughe e l’olio d’oliva. Fuori, quel pane dalla crosta croccante che si può alternare alle verdure. E se vi chiedete quale sia il piatto forte di questa tavolata, guardate dove vanno a finire tutti i bocconi. Per una volta è la salsa a prendersi il posto d’onore, con il pane e le verdure a farle da contorno.",
+      "sources": [
+        {
+          "source": "www.themediterraneandish.com",
+          "title": "Bagna Cauda (Warm Garlic-Anchovy Olive Oil Dip)",
+          "date": "2026-12-21",
+          "url": "https://www.themediterraneandish.com/bagna-cauda/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 44.61968253968254
+    },
+    {
+      "title": "La cremosità tra le sfoglie",
+      "deck": "Dalla besciamella della bolognese ai tre formaggi dei manicotti",
+      "tab": "Pasta ripiena",
+      "text": "Una fredda sera d’inverno a Bologna, durante gli anni di studio a Parma. Comincia da questo ricordo il racconto delle lasagne alla bolognese pubblicato il 18 dicembre da The Mediterranean Dish. Seguiamo la forchetta attraverso gli strati. Ci sono le sfoglie delicate, il ragù lasciato sobbollire a lungo, la besciamella cremosa e il Parmigiano Reggiano. Se cambiamo pentola, cambia anche ciò che troviamo tra le sfoglie. Per le lasagne nella pentola a cottura lenta, Budget Bytes propone un sugo alla salsiccia e affida la parte cremosa del ripieno ai fiocchi di latte. E che succede se, invece di alternare pasta e ripieno a strati, mettiamo il ripieno dentro la pasta? Arriviamo ai manicotti della cucina italoamericana, presentati dalla stessa rivista il 21 dicembre. Qui la pasta è tenera, la crema racchiusa all’interno riunisce tre formaggi e ad accompagnarla c’è un sugo alla marinara dal gusto intenso.\n\nBuon appetito e a presto, da Radio Vulkan!",
+      "sources": [
+        {
+          "source": "www.themediterraneandish.com",
+          "title": "Lasagna Bolognese",
+          "date": "2026-12-18",
+          "url": "https://www.themediterraneandish.com/lasagna-bolognese-recipe/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Crockpot Lasagna",
+          "date": "2026-12-11",
+          "url": "https://www.budgetbytes.com/crockpot-lasagna/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Manicotti",
+          "date": "2026-12-21",
+          "url": "https://www.budgetbytes.com/manicotti/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 48.44512471655329
+    }
+  ],
+  "show": {
+    "id": "cooking",
+    "titles": {
+      "en": "Cooking",
+      "it": "Cucina",
+      "fr": "Cuisine",
+      "de": "Küche",
+      "es": "Cocina",
+      "pt-BR": "Culinária",
+      "zh-CN": "美食",
+      "hi": "रसोई"
+    }
+  }
+}

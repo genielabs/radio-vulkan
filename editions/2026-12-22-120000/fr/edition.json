@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "L’orange aux côtés du poulet rôti",
+      "deck": "Des canneberges dans la sauce, du sirop d’érable et de la moutarde sur la peau du poulet",
+      "tab": "Agrumes",
+      "text": "Bienvenue sur Radio Vulkan ! Voici notre rubrique Cuisine du mardi 22 décembre 2026.\n\nDans un plat de poulet rôti, où mettriez-vous l’orange ? Sur la peau, pour la parfumer, ou dans le jus de cuisson ? Pour ses hauts de cuisse de poulet des fêtes, Budget Bytes choisit la deuxième option. Dans sa recette du 18 décembre, l’orange se mêle, dans le plat de cuisson, au rouge des cranberries, ces canneberges d’Amérique. Ensemble, elles donnent à la sauce un goût qui oscille entre douceur et acidité. Et sur la peau du poulet, qu’est-ce qu’on met ? Un glaçage au sirop d’érable et à la moutarde de Dijon. Imaginez la première bouchée, la peau qui croustille et le parfum d’orange qui se dégage de la sauce. Et surprise, le raisin trouve lui aussi sa place dans un plat de viande, sous une forme que vous vous attendriez peut-être plutôt à trouver au petit déjeuner. Dans une autre recette de Budget Bytes, celle du 16 décembre, c’est de la gelée de raisin qui entre dans la composition d’une sauce aigre-douce à trois ingrédients seulement. Cette fois, la sauce enrobe des boulettes de viande qu’on peut faire cuire sur le feu ou à la mijoteuse.",
+      "sources": [
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Cranberry Orange Roast Chicken Thighs",
+          "date": "2026-12-18",
+          "url": "https://www.budgetbytes.com/cranberry-orange-roast-chicken-thighs/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Grape Jelly Meatballs",
+          "date": "2026-12-16",
+          "url": "https://www.budgetbytes.com/grape-jelly-meatballs/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 59.89555555555555
+    },
+    {
+      "title": "Le Nouvel An sur une assiette",
+      "deck": "Pour servir l’osechi, on peut se passer de la boîte jubako",
+      "tab": "Japon",
+      "text": "Une boîte de moins sur la table du Nouvel An japonais. Elle s’appelle jubako, et c’est celle que Just One Cookbook propose de laisser de côté pour présenter l’osechi, l’ensemble des mets traditionnels de la fête. Le guide du 21 décembre montre comment les disposer tous sur un seul plat. Et là, ça vaut la peine de s’arrêter sur un mot : quand on dit « un seul plat », on pense spontanément à une seule préparation. Or ici, les préparations restent nombreuses. Ce qui change, c’est l’espace dont on dispose pour les présenter. Du plat, passons au verre, où l’on retrouve le parfum des agrumes. Le 14 décembre, la même revue a consacré une recette à l’otoso, le saké épicé du Nouvel An japonais. Pour l’infusion, elle propose de préparer soi-même un mélange d’épices aromatiques et d’écorces d’agrumes. Voilà la partie du fruit qui nous intéresse ici : pour parfumer le saké, c’est bien de la peau qu’on part.",
+      "sources": [
+        {
+          "source": "www.justonecookbook.com",
+          "title": "One-Plate Osechi (Japanese New Year Food) ワンプレートおせち",
+          "date": "2026-12-21",
+          "url": "https://www.justonecookbook.com/one-plate-osechi/"
+        },
+        {
+          "source": "www.justonecookbook.com",
+          "title": "Otoso (Japanese New Year’s Spiced Sake) お屠蘇",
+          "date": "2026-12-14",
+          "url": "https://www.justonecookbook.com/otoso/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 47.81401360544218
+    },
+    {
+      "title": "Au centre de la table, la bagna cauda",
+      "deck": "De l’ail, des anchois et de l’huile pour y tremper des légumes et du pain croustillant",
+      "tab": "Piémont",
+      "text": "Essayez d’imaginer le bruit de la croûte du pain qui se brise. Puis le parfum de l’ail et, au centre de la table, une sauce chaude dans laquelle tremper ce morceau de pain. Nous sommes au Piémont, et le nom de la sauce en dit déjà un peu sur le geste qu’on s’apprête à faire. Bagna cauda, littéralement, ça veut dire « bain chaud ». Les légumes aussi y prennent un bain, et ils apportent toute une palette de couleurs à la table. C’est ainsi que The Mediterranean Dish propose de servir la bagna cauda dans sa recette du 21 décembre, pensée pour se retrouver autour de la table en hiver. Dans la sauce, aux côtés de l’ail, on trouve des anchois et de l’huile d’olive. Et à côté, ce pain à la croûte bien croustillante qu’on peut tremper en alternance avec les légumes. Et si vous vous demandez quel est le plat de résistance de cette grande tablée, regardez où finissent toutes les bouchées. Pour une fois, c’est la sauce qui a la place d’honneur, avec le pain et les légumes en guise d’accompagnement.",
+      "sources": [
+        {
+          "source": "www.themediterraneandish.com",
+          "title": "Bagna Cauda (Warm Garlic-Anchovy Olive Oil Dip)",
+          "date": "2026-12-21",
+          "url": "https://www.themediterraneandish.com/bagna-cauda/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 50.34907029478458
+    },
+    {
+      "title": "De l’onctuosité entre les feuilles de pâte",
+      "deck": "De la béchamel des lasagnes à la bolognaise aux trois fromages des manicotti",
+      "tab": "Pâtes farcies",
+      "text": "Un soir de grand froid, en hiver, à Bologne, à l’époque des études à Parme. C’est sur ce souvenir que s’ouvre le récit consacré aux lasagnes à la bolognaise, publié le 18 décembre par The Mediterranean Dish. Suivons la fourchette à travers les différentes couches. On y trouve de fines feuilles de pâte, un ragù qui a longuement mijoté, une béchamel onctueuse et du Parmigiano Reggiano. Si on change de mode de cuisson, ce qu’on trouve entre les feuilles de pâte change aussi. Pour ses lasagnes à la mijoteuse, Budget Bytes propose une sauce à la saucisse, et c’est le cottage cheese qui apporte son onctuosité à la garniture. Et que se passe-t-il si, au lieu d’alterner les couches de pâte et de garniture, on glisse la garniture à l’intérieur des pâtes ? On arrive aux manicotti de la cuisine italo-américaine, présentés par la même revue le 21 décembre. Ici, les pâtes sont tendres, la crème qu’elles renferment réunit trois fromages et le tout s’accompagne d’une sauce marinara au goût intense.\n\nBon appétit et à bientôt sur Radio Vulkan !",
+      "sources": [
+        {
+          "source": "www.themediterraneandish.com",
+          "title": "Lasagna Bolognese",
+          "date": "2026-12-18",
+          "url": "https://www.themediterraneandish.com/lasagna-bolognese-recipe/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Crockpot Lasagna",
+          "date": "2026-12-11",
+          "url": "https://www.budgetbytes.com/crockpot-lasagna/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Manicotti",
+          "date": "2026-12-21",
+          "url": "https://www.budgetbytes.com/manicotti/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 55.45514739229025
+    }
+  ],
+  "day": "2026-12-22-120000",
+  "period": "daily",
+  "since": "2026-11-22T12:00:00+01:00",
+  "language": "fr",
+  "show": {
+    "id": "cooking",
+    "titles": {
+      "en": "Cooking",
+      "it": "Cucina",
+      "fr": "Cuisine",
+      "de": "Küche",
+      "es": "Cocina",
+      "pt-BR": "Culinária",
+      "zh-CN": "美食",
+      "hi": "रसोई"
+    }
+  }
+}

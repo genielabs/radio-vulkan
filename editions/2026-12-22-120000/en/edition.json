@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "Orange alongside the roast",
+      "deck": "Cranberries in the sauce, maple syrup and mustard on the chicken skin",
+      "tab": "Citrus",
+      "text": "Welcome to Radio Vulkan! Here’s Cookery for Tuesday 22 December 2026.\n\nWhere would you put the orange in a roast chicken dish? On the skin, to give it a lovely citrus aroma, or in the roasting juices? For its festive chicken thighs, Budget Bytes goes for the second option. In the recipe from 18 December, the orange joins bright red American cranberries in the roasting tin. Together they give the sauce a flavour that’s somewhere between sweet and tart. And what goes on the chicken skin? A maple syrup and Dijon mustard glaze. Imagine that first bite, the crunch of the skin and the scent of orange wafting up from the sauce. Now, you might be surprised to hear that grapes have a place in a meat dish too, in a form you’d perhaps expect to find on the breakfast table. In another Budget Bytes recipe, this one from 16 December, grape jelly goes into a sweet and sour sauce made with just three ingredients. This time the sauce coats meatballs, which you can cook either on the hob or in a slow cooker.",
+      "sources": [
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Cranberry Orange Roast Chicken Thighs",
+          "date": "2026-12-18",
+          "url": "https://www.budgetbytes.com/cranberry-orange-roast-chicken-thighs/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Grape Jelly Meatballs",
+          "date": "2026-12-16",
+          "url": "https://www.budgetbytes.com/grape-jelly-meatballs/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 52.84716553287982
+    },
+    {
+      "title": "New Year on a plate",
+      "deck": "You can serve osechi without the jubako box",
+      "tab": "Japan",
+      "text": "One less box on the Japanese New Year table. It’s called a jubako, and Just One Cookbook suggests setting it aside when serving osechi, the traditional selection of dishes for the celebrations. Its guide from 21 December shows how to arrange them all on a single plate. And it’s worth pausing here for a moment to think about the wording. When we say just one plate, you might imagine a single dish. Here, though, there are still plenty of different dishes. All that changes is the space you have to arrange them in. From the plate we turn to the glass, where we pick up that scent of citrus again. On 14 December, the same publication featured a recipe for otoso, the spiced sake served at Japanese New Year. To infuse the sake, it suggests making your own blend of fragrant spices and citrus peel. And that’s the part of the fruit we’re interested in here. It’s the peel that gives the sake its citrus aroma.",
+      "sources": [
+        {
+          "source": "www.justonecookbook.com",
+          "title": "One-Plate Osechi (Japanese New Year Food) ワンプレートおせち",
+          "date": "2026-12-21",
+          "url": "https://www.justonecookbook.com/one-plate-osechi/"
+        },
+        {
+          "source": "www.justonecookbook.com",
+          "title": "Otoso (Japanese New Year’s Spiced Sake) お屠蘇",
+          "date": "2026-12-14",
+          "url": "https://www.justonecookbook.com/otoso/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 46.84267573696145
+    },
+    {
+      "title": "Bagna cauda takes centre stage",
+      "deck": "Garlic, anchovies and oil for dipping vegetables and crusty bread",
+      "tab": "Piedmont",
+      "text": "Just imagine the sound of a bread crust cracking as you break off a piece. Then the smell of garlic and, in the middle of the table, a warm sauce to dip that piece of bread into. We’re in Piedmont, and the name of the sauce already gives us a clue as to what we’re about to do. Bagna cauda literally means a hot bath. The vegetables get a dip too, bringing a splash of colour to the table. That’s how The Mediterranean Dish suggests serving bagna cauda in its recipe from 21 December, designed for winter get-togethers around the table. In the sauce, along with the garlic, are anchovies and olive oil. Alongside it, there’s that lovely crusty bread, so you can alternate between dipping bread and vegetables. And if you’re wondering what the main attraction is at this gathering, just look at where every mouthful ends up. For once, it’s the sauce that takes pride of place, with the bread and vegetables on the side.",
+      "sources": [
+        {
+          "source": "www.themediterraneandish.com",
+          "title": "Bagna Cauda (Warm Garlic-Anchovy Olive Oil Dip)",
+          "date": "2026-12-21",
+          "url": "https://www.themediterraneandish.com/bagna-cauda/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 47.45673469387755
+    },
+    {
+      "title": "Creamy layers of pasta",
+      "deck": "From the béchamel in lasagne alla bolognese to the three cheeses in manicotti",
+      "tab": "Filled pasta",
+      "text": "A cold winter’s evening in Bologna, back in the days of studying in Parma. That’s the memory that opens the story of lasagne alla bolognese published by The Mediterranean Dish on 18 December. Let’s follow the fork down through the layers. There are delicate sheets of pasta, a ragù that’s been simmering for hours, creamy béchamel and Parmigiano Reggiano. Switch to a different pot and what goes between the sheets of pasta changes too. For its slow cooker lasagne, Budget Bytes suggests a sausage sauce, with cottage cheese giving the filling its creaminess. And what happens if, instead of alternating layers of pasta and filling, we put the filling inside the pasta? That brings us to Italian-American manicotti, featured by the same publication on 21 December. Here the pasta is tender, the creamy filling inside combines three cheeses, and it’s all served with a rich, full-flavoured marinara sauce.\n\nEnjoy your meal, and see you soon, from Radio Vulkan!",
+      "sources": [
+        {
+          "source": "www.themediterraneandish.com",
+          "title": "Lasagna Bolognese",
+          "date": "2026-12-18",
+          "url": "https://www.themediterraneandish.com/lasagna-bolognese-recipe/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Crockpot Lasagna",
+          "date": "2026-12-11",
+          "url": "https://www.budgetbytes.com/crockpot-lasagna/"
+        },
+        {
+          "source": "www.budgetbytes.com",
+          "title": "Manicotti",
+          "date": "2026-12-21",
+          "url": "https://www.budgetbytes.com/manicotti/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 50.1081179138322
+    }
+  ],
+  "day": "2026-12-22-120000",
+  "period": "daily",
+  "since": "2026-11-22T12:00:00+01:00",
+  "language": "en",
+  "show": {
+    "id": "cooking",
+    "titles": {
+      "en": "Cooking",
+      "it": "Cucina",
+      "fr": "Cuisine",
+      "de": "Küche",
+      "es": "Cocina",
+      "pt-BR": "Culinária",
+      "zh-CN": "美食",
+      "hi": "रसोई"
+    }
+  }
+}
