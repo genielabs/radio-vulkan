@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "Un parking sous le sapin",
+      "deck": "Du gris de Car Park Capital aux nouvelles lumières de Sandustry",
+      "tab": "Nouveautés",
+      "text": "Bienvenue sur Radio Vulkan ! Nous sommes le jeudi 24 décembre 2026. Jeux vidéo, spéciale réveillon de Noël !\n\nEt si le cadeau à déballer, c’était un monde entier à transformer en parking ? Dans Car Park Capital, c’est justement l’absurdité du projet qui fait tout le charme du jeu. On gagne de l’argent en recouvrant le paysage de gris, dans une parodie des jeux où l’on monte et où l’on gère une entreprise. Le 22 décembre, GamingOnLinux a signalé une nouveauté : le jeu est désormais compatible avec le Steam Workshop, l’espace de Steam consacré aux contenus créés par les joueurs. Pour ceux qui préfèrent trouver un peu de lumière sous le sapin, le même site nous apprend une petite chose sur Sandustry. Ce jeu consacré à l’automatisation, autrement dit à l’art de faire en sorte que les opérations s’effectuent toutes seules, vient de se doter d’un nouveau système qui calcule comment éclairer la scène. Il est encore expérimental, mais d’après la rédaction, la différence se voit déjà. Voici un petit jeu à faire en famille devant l’écran : essayez de décrire le paysage sans donner le titre du jeu. Combien de temps les autres mettront-ils à deviner celui des parkings ?",
+      "sources": [
+        {
+          "source": "www.gamingonlinux.com",
+          "title": "The wonderful tycoon building sim Car Park Capital gets Steam Workshop support",
+          "date": "2026-12-22",
+          "url": "https://www.gamingonlinux.com/2026/12/the-wonderful-tycoon-building-sim-car-park-capital-gets-steam-workshop-support/"
+        },
+        {
+          "source": "www.gamingonlinux.com",
+          "title": "Impressive automation game Sandustry adds an experimental lighting engine",
+          "date": "2026-12-22",
+          "url": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 62.039365079365076
+    },
+    {
+      "title": "Un jeton chacun",
+      "deck": "Le défi des fêtes emprunte ses règles à Recalbox",
+      "tab": "En famille",
+      "text": "Un seul jeton. Qui se sent prêt à commencer ? Pour organiser un tournoi de Noël dans le salon, on emprunte la formule des Recalbox Challenges. Le 11 décembre, Recalbox a fait le point sur les cinq premiers défis de la saison. On joue directement dans Recalbox et, pour chaque épreuve, on a deux semaines pour décrocher le meilleur score sur un jeu choisi pour tout le monde. Chaque partie se joue avec un seul crédit, l’équivalent du jeton qu’on glissait dans les bornes d’arcade des cafés. Pour notre version du réveillon, il suffit de se passer la manette à la fin de chaque partie et de noter les scores sur une feuille. Mais à qui de choisir le jeu ? Là, une autre idée de Recalbox vient à la rescousse. Dans une vidéo du 14 décembre, l’équipe a montré comment, dans la version 11, on pourra créer des collections de jeux, à la main ou automatiquement. Pour la collection familiale, on vous propose une règle : chaque génération choisit un titre et raconte avec qui elle y jouait.",
+      "sources": [
+        {
+          "source": "www.recalbox.com",
+          "title": "Recalbox Challenges: a look back at the first five, before the father of Recalbox's favourite shmup",
+          "date": "2026-12-11",
+          "url": "https://www.recalbox.com/blog/2026-12-11-recalbox-challenges-bilan-saison-classement-arcade-retrogaming-emulation"
+        },
+        {
+          "source": "www.recalbox.com",
+          "title": "Video / Recalbox 11: create your own game collections",
+          "date": "2026-12-14",
+          "url": "https://www.recalbox.com/blog/2026-12-14-recalbox-11-collections-jeux-personnalisees-retrogaming-emulation"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 50.91074829931973
+    },
+    {
+      "title": "Cent fois un nouveau jeu",
+      "deck": "D’une idée de Kati Baker aux huit ans de la Godot Wild Jam",
+      "tab": "Indés",
+      "text": "Il y a huit ans, Kati Baker se demandait ce que ça donnerait d’avoir un rendez-vous régulier pour créer des jeux en utilisant uniquement Godot. Ce mois de décembre, sa Godot Wild Jam en est arrivée à sa centième édition. Le 11 décembre, sur le site de Godot, la fondatrice a retracé l’histoire de cette question devenue un rendez-vous mensuel. Une game jam, c’est un défi où l’on essaie de créer un jeu en un temps limité. Godot, c’est le moteur de jeu, autrement dit l’ensemble des outils qui servent à créer le jeu. Et un autre chiffre donne une idée de l’effervescence autour de ces outils. En novembre, l’équipe de Godot a annoncé avoir reçu pas moins de 422 candidatures pour la vidéo qui présente les projets de 2026. Un record ! Pour les fêtes, on vous propose une petite jam en famille, ne serait-ce que sur papier. Le thème : un paquet sous le sapin. L’un invente la règle pour l’ouvrir, un autre dessine le paquet et le dernier arrivé essaie de jouer sans qu’on lui explique quoi que ce soit.",
+      "sources": [
+        {
+          "source": "godotengine.org",
+          "title": "Godot Wild Jam #100 🎉",
+          "date": "2026-12-11",
+          "url": "https://godotengine.org/article/godot-wild-jam-100/"
+        },
+        {
+          "source": "godotengine.org",
+          "title": "Godot Showreel 2026",
+          "date": "2026-11-19",
+          "url": "https://godotengine.org/article/godot-showreel-2026/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 53.263492063492066
+    },
+    {
+      "title": "Une détective sous les flocons",
+      "deck": "Trois aventures de Nancy Drew et un voyage à redécouvrir",
+      "tab": "Classiques",
+      "text": "Un refuge enneigé dans les Rocheuses canadiennes. Pour Nancy Drew, c’est l’une des étapes d’un voyage qui passe aussi par les rues de La Nouvelle-Orléans, hantées par les fantômes. Le 22 décembre, l’équipe de ScummVM a annoncé que son logiciel permettait désormais de jouer à trois aventures supplémentaires de la détective. Pour ceux qui aiment redécouvrir les jeux d’autrefois au pied du sapin, il y a aussi un voyage qui commence avec une voiture chargée de bagages. Au volant, Brian Basco, un étudiant en physique de New York, prêt à traverser le pays pour aller étudier à Berkeley. C’est le début de Runaway: A Road Adventure, signé Pendulo Studios en 2001. Pour ce jeu, le travail de remise en état en est à un autre stade : le 18 décembre, ScummVM a ouvert les tests au public. Runaway, c’est un jeu d’aventure en pointer-cliquer : on pointe les éléments du décor avec le curseur et on clique pour interagir avec eux. Pour Noël, si vous vous souvenez déjà de la solution d’une énigme, laissez la souris à ceux qui la découvrent pour la première fois !\n\nJoyeux Noël et bonnes parties à tous !",
+      "sources": [
+        {
+          "source": "www.scummvm.org",
+          "title": "A Wolf, a Skull and a Phantom",
+          "date": "2026-12-22",
+          "url": "https://www.scummvm.org/news/20261222"
+        },
+        {
+          "source": "www.scummvm.org",
+          "title": "Runaway while you can!",
+          "date": "2026-12-18",
+          "url": "https://www.scummvm.org/news/20261218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 57.666439909297054
+    }
+  ],
+  "day": "2026-12-24-060000",
+  "period": "daily",
+  "since": "2026-11-09T06:00:00+01:00",
+  "language": "fr",
+  "show": {
+    "id": "gaming",
+    "titles": {
+      "en": "Video Games",
+      "it": "Videogiochi",
+      "fr": "Jeux vidéo",
+      "de": "Videospiele",
+      "es": "Videojuegos",
+      "pt-BR": "Videogames",
+      "zh-CN": "电子游戏",
+      "hi": "वीडियो गेम"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "Ein Parkplatz unterm Weihnachtsbaum",
+      "deck": "Vom Grau in Car Park Capital zum neuen Licht in Sandustry",
+      "tab": "Neuheiten",
+      "text": "Willkommen bei Radio Vulkan! Heute ist Donnerstag, der 24. Dezember 2026. Hier kommt unser Videospiel-Special zu Heiligabend!\n\nWie wär’s, wenn ihr als Geschenk eine ganze Welt auspacken könntet, die ihr in einen Parkplatz verwandeln sollt? In Car Park Capital macht gerade die absurde Idee den Reiz aus. Geld verdient ihr damit, dass ihr die ganze Landschaft mit einer grauen Schicht überzieht. Das Spiel ist eine Parodie auf Spiele, in denen man ein Unternehmen aufbaut und führt. Am 22. Dezember hat GamingOnLinux eine Neuerung gemeldet: Das Spiel unterstützt jetzt den Steam Workshop. Das ist der Bereich auf Steam für Inhalte, die von den Spielern selbst erstellt werden. Wer unterm Weihnachtsbaum lieber ein bisschen Licht finden möchte, für den hat dieselbe Redaktion etwas Interessantes über Sandustry. In diesem Spiel dreht sich alles um Automatisierung, also darum, Abläufe automatisch vonstattengehen zu lassen. Jetzt gibt es ein neues System, das berechnet, wie die Szene ausgeleuchtet wird. Es ist noch in der Experimentierphase, aber laut Redaktion sieht man den Unterschied schon jetzt. Und hier ein kleines Ratespiel für die ganze Familie vor dem Bildschirm: Versucht mal, die Landschaft zu beschreiben, ohne den Spieltitel zu nennen. Wie lange brauchen die anderen wohl, um das Spiel mit den Parkplätzen zu erraten?",
+      "sources": [
+        {
+          "source": "www.gamingonlinux.com",
+          "title": "The wonderful tycoon building sim Car Park Capital gets Steam Workshop support",
+          "date": "2026-12-22",
+          "url": "https://www.gamingonlinux.com/2026/12/the-wonderful-tycoon-building-sim-car-park-capital-gets-steam-workshop-support/"
+        },
+        {
+          "source": "www.gamingonlinux.com",
+          "title": "Impressive automation game Sandustry adds an experimental lighting engine",
+          "date": "2026-12-22",
+          "url": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 74.21120181405895
+    },
+    {
+      "title": "Eine Spielmarke pro Kopf",
+      "deck": "Für den Wettkampf an den Feiertagen leihen wir uns die Regeln von Recalbox",
+      "tab": "Familie",
+      "text": "Eine einzige Spielmarke. Wer traut sich anzufangen? Für ein Weihnachtsturnier im Wohnzimmer leihen wir uns das Konzept der Recalbox Challenges. Am 11. Dezember hat Recalbox Bilanz über die ersten fünf Wettbewerbe der Saison gezogen. Gespielt wird direkt in Recalbox. Bei jedem Wettbewerb hat man zwei Wochen Zeit, um in einem Spiel, das für alle gleich ist, möglichst viele Punkte zu holen. Pro Partie gibt’s nur einen einzigen Credit. Das entspricht der Spielmarke, die man früher in die Spielautomaten in der Kneipe steckte. Für unsere Heiligabend-Variante reicht es, nach jeder Partie den Controller weiterzureichen und die Ergebnisse auf einem Blatt Papier zu notieren. Aber wer darf das Spiel aussuchen? Da hilft uns eine weitere Idee von Recalbox. In einem Video vom 14. Dezember hat das Team gezeigt, wie man in Version 11 Spielesammlungen anlegen können wird, von Hand oder automatisch. Für die Familiensammlung schlagen wir eine Regel vor: Jede Generation sucht sich ein Spiel aus und erzählt, mit wem sie es früher gespielt hat.",
+      "sources": [
+        {
+          "source": "www.recalbox.com",
+          "title": "Recalbox Challenges: a look back at the first five, before the father of Recalbox's favourite shmup",
+          "date": "2026-12-11",
+          "url": "https://www.recalbox.com/blog/2026-12-11-recalbox-challenges-bilan-saison-classement-arcade-retrogaming-emulation"
+        },
+        {
+          "source": "www.recalbox.com",
+          "title": "Video / Recalbox 11: create your own game collections",
+          "date": "2026-12-14",
+          "url": "https://www.recalbox.com/blog/2026-12-14-recalbox-11-collections-jeux-personnalisees-retrogaming-emulation"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 56.12285714285714
+    },
+    {
+      "title": "Hundertmal ein neues Spiel",
+      "deck": "Von einer Idee von Kati Baker zu acht Jahren Godot Wild Jam",
+      "tab": "Indies",
+      "text": "Vor acht Jahren fragte sich Kati Baker, wie es wohl wäre, sich in kurzen Abständen regelmäßig zu treffen, um ausschließlich mit Godot Spiele zu entwickeln. Diesen Dezember fand ihre Godot Wild Jam zum hundertsten Mal statt. Am 11. Dezember hat die Gründerin auf der Website von Godot erzählt, wie aus dieser Frage eine monatliche Veranstaltung wurde. Eine Game Jam ist ein Wettbewerb, bei dem man versucht, innerhalb einer begrenzten Zeit ein Spiel zu entwickeln. Godot ist die Engine, also das Paket aus Werkzeugen, mit denen man das Spiel baut. Und wie viel sich rund um diese Werkzeuge tut, lässt eine weitere Zahl erahnen. Im November gab das Godot-Team bekannt, dass für das Video, das die Projekte des Jahres 2026 vorstellt, ganze 422 Bewerbungen eingegangen sind. Ein Rekord! Für die Feiertage schlagen wir euch eine kleine Familien-Jam vor, gerne auch einfach auf Papier. Das Thema: ein Päckchen unterm Weihnachtsbaum. Einer denkt sich die Regel aus, nach der man es öffnen darf, ein anderer zeichnet das Päckchen, und wer als Letzter dazukommt, versucht zu spielen, ohne sich vorher etwas erklären zu lassen.",
+      "sources": [
+        {
+          "source": "godotengine.org",
+          "title": "Godot Wild Jam #100 🎉",
+          "date": "2026-12-11",
+          "url": "https://godotengine.org/article/godot-wild-jam-100/"
+        },
+        {
+          "source": "godotengine.org",
+          "title": "Godot Showreel 2026",
+          "date": "2026-11-19",
+          "url": "https://godotengine.org/article/godot-showreel-2026/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 62.835102040816324
+    },
+    {
+      "title": "Eine Detektivin im Schneegestöber",
+      "deck": "Drei Abenteuer von Nancy Drew und eine Reise zum Wiederentdecken",
+      "tab": "Klassiker",
+      "text": "Eine verschneite Berghütte in den kanadischen Rocky Mountains. Für Nancy Drew ist das eine der Stationen einer Reise, die sie auch durch die Straßen von New Orleans führt, in denen es spukt. Am 22. Dezember hat das ScummVM-Team bekannt gegeben, dass man mit seinem Programm jetzt drei weitere Abenteuer der Detektivin spielen kann. Für alle, die unterm Weihnachtsbaum gern Spiele von früher wiederentdecken, gibt’s noch eine Reise, die mit einem Auto voller Gepäck beginnt. Am Steuer sitzt Brian Basco, ein Physikstudent aus New York. Er ist bereit, quer durchs Land zu fahren, um in Berkeley zu studieren. So beginnt Runaway: A Road Adventure, ein Spiel von Pendulo Studios aus dem Jahr 2001. Bei diesem Spiel ist die Arbeit daran, es wieder spielbar zu machen, noch in einer anderen Phase: Am 18. Dezember hat ScummVM die Tests für die Öffentlichkeit freigegeben. Runaway ist ein Point-and-Click-Adventure. Man zeigt mit dem Mauszeiger auf die einzelnen Elemente der Szene und klickt sie an, um mit ihnen zu interagieren. Und wer die Lösung eines Rätsels noch weiß, überlässt die Maus zu Weihnachten doch mal jemandem, der das Rätsel zum ersten Mal sieht!\n\nFrohe Weihnachten und viel Spaß beim Spielen euch allen!",
+      "sources": [
+        {
+          "source": "www.scummvm.org",
+          "title": "A Wolf, a Skull and a Phantom",
+          "date": "2026-12-22",
+          "url": "https://www.scummvm.org/news/20261222"
+        },
+        {
+          "source": "www.scummvm.org",
+          "title": "Runaway while you can!",
+          "date": "2026-12-18",
+          "url": "https://www.scummvm.org/news/20261218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 66.2009977324263
+    }
+  ],
+  "day": "2026-12-24-060000",
+  "period": "daily",
+  "since": "2026-11-09T06:00:00+01:00",
+  "language": "de",
+  "show": {
+    "id": "gaming",
+    "titles": {
+      "en": "Video Games",
+      "it": "Videogiochi",
+      "fr": "Jeux vidéo",
+      "de": "Videospiele",
+      "es": "Videojuegos",
+      "pt-BR": "Videogames",
+      "zh-CN": "电子游戏",
+      "hi": "वीडियो गेम"
+    }
+  }
+}

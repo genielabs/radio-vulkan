@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "圣诞树下的停车场",
+      "deck": "从《Car Park Capital》的一片灰色，到《Sandustry》的全新光影",
+      "tab": "新动态",
+      "text": "欢迎收听 Radio Vulkan！今天是2026年12月24日，星期四。电子游戏节目，平安夜特辑！\n\n如果拆开圣诞礼物，发现里面是整整一个世界，等着你把它改造成停车场呢？《Car Park Capital》的妙处，恰恰就在于这个计划有多荒唐。你得把眼前的风景全都铺成灰色，靠这个赚钱。游戏用这种方式，调侃了一把那些让你从头做起、经营一门生意的模拟经营游戏。12月22日，GamingOnLinux 报道了一条新消息：这款游戏现在支持 Steam 创意工坊了。那是 Steam 上专门用来分享玩家自制内容的地方。如果你更想在圣诞树下找到一点亮光，同一家媒体还带来了《Sandustry》的一则趣闻。这款游戏的主题是自动化，也就是让各种操作自动完成。游戏里新添了一套系统，用来计算场景中的光照效果。虽然还在试验阶段，但据编辑部说，已经能看出差别了。这里有个适合全家围在屏幕前玩儿的小游戏：试着描述一下画面里的风景，但别说出游戏的名字。猜猜看，大家要花多久才能猜出那款建停车场的游戏？",
+      "sources": [
+        {
+          "source": "www.gamingonlinux.com",
+          "title": "The wonderful tycoon building sim Car Park Capital gets Steam Workshop support",
+          "date": "2026-12-22",
+          "url": "https://www.gamingonlinux.com/2026/12/the-wonderful-tycoon-building-sim-car-park-capital-gets-steam-workshop-support/"
+        },
+        {
+          "source": "www.gamingonlinux.com",
+          "title": "Impressive automation game Sandustry adds an experimental lighting engine",
+          "date": "2026-12-22",
+          "url": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 72.40526077097506
+    },
+    {
+      "title": "一人一枚游戏币",
+      "deck": "节日挑战赛，借用 Recalbox 的比赛规则",
+      "tab": "全家玩",
+      "text": "只有一枚游戏币。谁想第一个上？咱们借用一下 Recalbox Challenges 的赛制，在家里的客厅办一场圣诞锦标赛。12月11日，Recalbox 回顾了本赛季的前五场挑战赛。比赛直接在 Recalbox 里进行，每场比赛都指定同一款游戏，大家有两周时间，看谁能拿到最高分。每局只能用一次游戏额度，相当于从前玩酒吧里的街机时，往里投一枚游戏币。咱们这个平安夜版本就简单了，每局结束后，把手柄传给下一个人，再拿张纸记下成绩就行。可该由谁来选游戏呢？这时候，Recalbox 的另一个点子就派上用场了。在12月14日发布的一段视频里，团队展示了在第11版中，大家将可以怎样手动或自动创建游戏合集。至于咱们家的游戏合集，建议定这么一条规矩：每一代人选一款游戏，再讲讲当年是跟谁一起玩的。",
+      "sources": [
+        {
+          "source": "www.recalbox.com",
+          "title": "Recalbox Challenges: a look back at the first five, before the father of Recalbox's favourite shmup",
+          "date": "2026-12-11",
+          "url": "https://www.recalbox.com/blog/2026-12-11-recalbox-challenges-bilan-saison-classement-arcade-retrogaming-emulation"
+        },
+        {
+          "source": "www.recalbox.com",
+          "title": "Video / Recalbox 11: create your own game collections",
+          "date": "2026-12-14",
+          "url": "https://www.recalbox.com/blog/2026-12-14-recalbox-11-collections-jeux-personnalisees-retrogaming-emulation"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 56.25337868480726
+    },
+    {
+      "title": "一百次挑战，一百次做新游戏",
+      "deck": "从 Kati Baker 的一个念头，到 Godot Wild Jam 走过八年",
+      "tab": "独立游戏",
+      "text": "八年前，Kati Baker 在想，要是能经常约上大家，只用 Godot 来做游戏，会是什么样呢？今年12月，她创办的 Godot Wild Jam 迎来了第100届。12月11日，这位创始人在 Godot 官网上回顾了当初的一个疑问，是怎么一步步变成每月一次的活动的。所谓 Game Jam，就是一场限时创作挑战，大家要试着在规定时间内做出一款游戏。Godot 则是游戏引擎，也就是用来制作游戏的一整套工具。围绕这套工具的创作有多活跃？另一个数字或许能说明问题。11月，Godot 团队宣布，为了制作2026年度项目展示视频，他们一共收到了422份报名申请，创下了新纪录。趁着过节，咱们不妨在家里也办一场小小的游戏创作挑战，哪怕只用纸笔也行。主题是圣诞树下的一个包裹。一个人想出打开包裹的规则，另一个人把包裹画出来，最后到的那个人呢，就在谁也不给讲解的情况下，自己试着玩一玩。",
+      "sources": [
+        {
+          "source": "godotengine.org",
+          "title": "Godot Wild Jam #100 🎉",
+          "date": "2026-12-11",
+          "url": "https://godotengine.org/article/godot-wild-jam-100/"
+        },
+        {
+          "source": "godotengine.org",
+          "title": "Godot Showreel 2026",
+          "date": "2026-11-19",
+          "url": "https://godotengine.org/article/godot-showreel-2026/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 61.31591836734694
+    },
+    {
+      "title": "雪花纷飞中的侦探",
+      "deck": "南希·德鲁的三场冒险，还有一段等你重温的旅程",
+      "tab": "经典游戏",
+      "text": "加拿大落基山脉里，一座被白雪覆盖的山间小屋。这是南希·德鲁旅途中的一站。一路上，她还会走过新奥尔良闹鬼的街道。12月22日，ScummVM 团队宣布，用他们的软件，现在又能玩到这位女侦探的三款冒险游戏了。喜欢在圣诞树下重温老游戏的朋友，还有一段旅程等着你，故事从一辆装满行李的汽车开始。开车的是来自纽约的物理系学生布赖恩·巴斯科，他正准备横穿美国，去伯克利求学。这就是 Pendulo Studios 在2001年推出的《Runaway: A Road Adventure》的开场。这款老游戏的适配工作还在另一个阶段：12月18日，ScummVM 开放了公众测试。《Runaway》是一款点击式冒险游戏，玩法就是把光标移到场景中的物件上，再点击鼠标与它们互动。要是谁还记得某道谜题的解法，这个圣诞节，就把鼠标让给头一回见到这道题的人吧！\n\n祝大家圣诞快乐，游戏玩得开心！",
+      "sources": [
+        {
+          "source": "www.scummvm.org",
+          "title": "A Wolf, a Skull and a Phantom",
+          "date": "2026-12-22",
+          "url": "https://www.scummvm.org/news/20261222"
+        },
+        {
+          "source": "www.scummvm.org",
+          "title": "Runaway while you can!",
+          "date": "2026-12-18",
+          "url": "https://www.scummvm.org/news/20261218"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 60.16947845804989
+    }
+  ],
+  "day": "2026-12-24-060000",
+  "period": "daily",
+  "since": "2026-11-09T06:00:00+01:00",
+  "language": "zh-CN",
+  "show": {
+    "id": "gaming",
+    "titles": {
+      "en": "Video Games",
+      "it": "Videogiochi",
+      "fr": "Jeux vidéo",
+      "de": "Videospiele",
+      "es": "Videojuegos",
+      "pt-BR": "Videogames",
+      "zh-CN": "电子游戏",
+      "hi": "वीडियो गेम"
+    }
+  }
+}
