@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "A savana pelos olhos dos gnus",
+      "deck": "Entre a Tanzânia e o Quênia, milhões de animais em busca de pastagens",
+      "tab": "África Oriental",
+      "text": "Bem-vindos à Rádio Vulkan! Viagens e lazer, sexta-feira, 25 de dezembro de 2026.\n\nO que faz milhões de gnus se porem a caminho? Parte da resposta está bem debaixo dos cascos deles: o capim fresco. Nossa viagem começa na savana da África Oriental, entre o Serengeti, na Tanzânia, e o Maasai Mara, no Quênia. São as duas grandes referências geográficas da migração que a Biblioteca do Congresso dos Estados Unidos abordou em uma matéria especial de 11 de dezembro. Mas, para entender o que leva os animais a se deslocarem entre essas duas áreas, é preciso olhar também para além das pastagens. Os gnus procuram água e lugares seguros para dar à luz seus filhotes. Vamos então imaginar a paisagem do ponto de vista de uma fêmea que está prestes a dar à luz. Onde encontrar comida? Onde beber água? E onde ter seu filhote? Por trás do espetáculo de milhões de animais em movimento, há necessidades bem concretas que ajudam a entender a geografia dessa parte da savana.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Wildebeest of the African Savanna and the Great Migration",
+          "date": "2026-12-11",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/the-wildebeest-of-the-african-savanna-and-the-great-migration/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 56.69473922902495
+    },
+    {
+      "title": "Uma biblioteca para ouvir",
+      "deck": "Um acervo sonoro reúne mais de cem autores do sul da Ásia",
+      "tab": "Vozes literárias",
+      "text": "Para embarcar na próxima etapa da viagem, basta um par de fones de ouvido. Na Biblioteca do Congresso dos Estados Unidos, há um acervo que permite ouvir as vozes de mais de cem autores de destaque do sul da Ásia. No dia 14 de outubro, a biblioteca apresentou em seu blog a nova versão digital do projeto. Dá para ouvir as gravações diretamente no site ou baixá-las. E se, depois de ouvir a voz de um escritor, você ficar curioso para saber como as palavras dele viajam de uma língua para outra, a biblioteca tem outra sugestão. Desta vez, ela nos leva ao Brasil, às páginas de Quarto de Despejo, de Carolina Maria de Jesus. Em uma entrevista por escrito, publicada em 7 de dezembro em inglês e em português, o bibliotecário Henry Widener e a pesquisadora Luísa Arantes Bahia falam sobre os desafios de traduzir a obra e o impacto que o livro teve nos Estados Unidos.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "South Asian Audio: A New Digital Home for the Library’s South Asian Literary Recordings Project (SALRP)",
+          "date": "2026-10-14",
+          "url": "https://blogs.loc.gov/international-collections/2026/10/south-asian-audio-a-new-digital-home-for-the-librarys-south-asian-literary-recordings-project-salrp/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: The Challenges of Translating Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-en/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: os desafios de traduzir Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-pt/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 49.093877551020405
+    },
+    {
+      "title": "Viena, um brinde numa bota",
+      "deck": "Uma caneca de vinho quente dá início a uma coleção de Natal",
+      "tab": "Feiras de Natal",
+      "text": "Nevava em Viena quando os autores do Earth Trekkers receberam uma caneca em forma de bota com vinho quente soltando vapor. Era a primeira feira de Natal que eles visitavam na cidade. E aquela caneca daria início a uma tradição só deles: colecionar canecas das feiras de Natal europeias. Eles contam essa história em um artigo de 15 de outubro, dedicado às peças favoritas da coleção. Em alemão, o vinho quente se chama Glühwein, mas, nessa lembrança de Viena, é a caneca que rouba a cena da bebida. Para outra história de feiras de Natal, vamos até Aachen, na Alemanha. Os mesmos viajantes estiveram lá com a família em dezembro de 2025, num passeio de um dia saindo de Colônia. No relato publicado em novembro, eles contam que a feira de Natal de Aachen os surpreendeu, mesmo depois de tantas visitas à Alemanha e ao resto da Europa. E vocês, o que levariam de uma feira de Natal para casa?",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Collecting Christmas Market Mugs in Europe? Here are Our Favorites",
+          "date": "2026-10-15",
+          "url": "https://www.earthtrekkers.com/christmas-market-mugs/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Aachen Christmas Market: Is It Worth It?",
+          "date": "2026-11-01",
+          "url": "https://www.earthtrekkers.com/aachen-christmas-market/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 50.770702947845805
+    },
+    {
+      "title": "Califórnia, de olho no alto",
+      "deck": "Entre as florestas de Redwood e os paredões de granito de Yosemite",
+      "tab": "Sequoias",
+      "text": "Tem um lugar na Califórnia onde dá para admirar algumas das árvores mais altas do planeta até pela janela do carro. É o complexo de parques nacionais e estaduais de Redwood. Por ali, as estradas panorâmicas serpenteiam por florestas de sequoias gigantescas. Os autores do Earth Trekkers dedicaram quatro dias à exploração dos parques e, no relato de 20 de outubro, destacam justamente como é fácil apreciar a paisagem de dentro do carro. Para quem está com vontade de passar um tempo ao ar livre, aqui vai uma ideia: dedicar um dia às sequoias e brincar de acompanhar com o olhar um único tronco até o topo. E depois tentar fazer o mesmo com a rocha. Em outro roteiro pela Califórnia, publicado em novembro, os autores destacam os altos paredões de granito e as cachoeiras de Yosemite. Já em Pinnacles, eles sugerem mudar de perspectiva e explorar também as cavernas.\n\nBoas festas e até a próxima viagem!",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "15 Best Things to Do in Redwood National and State Parks",
+          "date": "2026-10-20",
+          "url": "https://www.earthtrekkers.com/things-to-do-in-redwood-national-and-state-parks/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "10 Day California National Parks Itinerary: 5 Amazing Parks",
+          "date": "2026-11-15",
+          "url": "https://www.earthtrekkers.com/california-national-parks-road-trip/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 50.38294784580499
+    }
+  ],
+  "day": "2026-12-25-060000",
+  "period": "daily",
+  "since": "2026-09-26T06:00:00+02:00",
+  "language": "pt-BR",
+  "show": {
+    "id": "travel",
+    "titles": {
+      "en": "Travel and Leisure",
+      "it": "Viaggi e tempo libero",
+      "fr": "Voyages et loisirs",
+      "de": "Reisen und Freizeit",
+      "es": "Viajes y ocio",
+      "pt-BR": "Viagens e lazer",
+      "zh-CN": "旅行与休闲",
+      "hi": "यात्रा और अवकाश"
+    }
+  }
+}

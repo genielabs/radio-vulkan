@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "La sabana vista por los ñus",
+      "deck": "Entre Tanzania y Kenia, millones de animales en busca de pastos",
+      "tab": "África oriental",
+      "text": "¡Bienvenidos a Radio Vulkan! Viajes y tiempo libre, viernes 25 de diciembre de 2026.\n\n¿Qué hace que millones de ñus se pongan en marcha? Parte de la respuesta está justo debajo de sus pezuñas: la hierba fresca. Nuestro viaje comienza en la sabana de África oriental, entre el Serengeti, en Tanzania, y el Maasai Mara, en Kenia. Son los dos grandes referentes geográficos de la migración que la Biblioteca del Congreso de Estados Unidos describió en un reportaje del 11 de diciembre. Pero para entender qué impulsa a los animales a desplazarse entre estas dos zonas, hay que mirar también más allá de los pastos. Los ñus buscan agua y lugares seguros donde dar a luz a sus crías. Intentemos imaginar, entonces, el paisaje desde el punto de vista de una hembra que está a punto de parir. ¿Dónde encontrar comida? ¿Dónde beber? ¿Y dónde dar a luz a su cría? Detrás del espectáculo de millones de animales en movimiento hay necesidades muy concretas que nos ayudan a entender la geografía de esta parte de la sabana.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Wildebeest of the African Savanna and the Great Migration",
+          "date": "2026-12-11",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/the-wildebeest-of-the-african-savanna-and-the-great-migration/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 59.2437641723356
+    },
+    {
+      "title": "Una biblioteca para escuchar",
+      "deck": "Un archivo sonoro reúne a más de cien autores del sur de Asia",
+      "tab": "Voces literarias",
+      "text": "Para adentrarnos en la siguiente etapa del viaje basta con unos auriculares. En la Biblioteca del Congreso de Estados Unidos hay una colección que permite escuchar las voces de más de cien autores destacados del sur de Asia. El 14 de octubre, la biblioteca presentó en su blog la renovada versión digital del proyecto. Las grabaciones se pueden escuchar directamente en su página web o descargar. Y si, después de escuchar la voz de un escritor, os entra curiosidad por saber cómo viajan sus palabras de una lengua a otra, la biblioteca nos propone otra pista. Esta vez nos lleva a Brasil, a las páginas de Quarto de Despejo, de Carolina Maria de Jesus. En una entrevista por escrito, publicada el 7 de diciembre en inglés y en portugués, el bibliotecario Henry Widener y la investigadora Luísa Arantes Bahia abordan las dificultades de traducir la obra y el impacto que tuvo el libro en Estados Unidos.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "South Asian Audio: A New Digital Home for the Library’s South Asian Literary Recordings Project (SALRP)",
+          "date": "2026-10-14",
+          "url": "https://blogs.loc.gov/international-collections/2026/10/south-asian-audio-a-new-digital-home-for-the-librarys-south-asian-literary-recordings-project-salrp/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: The Challenges of Translating Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-en/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: os desafios de traduzir Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-pt/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 52.403990929705216
+    },
+    {
+      "title": "Viena, un brindis en una bota",
+      "deck": "Una taza de vino caliente especiado da inicio a una colección navideña",
+      "tab": "Mercadillos",
+      "text": "Nevaba en Viena cuando a los autores de Earth Trekkers les sirvieron vino caliente especiado, todavía humeante, en una taza con forma de bota. Era el primer mercadillo navideño que visitaban en la ciudad. Y aquella taza se convertiría en el punto de partida de una tradición muy suya: coleccionar las tazas de los mercadillos europeos. Lo cuentan en un artículo del 15 de octubre dedicado a sus piezas favoritas. En alemán, el vino caliente se llama Glühwein, pero en este recuerdo vienés es el recipiente el que le roba el protagonismo a la bebida. Para conocer otra historia de mercadillos nos vamos a Alemania, a Aquisgrán. Los mismos viajeros estuvieron allí en familia en diciembre de 2025, durante una excursión de un día desde Colonia. En la crónica publicada en noviembre cuentan que el mercadillo de Aquisgrán los sorprendió, incluso después de tantas visitas a Alemania y al resto de Europa. Y vosotros, ¿qué os llevaríais a casa de un mercadillo?",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Collecting Christmas Market Mugs in Europe? Here are Our Favorites",
+          "date": "2026-10-15",
+          "url": "https://www.earthtrekkers.com/christmas-market-mugs/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Aachen Christmas Market: Is It Worth It?",
+          "date": "2026-11-01",
+          "url": "https://www.earthtrekkers.com/aachen-christmas-market/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 55.32544217687075
+    },
+    {
+      "title": "California, con la mirada en lo alto",
+      "deck": "Entre los bosques de Redwood y las paredes de granito de Yosemite",
+      "tab": "Secuoyas",
+      "text": "Hay un lugar en California donde se pueden admirar algunos de los árboles más altos de la Tierra incluso desde la ventanilla del coche. Es el conjunto de parques nacionales y estatales de Redwood. Aquí, las carreteras panorámicas serpentean entre bosques de secuoyas gigantescas. Los autores de Earth Trekkers dedicaron cuatro días a explorar los parques y en su crónica del 20 de octubre destacan precisamente lo fácil que resulta disfrutar del paisaje desde el coche. Para quienes tengan ganas de pasar tiempo al aire libre, aquí va una idea: dedicar un día a las secuoyas y jugar a seguir con la mirada un solo tronco hasta la copa. Y luego probar a hacer lo mismo con la roca. En otro itinerario por California, publicado en noviembre, los autores destacan las altas paredes de granito y las cascadas de Yosemite. En Pinnacles, en cambio, sugieren cambiar de perspectiva y explorar también las cuevas.\n\n¡Felices fiestas y hasta el próximo viaje!",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "15 Best Things to Do in Redwood National and State Parks",
+          "date": "2026-10-20",
+          "url": "https://www.earthtrekkers.com/things-to-do-in-redwood-national-and-state-parks/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "10 Day California National Parks Itinerary: 5 Amazing Parks",
+          "date": "2026-11-15",
+          "url": "https://www.earthtrekkers.com/california-national-parks-road-trip/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 53.8702947845805
+    }
+  ],
+  "day": "2026-12-25-060000",
+  "period": "daily",
+  "since": "2026-09-26T06:00:00+02:00",
+  "language": "es",
+  "show": {
+    "id": "travel",
+    "titles": {
+      "en": "Travel and Leisure",
+      "it": "Viaggi e tempo libero",
+      "fr": "Voyages et loisirs",
+      "de": "Reisen und Freizeit",
+      "es": "Viajes y ocio",
+      "pt-BR": "Viagens e lazer",
+      "zh-CN": "旅行与休闲",
+      "hi": "यात्रा और अवकाश"
+    }
+  }
+}

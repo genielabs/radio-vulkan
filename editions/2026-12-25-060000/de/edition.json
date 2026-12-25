@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "Die Savanne aus der Sicht der Gnus",
+      "deck": "Zwischen Tansania und Kenia sind Millionen von Tieren auf der Suche nach Weidegründen",
+      "tab": "Ostafrika",
+      "text": "Willkommen bei Radio Vulkan! Reisen und Freizeit am Freitag, dem 25. Dezember 2026.\n\nWas bringt Millionen von Gnus dazu, sich auf den Weg zu machen? Ein Teil der Antwort liegt direkt unter ihren Hufen: frisches Gras. Unsere Reise beginnt in der Savanne Ostafrikas, zwischen der Serengeti in Tansania und der Maasai Mara in Kenia. Das sind die beiden großen geografischen Eckpunkte der Tierwanderung, der die US-Kongressbibliothek am 11. Dezember einen ausführlichen Beitrag gewidmet hat. Doch um zu verstehen, warum die Tiere zwischen diesen beiden Gebieten hin und her ziehen, müssen wir den Blick auch über die Weidegründe hinaus richten. Die Gnus suchen Wasser und sichere Orte, an denen sie ihre Jungen zur Welt bringen können. Stellen wir uns die Landschaft also einmal aus der Sicht einer Gnukuh vor, die kurz vor der Geburt steht. Wo findet sie etwas zu fressen? Wo kann sie trinken? Und wo kann sie ihr Kalb zur Welt bringen? Hinter dem Schauspiel von Millionen wandernder Tiere stecken ganz konkrete Bedürfnisse. Und die helfen uns, die Geografie dieses Teils der Savanne besser zu verstehen.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Wildebeest of the African Savanna and the Great Migration",
+          "date": "2026-12-11",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/the-wildebeest-of-the-african-savanna-and-the-great-migration/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 60.288707482993196
+    },
+    {
+      "title": "Die Bibliothek zum Anhören",
+      "deck": "Ein Tonarchiv vereint die Stimmen von über hundert Autorinnen und Autoren aus Südasien",
+      "tab": "Literaturstimmen",
+      "text": "Für die nächste Etappe unserer Reise brauchen wir nur ein paar Kopfhörer. Die US-Kongressbibliothek hat eine Sammlung, in der man die Stimmen von über hundert bedeutenden Autorinnen und Autoren aus Südasien hören kann. Am 14. Oktober hat die Bibliothek auf ihrem Blog den neuen digitalen Auftritt des Projekts vorgestellt. Die Aufnahmen kann man direkt auf der Website anhören oder herunterladen. Und wenn Sie nach dem Hören einer Schriftstellerstimme neugierig geworden sind, wie die Worte eines Autors von einer Sprache in die andere gelangen, hat die Bibliothek noch eine Anregung für Sie. Diesmal führt sie uns nach Brasilien, mitten hinein in das Buch „Quarto de Despejo“ von Carolina Maria de Jesus. In einem schriftlichen Interview, das am 7. Dezember auf Englisch und Portugiesisch erschienen ist, sprechen der Bibliothekar Henry Widener und die Wissenschaftlerin Luísa Arantes Bahia über die Schwierigkeiten bei der Übersetzung des Werks und darüber, welche Wirkung das Buch in den USA hatte.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "South Asian Audio: A New Digital Home for the Library’s South Asian Literary Recordings Project (SALRP)",
+          "date": "2026-10-14",
+          "url": "https://blogs.loc.gov/international-collections/2026/10/south-asian-audio-a-new-digital-home-for-the-librarys-south-asian-literary-recordings-project-salrp/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: The Challenges of Translating Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-en/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: os desafios de traduzir Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-pt/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 52.33079365079365
+    },
+    {
+      "title": "Wien: Anstoßen mit einem Stiefel",
+      "deck": "Mit einer Tasse Glühwein beginnt eine Weihnachtssammlung",
+      "tab": "Weihnachtsmärkte",
+      "text": "Es schneite in Wien, als den Autoren von Earth Trekkers dampfender Glühwein in einer Tasse in Stiefelform serviert wurde. Es war ihr erster Besuch auf einem Wiener Weihnachtsmarkt. Und mit dieser Tasse sollte eine ganz persönliche Tradition beginnen: Sie sammeln Tassen von Weihnachtsmärkten in ganz Europa. Davon erzählen sie in einem Artikel vom 15. Oktober, in dem sie ihre Lieblingsstücke vorstellen. Glühwein heißt der heiße Wein auf Deutsch. Doch in dieser Wiener Erinnerung stiehlt die Tasse dem Getränk die Schau. Für eine weitere Weihnachtsmarktgeschichte geht es nach Deutschland, genauer gesagt nach Aachen. Dieselben Reisenden waren im Dezember 2025 mit ihrer Familie dort, bei einem Tagesausflug von Köln aus. In ihrem im November veröffentlichten Reisebericht erzählen sie, dass der Aachener Weihnachtsmarkt sie überrascht hat – selbst nach so vielen Weihnachtsmarktbesuchen in Deutschland und im übrigen Europa. Und Sie? Was würden Sie von einem Weihnachtsmarkt mit nach Hause nehmen?",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Collecting Christmas Market Mugs in Europe? Here are Our Favorites",
+          "date": "2026-10-15",
+          "url": "https://www.earthtrekkers.com/christmas-market-mugs/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Aachen Christmas Market: Is It Worth It?",
+          "date": "2026-11-01",
+          "url": "https://www.earthtrekkers.com/aachen-christmas-market/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 53.45052154195011
+    },
+    {
+      "title": "Kalifornien: Der Blick geht nach oben",
+      "deck": "Zwischen den Wäldern von Redwood und den Granitwänden von Yosemite",
+      "tab": "Mammutbäume",
+      "text": "Es gibt einen Ort in Kalifornien, an dem man einige der höchsten Bäume der Erde sogar vom Autofenster aus bewundern kann. Das sind die Redwood-National- und Staatsparks. Hier schlängeln sich Panoramastraßen durch Wälder mit gewaltigen Mammutbäumen. Die Autoren von Earth Trekkers haben sich vier Tage Zeit genommen, um die Parks zu erkunden. In ihrem Bericht vom 20. Oktober heben sie besonders hervor, wie bequem man die Landschaft vom Auto aus genießen kann. Für alle, die gerne Zeit im Freien verbringen, haben wir eine Idee: Nehmen Sie sich einen Tag für die Mammutbäume und versuchen Sie doch mal, mit den Augen einem einzelnen Stamm bis zur Spitze zu folgen. Und dann probieren Sie dasselbe mit einer Felswand. In einem weiteren Routenvorschlag für Kalifornien, der im November erschienen ist, weisen die Autoren auf die hohen Granitwände und die Wasserfälle von Yosemite hin. In Pinnacles dagegen empfehlen sie, die Perspektive zu wechseln und auch die Höhlen zu erkunden.\n\nFrohe Feiertage und bis zur nächsten Reise!",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "15 Best Things to Do in Redwood National and State Parks",
+          "date": "2026-10-20",
+          "url": "https://www.earthtrekkers.com/things-to-do-in-redwood-national-and-state-parks/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "10 Day California National Parks Itinerary: 5 Amazing Parks",
+          "date": "2026-11-15",
+          "url": "https://www.earthtrekkers.com/california-national-parks-road-trip/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 53.70662131519274
+    }
+  ],
+  "day": "2026-12-25-060000",
+  "period": "daily",
+  "since": "2026-09-26T06:00:00+02:00",
+  "language": "de",
+  "show": {
+    "id": "travel",
+    "titles": {
+      "en": "Travel and Leisure",
+      "it": "Viaggi e tempo libero",
+      "fr": "Voyages et loisirs",
+      "de": "Reisen und Freizeit",
+      "es": "Viajes y ocio",
+      "pt-BR": "Viagens e lazer",
+      "zh-CN": "旅行与休闲",
+      "hi": "यात्रा और अवकाश"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "La savane vue par les gnous",
+      "deck": "Entre la Tanzanie et le Kenya, des millions d’animaux en quête de pâturages",
+      "tab": "Afrique de l’Est",
+      "text": "Bienvenue sur Radio Vulkan ! Voyages et loisirs, vendredi 25 décembre 2026.\n\nQu’est-ce qui pousse des millions de gnous à se mettre en route ? Une partie de la réponse se trouve juste sous leurs sabots : l’herbe fraîche. Notre voyage commence dans la savane d’Afrique de l’Est, entre le Serengeti, en Tanzanie, et le Maasai Mara, au Kenya. Ce sont les deux grands repères géographiques de cette migration, à laquelle la Bibliothèque du Congrès des États-Unis a consacré un article de fond le 11 décembre. Mais pour comprendre ce qui pousse les animaux à se déplacer entre ces deux régions, il faut aussi regarder au-delà des pâturages. Les gnous cherchent de l’eau et des endroits sûrs où mettre au monde leurs petits. Essayons donc d’imaginer le paysage à travers les yeux d’une femelle sur le point de mettre bas. Où trouver de quoi manger ? Où boire ? Et où donner naissance à son petit ? Derrière le spectacle de millions d’animaux en mouvement, il y a des besoins très concrets qui nous aident à mieux comprendre la géographie de cette partie de la savane.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Wildebeest of the African Savanna and the Great Migration",
+          "date": "2026-12-11",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/the-wildebeest-of-the-african-savanna-and-the-great-migration/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 54.354557823129255
+    },
+    {
+      "title": "Une bibliothèque à écouter",
+      "deck": "Des archives sonores réunissent plus de cent auteurs d’Asie du Sud",
+      "tab": "Voix littéraires",
+      "text": "Pour la prochaine étape de notre voyage, il suffit d’un casque audio. À la Bibliothèque du Congrès des États-Unis, une collection permet d’écouter les voix de plus de cent grandes figures de la littérature d’Asie du Sud. Le 14 octobre, la bibliothèque a présenté sur son blog la nouvelle version numérique du projet. On peut écouter les enregistrements directement sur le site ou les télécharger. Et si, après avoir entendu la voix d’un écrivain, vous avez envie de savoir comment ses mots voyagent d’une langue à l’autre, la bibliothèque vous propose une autre piste. Cette fois, elle nous emmène au Brésil, dans les pages de Quarto de Despejo, de Carolina Maria de Jesus. Dans un entretien écrit, publié le 7 décembre en anglais et en portugais, le bibliothécaire Henry Widener et la chercheuse Luísa Arantes Bahia abordent les difficultés que pose la traduction de l’œuvre et l’impact qu’a eu le livre aux États-Unis.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "South Asian Audio: A New Digital Home for the Library’s South Asian Literary Recordings Project (SALRP)",
+          "date": "2026-10-14",
+          "url": "https://blogs.loc.gov/international-collections/2026/10/south-asian-audio-a-new-digital-home-for-the-librarys-south-asian-literary-recordings-project-salrp/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: The Challenges of Translating Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-en/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: os desafios de traduzir Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-pt/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 47.10997732426304
+    },
+    {
+      "title": "À Vienne, on trinque dans une botte",
+      "deck": "Une tasse de vin chaud marque le début d’une collection de Noël",
+      "tab": "Marchés de Noël",
+      "text": "Il neigeait à Vienne quand on a servi aux auteurs d’Earth Trekkers du vin chaud fumant dans une tasse en forme de botte. C’était leur premier marché de Noël dans la ville. Et cette tasse allait donner naissance à une tradition bien à eux : collectionner les tasses des marchés de Noël européens. C’est ce qu’ils racontent dans un article du 15 octobre consacré à leurs pièces préférées. En allemand, le vin chaud s’appelle Glühwein, mais dans ce souvenir viennois, c’est la tasse qui vole la vedette à la boisson. Pour une autre histoire de marché de Noël, direction l’Allemagne, à Aix-la-Chapelle. Ces mêmes voyageurs s’y sont rendus en famille en décembre 2025, lors d’une excursion d’une journée au départ de Cologne. Dans leur récit publié en novembre, ils racontent que le marché de Noël d’Aix-la-Chapelle les a surpris, même après en avoir visité tant d’autres en Allemagne et dans le reste de l’Europe. Et vous, que rapporteriez-vous d’un marché de Noël ?",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Collecting Christmas Market Mugs in Europe? Here are Our Favorites",
+          "date": "2026-10-15",
+          "url": "https://www.earthtrekkers.com/christmas-market-mugs/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Aachen Christmas Market: Is It Worth It?",
+          "date": "2026-11-01",
+          "url": "https://www.earthtrekkers.com/aachen-christmas-market/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 48.8795918367347
+    },
+    {
+      "title": "En Californie, les yeux levés vers le ciel",
+      "deck": "Entre les forêts de Redwood et les parois de granit de Yosemite",
+      "tab": "Séquoias",
+      "text": "Il y a un endroit en Californie où l’on peut admirer certains des plus hauts arbres de la planète, même depuis la fenêtre de sa voiture. C’est l’ensemble des parcs nationaux et d’État de Redwood. Ici, les routes panoramiques serpentent au milieu de forêts de séquoias gigantesques. Les auteurs d’Earth Trekkers ont consacré quatre jours à l’exploration de ces parcs et, dans leur récit du 20 octobre, ils soulignent justement à quel point il est facile de profiter du paysage depuis sa voiture. Pour ceux qui ont envie de passer du temps en plein air, voici une idée : consacrer une journée aux séquoias et s’amuser à suivre du regard un seul tronc jusqu’à la cime. Et puis, tenter le même exercice avec la roche. Dans un autre itinéraire en Californie, publié en novembre, les auteurs signalent les hautes parois de granit et les cascades de Yosemite. À Pinnacles, en revanche, ils suggèrent de changer de perspective et d’explorer aussi les grottes.\n\nJoyeuses fêtes et à bientôt pour un prochain voyage !",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "15 Best Things to Do in Redwood National and State Parks",
+          "date": "2026-10-20",
+          "url": "https://www.earthtrekkers.com/things-to-do-in-redwood-national-and-state-parks/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "10 Day California National Parks Itinerary: 5 Amazing Parks",
+          "date": "2026-11-15",
+          "url": "https://www.earthtrekkers.com/california-national-parks-road-trip/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 52.96852607709751
+    }
+  ],
+  "day": "2026-12-25-060000",
+  "period": "daily",
+  "since": "2026-09-26T06:00:00+02:00",
+  "language": "fr",
+  "show": {
+    "id": "travel",
+    "titles": {
+      "en": "Travel and Leisure",
+      "it": "Viaggi e tempo libero",
+      "fr": "Voyages et loisirs",
+      "de": "Reisen und Freizeit",
+      "es": "Viajes y ocio",
+      "pt-BR": "Viagens e lazer",
+      "zh-CN": "旅行与休闲",
+      "hi": "यात्रा और अवकाश"
+    }
+  }
+}

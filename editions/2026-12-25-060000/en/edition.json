@@ -1,0 +1,113 @@
+{
+  "tracks": [
+    {
+      "title": "The savannah through the eyes of the wildebeest",
+      "deck": "Between Tanzania and Kenya, millions of animals search for fresh grazing",
+      "tab": "East Africa",
+      "text": "Welcome to Radio Vulkan! Travel and Leisure, Friday 25 December 2026.\n\nWhat sets millions of wildebeest on the move? Part of the answer lies right beneath their hooves: fresh grass. Our journey begins on the East African savannah, between the Serengeti in Tanzania and the Maasai Mara in Kenya. These are the two main geographical landmarks of the migration, which the US Library of Congress explored in a feature on 11 December. But to understand what drives the animals to move between these two areas, we need to look beyond the grazing grounds. Wildebeest are also looking for water and safe places to give birth. So let's try to imagine the landscape through the eyes of a female about to give birth. Where can she find something to eat? Where can she get a drink? And where can she have her calf? Behind the spectacle of millions of animals on the move are some very practical needs that help us make sense of the geography of this part of the savannah.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Wildebeest of the African Savanna and the Great Migration",
+          "date": "2026-12-11",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/the-wildebeest-of-the-african-savanna-and-the-great-migration/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 51.26086167800454
+    },
+    {
+      "title": "A library you can listen to",
+      "deck": "A sound archive brings together more than a hundred authors from South Asia",
+      "tab": "Literary voices",
+      "text": "All you need for the next leg of our journey is a pair of headphones. The US Library of Congress has a collection that lets you hear the voices of more than a hundred leading South Asian authors. On 14 October, the library unveiled the project's new digital look on its blog. You can listen to the recordings directly on the website or download them. And if hearing a writer's voice makes you curious about how their words travel from one language to another, the library has another idea for you. This time, it takes us to Brazil, into the pages of Quarto de Despejo by Carolina Maria de Jesus. In a written interview published on 7 December in English and Portuguese, librarian Henry Widener and scholar Luísa Arantes Bahia discuss the challenges of translating the work and the impact the book has had in the United States.",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "South Asian Audio: A New Digital Home for the Library’s South Asian Literary Recordings Project (SALRP)",
+          "date": "2026-10-14",
+          "url": "https://blogs.loc.gov/international-collections/2026/10/south-asian-audio-a-new-digital-home-for-the-librarys-south-asian-literary-recordings-project-salrp/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: The Challenges of Translating Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-en/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Conveyances: os desafios de traduzir Carolina Maria de Jesus",
+          "date": "2026-12-07",
+          "url": "https://blogs.loc.gov/international-collections/2026/12/conveyances-carolina-maria-de-jesus-pt/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 42.870612244897956
+    },
+    {
+      "title": "Vienna, a toast in a boot",
+      "deck": "A mug of mulled wine marks the start of a Christmas collection",
+      "tab": "Markets",
+      "text": "It was snowing in Vienna when the writers behind Earth Trekkers were served steaming mulled wine in a boot-shaped mug. It was their first visit to a Christmas market in the city. And that mug would be the start of a tradition of their own: collecting mugs from Christmas markets across Europe. They tell the story in an article dated 15 October about their favourite pieces in the collection. The German word for mulled wine is Glühwein, but in this memory of Vienna, it's the mug that steals the show from the drink. For another Christmas market story, we're off to Aachen in Germany. The same travellers visited with their family in December 2025 on a day trip from Cologne. In their account, published in November, they say Aachen's Christmas market took them by surprise, even after so many visits to Germany and the rest of Europe. And what would you take home from a Christmas market?",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Collecting Christmas Market Mugs in Europe? Here are Our Favorites",
+          "date": "2026-10-15",
+          "url": "https://www.earthtrekkers.com/christmas-market-mugs/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "Aachen Christmas Market: Is It Worth It?",
+          "date": "2026-11-01",
+          "url": "https://www.earthtrekkers.com/aachen-christmas-market/"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 44.84630385487528
+    },
+    {
+      "title": "Looking up in California",
+      "deck": "From the forests of Redwood to the granite cliffs of Yosemite",
+      "tab": "Redwoods",
+      "text": "There's a place in California where you can admire some of the tallest trees on Earth even from your car window. It's Redwood National and State Parks. Here, scenic roads wind through forests of enormous redwoods. The writers behind Earth Trekkers spent four days exploring the parks, and in their account of 20 October, they highlight just how easy it is to enjoy the scenery from the car. If you fancy spending some time outdoors, here's an idea: spend a day among the redwoods and see if you can follow a single trunk with your eyes all the way to the top. Then try doing the same with a rock face. In another California itinerary, published in November, the writers point to Yosemite's towering granite cliffs and waterfalls. At Pinnacles, though, they suggest a change of perspective and recommend exploring the caves too.\n\nEnjoy the festive season, and see you on our next journey!",
+      "sources": [
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "15 Best Things to Do in Redwood National and State Parks",
+          "date": "2026-10-20",
+          "url": "https://www.earthtrekkers.com/things-to-do-in-redwood-national-and-state-parks/"
+        },
+        {
+          "source": "www.earthtrekkers.com",
+          "title": "10 Day California National Parks Itinerary: 5 Amazing Parks",
+          "date": "2026-11-15",
+          "url": "https://www.earthtrekkers.com/california-national-parks-road-trip/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 46.28240362811791
+    }
+  ],
+  "day": "2026-12-25-060000",
+  "period": "daily",
+  "since": "2026-09-26T06:00:00+02:00",
+  "language": "en",
+  "show": {
+    "id": "travel",
+    "titles": {
+      "en": "Travel and Leisure",
+      "it": "Viaggi e tempo libero",
+      "fr": "Voyages et loisirs",
+      "de": "Reisen und Freizeit",
+      "es": "Viajes y ocio",
+      "pt-BR": "Viagens e lazer",
+      "zh-CN": "旅行与休闲",
+      "hi": "यात्रा और अवकाश"
+    }
+  }
+}
