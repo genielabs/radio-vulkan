@@ -1,0 +1,119 @@
+{
+  "day": "2026-12-26-060000",
+  "period": "daily",
+  "since": "2026-11-11T06:00:00+01:00",
+  "language": "it",
+  "tracks": [
+    {
+      "title": "I nomi di Saqqara",
+      "deck": "Sui sarcofagi compare il nome di un figlio di Ramses II",
+      "tab": "Saqqara",
+      "text": "Benvenuti a Radio Vulkan! È sabato 26 dicembre 2026. Questo è Misteri e Meraviglie.\n\nA Saqqara, in Egitto, più di un sarcofago porta il nome dello stesso principe. Si chiamava Khaemwaset ed era figlio del faraone Ramses II. Ma fino a che punto quel nome ci permette di ricostruire la storia della sua sepoltura? Il 22 dicembre la rivista Archaeology, riprendendo una notizia della Reuters, ha riferito del ritrovamento di una tomba legata alla famiglia del faraone. A dare un volto alla vicenda familiare è il resoconto di Archaeology Wiki. La scoperta della cripta funeraria, spiega la rivista, offre indizi anche sulla sorte della madre del principe, la regina Isetnofret. Qui vale la pena di fermarsi su una distinzione. Una cosa è leggere il nome di Khaemwaset sui sarcofagi. Altra cosa è stabilire chi sia stato effettivamente deposto al loro interno. Il nome è il punto fermo da cui partire per indagare sulle sepolture di due generazioni della famiglia di Ramses.",
+      "sources": [
+        {
+          "source": "www.archaeology.org",
+          "title": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+        },
+        {
+          "source": "www.archaeology.wiki",
+          "title": "Burial crypt of the Egyptologist-Prince found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://www.archaeology.wiki/blog/2026/12/22/burial-crypt-of-the-egyptologist-prince-found-in-saqqara/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 51.9275283446712
+    },
+    {
+      "title": "Un lime di sette secoli fa",
+      "deck": "Da una grotta nel deserto di Giuda emerge un frutto essiccato",
+      "tab": "Agrumi",
+      "text": "Quanto tempo può passare prima che un frutto diventi irriconoscibile? Per un lime recuperato in una grotta del deserto di Giuda, a quanto pare, non sono bastati sette secoli e mezzo. Il frutto è arrivato fino a noi essiccato. Il 23 dicembre Archaeology Wiki ha riferito che i ricercatori sono riusciti a identificarlo e lo collocano nella seconda metà del Duecento. La rivista Archaeology, che cita una comunicazione dell’Università Bar-Ilan, dà un nome ancora più preciso a quell’agrume ritrovato in Israele. Si tratta di un lime persiano. E qui c’è un piccolo tranello per chi volesse seguire il viaggio del frutto su una carta geografica. La parola persiano fa parte del nome dell’agrume. Da sola non ci dice dove sia cresciuta la pianta. Possiamo indicare la grotta in cui è stato recuperato il lime e il periodo a cui risale. Resta da capire come sia finito lì.",
+      "sources": [
+        {
+          "source": "www.archaeology.wiki",
+          "title": "A 750-year-old lime from the Judean Desert",
+          "date": "2026-12-23",
+          "url": "https://www.archaeology.wiki/blog/2026/12/23/a-750-year-old-lime-from-the-judean-desert/"
+        },
+        {
+          "source": "www.archaeology.org",
+          "title": "750-Year-Old Persian Lime Identified in Israel",
+          "date": "2026-12-23",
+          "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 44.819002267573694
+    },
+    {
+      "title": "Il ritmo del Kīlauea",
+      "deck": "Cinquantotto episodi di fontane di lava in una sola eruzione",
+      "tab": "Lava",
+      "text": "Una sola eruzione, cinquantotto episodi distinti. Come si spiegano due numeri così diversi? Per capirlo saliamo sulla cima del Kīlauea, fino al cratere di Halemaʻumaʻu. Il 18 dicembre 2026 un elicottero dell’osservatorio vulcanologico delle Hawaii ha sorvolato la zona. Erano passati alcuni giorni dal cinquantottesimo episodio in cui la lava si era alzata a fontana. Il servizio geologico degli Stati Uniti distingue la durata dell’eruzione dal ritmo con cui si presentano le fontane. Nel suo bilancio dei primi due anni, il cui anniversario cade il 23 dicembre, conta tutti quei getti a più riprese come episodi della stessa eruzione. E c’è un dato che rende insolita la sequenza. Per il Kīlauea, le testimonianze scritte cominciano nel 1823. In oltre due secoli di cronache, riferisce il servizio geologico, per nessuna eruzione del vulcano si contano così tanti episodi di fontane di lava.",
+      "sources": [
+        {
+          "source": "www.usgs.gov",
+          "title": "Photo & Video Chronology — Kīlauea summit overflight",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-kilauea-summit-overflight-2?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Watch — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Minute — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-minute-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 52.39174603174603
+    },
+    {
+      "title": "Il cavallo alla porta",
+      "deck": "In Galles una figura invernale ha occhi di vetro e ossa vere",
+      "tab": "Mari Lwyd",
+      "text": "Immaginate di aprire la porta e di trovarvi davanti un cavallo con gli occhi di vetro. Dalla testa scendono nastri colorati. Sotto il velo, il cranio è quello di un cavallo vero. Nelle campagne del Galles questa figura si presenta alle porte delle case nelle notti d’inverno, in compagnia di un gruppo di uomini. La chiamano Mari Lwyd, o anche Y Fari Lwyd. Il 22 dicembre l’American Folklife Center della Biblioteca del Congresso ha dedicato un approfondimento a questa usanza gallese che risale a centinaia di anni fa. L’aspetto è quello di un cavallo fantasma. A dargli forma sono le ossa, la stoffa e il vetro. E quest’anno la Mari Lwyd ha fatto visita anche alla Biblioteca del Congresso. Come racconta il centro in un articolo del 25 dicembre, la figura è entrata in uno spettacolo popolare tradizionale rivisitato per l’occasione. Stavolta ad aspettarla c’era il pubblico di una recita.\n\nGrazie per l’ascolto, alla prossima!",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Mari Lwyd: Notes on a Welsh Winter Tradition",
+          "date": "2026-12-22",
+          "url": "https://blogs.loc.gov/folklife/2026/12/the-mari-lwyd-notes-on-a-welsh-winter-tradition/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Arrive in Many Lands: The 2026 AFC Mummers Play, Featuring the Mari Lwyd",
+          "date": "2026-12-25",
+          "url": "https://blogs.loc.gov/folklife/2026/12/arrive-in-many-lands-the-2026-afc-mummers-play-featuring-the-mari-lwyd/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 49.11020408163265
+    }
+  ],
+  "show": {
+    "id": "mysteries",
+    "titles": {
+      "en": "Mysteries and Wonders",
+      "it": "Misteri e Meraviglie",
+      "fr": "Mystères et merveilles",
+      "de": "Rätsel und Wunder",
+      "es": "Misterios y maravillas",
+      "pt-BR": "Mistérios e maravilhas",
+      "zh-CN": "谜团与奇观",
+      "hi": "रहस्य और चमत्कार"
+    }
+  }
+}

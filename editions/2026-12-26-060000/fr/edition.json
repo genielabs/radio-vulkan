@@ -1,0 +1,119 @@
+{
+  "tracks": [
+    {
+      "title": "Les noms de Saqqara",
+      "deck": "Le nom d’un fils de Ramsès II figure sur les sarcophages",
+      "tab": "Saqqara",
+      "text": "Bienvenue sur Radio Vulkan ! Nous sommes le samedi 26 décembre 2026. Vous écoutez Mystères et Merveilles.\n\nÀ Saqqara, en Égypte, plusieurs sarcophages portent le nom d’un même prince. Il s’appelait Khaemwaset et c’était l’un des fils du pharaon Ramsès II. Mais jusqu’à quel point ce nom nous permet-il de reconstituer l’histoire de sa sépulture ? Le 22 décembre, la revue Archaeology, reprenant une dépêche de Reuters, a fait état de la découverte d’une tombe liée à la famille du pharaon. C’est le récit d’Archaeology Wiki qui donne un visage à cette histoire de famille. La découverte de la crypte funéraire, explique la revue, livre aussi des indices sur le sort de la mère du prince, la reine Isetnofret. Ici, une distinction mérite qu’on s’y arrête. Lire le nom de Khaemwaset sur les sarcophages, c’est une chose. Savoir qui y a réellement été déposé, c’en est une autre. Ce nom, c’est la certitude dont on dispose pour commencer à enquêter sur les sépultures de deux générations de la famille de Ramsès.",
+      "sources": [
+        {
+          "source": "www.archaeology.org",
+          "title": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+        },
+        {
+          "source": "www.archaeology.wiki",
+          "title": "Burial crypt of the Egyptologist-Prince found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://www.archaeology.wiki/blog/2026/12/22/burial-crypt-of-the-egyptologist-prince-found-in-saqqara/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 53.72965986394558
+    },
+    {
+      "title": "Un citron vert vieux de sept siècles",
+      "deck": "Un fruit séché découvert dans une grotte du désert de Judée",
+      "tab": "Agrumes",
+      "text": "Combien de temps faut-il pour qu’un fruit devienne méconnaissable ? Pour un citron vert retrouvé dans une grotte du désert de Judée, sept siècles et demi n’ont apparemment pas suffi. Le fruit est parvenu jusqu’à nous à l’état séché. Le 23 décembre, Archaeology Wiki a rapporté que les chercheurs avaient réussi à l’identifier et qu’ils le dataient de la seconde moitié du XIIIe siècle. La revue Archaeology, qui cite un communiqué de l’université Bar-Ilan, donne un nom encore plus précis à cet agrume retrouvé en Israël. Il s’agit d’une lime de Perse. Et là, il y a un petit piège pour qui voudrait retracer le voyage du fruit sur une carte. Les mots « de Perse » font partie du nom de l’agrume. À eux seuls, ils ne nous disent pas où l’arbre a poussé. On peut situer la grotte où le citron vert a été retrouvé et préciser l’époque à laquelle il remonte. Reste à comprendre comment il s’est retrouvé là.",
+      "sources": [
+        {
+          "source": "www.archaeology.wiki",
+          "title": "A 750-year-old lime from the Judean Desert",
+          "date": "2026-12-23",
+          "url": "https://www.archaeology.wiki/blog/2026/12/23/a-750-year-old-lime-from-the-judean-desert/"
+        },
+        {
+          "source": "www.archaeology.org",
+          "title": "750-Year-Old Persian Lime Identified in Israel",
+          "date": "2026-12-23",
+          "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 46.38544217687075
+    },
+    {
+      "title": "Le rythme du Kīlauea",
+      "deck": "Cinquante-huit épisodes de fontaines de lave en une seule éruption",
+      "tab": "Lave",
+      "text": "Une seule éruption, cinquante-huit épisodes distincts. Comment expliquer deux chiffres aussi différents ? Pour le comprendre, montons au sommet du Kīlauea, jusqu’au cratère de Halemaʻumaʻu. Le 18 décembre 2026, un hélicoptère de l’Observatoire volcanologique d’Hawaï a survolé la zone. Quelques jours s’étaient écoulés depuis le cinquante-huitième épisode de fontaines de lave. Le Service géologique des États-Unis fait la distinction entre la durée de l’éruption et le rythme auquel se produisent les fontaines de lave. Dans son bilan des deux premières années de l’éruption, dont le deuxième anniversaire tombe le 23 décembre, il comptabilise ces jets successifs comme autant d’épisodes d’une seule et même éruption. Et un chiffre montre à quel point cette série est inhabituelle. Pour le Kīlauea, les premiers témoignages écrits remontent à 1823. En plus de deux siècles de chroniques, rapporte le Service géologique, jamais on n’avait dénombré autant d’épisodes de fontaines de lave au cours d’une seule éruption du volcan.",
+      "sources": [
+        {
+          "source": "www.usgs.gov",
+          "title": "Photo & Video Chronology — Kīlauea summit overflight",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-kilauea-summit-overflight-2?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Watch — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Minute — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-minute-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 58.10408163265306
+    },
+    {
+      "title": "Le cheval à la porte",
+      "deck": "Au pays de Galles, une figure de l’hiver aux yeux de verre et aux os bien réels",
+      "tab": "Mari Lwyd",
+      "text": "Imaginez que vous ouvriez la porte et que vous vous retrouviez face à un cheval aux yeux de verre. Des rubans colorés pendent de sa tête. Sous le voile, le crâne est celui d’un vrai cheval. Dans les campagnes du pays de Galles, cette figure se présente à la porte des maisons les nuits d’hiver, accompagnée d’un groupe d’hommes. On l’appelle Mari Lwyd, ou encore Y Fari Lwyd. Le 22 décembre, l’American Folklife Center de la Bibliothèque du Congrès a consacré un article de fond à cette coutume galloise vieille de plusieurs centaines d’années. On dirait un cheval fantôme. Ce sont des os, du tissu et du verre qui lui donnent forme. Et cette année, la Mari Lwyd a aussi rendu visite à la Bibliothèque du Congrès. Comme le raconte le centre dans un article du 25 décembre, elle a fait son apparition dans un spectacle populaire traditionnel revisité pour l’occasion. Cette fois, c’est le public d’une représentation théâtrale qui l’attendait.\n\nMerci de nous avoir écoutés, à la prochaine !",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Mari Lwyd: Notes on a Welsh Winter Tradition",
+          "date": "2026-12-22",
+          "url": "https://blogs.loc.gov/folklife/2026/12/the-mari-lwyd-notes-on-a-welsh-winter-tradition/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Arrive in Many Lands: The 2026 AFC Mummers Play, Featuring the Mari Lwyd",
+          "date": "2026-12-25",
+          "url": "https://blogs.loc.gov/folklife/2026/12/arrive-in-many-lands-the-2026-afc-mummers-play-featuring-the-mari-lwyd/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 52.27428571428572
+    }
+  ],
+  "day": "2026-12-26-060000",
+  "period": "daily",
+  "since": "2026-11-11T06:00:00+01:00",
+  "language": "fr",
+  "show": {
+    "id": "mysteries",
+    "titles": {
+      "en": "Mysteries and Wonders",
+      "it": "Misteri e Meraviglie",
+      "fr": "Mystères et merveilles",
+      "de": "Rätsel und Wunder",
+      "es": "Misterios y maravillas",
+      "pt-BR": "Mistérios e maravilhas",
+      "zh-CN": "谜团与奇观",
+      "hi": "रहस्य और चमत्कार"
+    }
+  }
+}

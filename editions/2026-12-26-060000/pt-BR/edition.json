@@ -1,0 +1,119 @@
+{
+  "tracks": [
+    {
+      "title": "Os nomes de Saqqara",
+      "deck": "O nome de um filho de Ramsés II aparece nos sarcófagos",
+      "tab": "Saqqara",
+      "text": "Boas-vindas à Rádio Vulkan! Hoje é sábado, 26 de dezembro de 2026. Este é o Mistérios e Maravilhas.\n\nEm Saqqara, no Egito, mais de um sarcófago traz o nome de um mesmo príncipe. Ele se chamava Khaemwaset e era filho do faraó Ramsés II. Mas até que ponto esse nome nos permite reconstituir a história do sepultamento do príncipe? No dia 22 de dezembro, a revista Archaeology, com base em uma notícia da Reuters, informou que foi encontrada uma tumba ligada à família do faraó. É o relato da Archaeology Wiki que dá rosto a essa história de família. A descoberta da cripta funerária, explica a revista, também oferece pistas sobre o destino da mãe do príncipe, a rainha Isetnofret. Aqui, vale a pena fazer uma distinção. Uma coisa é ler o nome de Khaemwaset nos sarcófagos. Outra é determinar quem de fato foi sepultado dentro deles. O nome é a certeza que temos como ponto de partida para investigar os sepultamentos de duas gerações da família de Ramsés.",
+      "sources": [
+        {
+          "source": "www.archaeology.org",
+          "title": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+        },
+        {
+          "source": "www.archaeology.wiki",
+          "title": "Burial crypt of the Egyptologist-Prince found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://www.archaeology.wiki/blog/2026/12/22/burial-crypt-of-the-egyptologist-prince-found-in-saqqara/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 54.916009070294784
+    },
+    {
+      "title": "Uma lima de sete séculos atrás",
+      "deck": "Uma fruta seca é encontrada em uma caverna no deserto da Judeia",
+      "tab": "Cítricos",
+      "text": "Quanto tempo leva para uma fruta ficar irreconhecível? No caso de uma lima encontrada em uma caverna no deserto da Judeia, pelo visto, sete séculos e meio não foram suficientes. A fruta chegou até nós já seca. No dia 23 de dezembro, a Archaeology Wiki informou que os pesquisadores conseguiram identificá-la e estimam que ela seja da segunda metade do século XIII. A revista Archaeology, que cita um comunicado da Universidade Bar-Ilan, dá um nome ainda mais preciso a essa fruta cítrica encontrada em Israel. É uma lima ácida persa. E aqui há uma pequena pegadinha para quem quiser acompanhar a viagem da fruta no mapa. A palavra persa faz parte do nome da fruta. Por si só, ela não nos diz onde a planta cresceu. Podemos apontar a caverna onde a lima foi encontrada e indicar de que época ela é. Falta descobrir como foi parar lá.",
+      "sources": [
+        {
+          "source": "www.archaeology.wiki",
+          "title": "A 750-year-old lime from the Judean Desert",
+          "date": "2026-12-23",
+          "url": "https://www.archaeology.wiki/blog/2026/12/23/a-750-year-old-lime-from-the-judean-desert/"
+        },
+        {
+          "source": "www.archaeology.org",
+          "title": "750-Year-Old Persian Lime Identified in Israel",
+          "date": "2026-12-23",
+          "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 46.49147392290249
+    },
+    {
+      "title": "O ritmo do Kīlauea",
+      "deck": "Cinquenta e oito episódios de fontes de lava em uma única erupção",
+      "tab": "Lava",
+      "text": "Uma única erupção, cinquenta e oito episódios distintos. Como explicar dois números tão diferentes? Para entender, vamos subir até o topo do Kīlauea, até a cratera de Halemaʻumaʻu. No dia 18 de dezembro de 2026, um helicóptero do Observatório Vulcanológico do Havaí sobrevoou a região. Fazia alguns dias que a lava havia jorrado como uma fonte pela quinquagésima oitava vez. O Serviço Geológico dos Estados Unidos faz uma distinção entre a duração da erupção e o ritmo com que surgem as fontes de lava. No balanço dos dois primeiros anos da erupção, que faz aniversário no dia 23 de dezembro, o órgão contabiliza todas essas séries de jatos como episódios de uma mesma erupção. E há um dado que torna essa sequência incomum. Os primeiros registros escritos sobre o Kīlauea são de 1823. Em mais de dois séculos de registros, informa o Serviço Geológico, nenhuma outra erupção do vulcão teve tantos episódios de fontes de lava.",
+      "sources": [
+        {
+          "source": "www.usgs.gov",
+          "title": "Photo & Video Chronology — Kīlauea summit overflight",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-kilauea-summit-overflight-2?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Watch — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Minute — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-minute-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 57.7087074829932
+    },
+    {
+      "title": "O cavalo à porta",
+      "deck": "No País de Gales, uma figura típica do inverno tem olhos de vidro e ossos de verdade",
+      "tab": "Mari Lwyd",
+      "text": "Imagine abrir a porta e dar de cara com um cavalo de olhos de vidro. Da cabeça dele pendem fitas coloridas. Por baixo do véu, o crânio é de um cavalo de verdade. Na zona rural do País de Gales, essa figura aparece à porta das casas nas noites de inverno, acompanhada de um grupo de homens. Chamam essa figura de Mari Lwyd ou, ainda, de Y Fari Lwyd. No dia 22 de dezembro, o American Folklife Center da Biblioteca do Congresso publicou uma matéria especial sobre esse costume galês que existe há centenas de anos. A aparência é a de um cavalo fantasma. O que dá forma a ele são os ossos, o tecido e o vidro. E este ano a Mari Lwyd também fez uma visita à Biblioteca do Congresso. Como conta o centro em um artigo de 25 de dezembro, a figura fez parte de um espetáculo popular tradicional que ganhou uma nova versão para a ocasião. Desta vez, quem esperava por ela era a plateia de uma peça de teatro.\n\nAgradecemos a sua audiência. Até a próxima!",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Mari Lwyd: Notes on a Welsh Winter Tradition",
+          "date": "2026-12-22",
+          "url": "https://blogs.loc.gov/folklife/2026/12/the-mari-lwyd-notes-on-a-welsh-winter-tradition/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Arrive in Many Lands: The 2026 AFC Mummers Play, Featuring the Mari Lwyd",
+          "date": "2026-12-25",
+          "url": "https://blogs.loc.gov/folklife/2026/12/arrive-in-many-lands-the-2026-afc-mummers-play-featuring-the-mari-lwyd/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 54.54517006802721
+    }
+  ],
+  "day": "2026-12-26-060000",
+  "period": "daily",
+  "since": "2026-11-11T06:00:00+01:00",
+  "language": "pt-BR",
+  "show": {
+    "id": "mysteries",
+    "titles": {
+      "en": "Mysteries and Wonders",
+      "it": "Misteri e Meraviglie",
+      "fr": "Mystères et merveilles",
+      "de": "Rätsel und Wunder",
+      "es": "Misterios y maravillas",
+      "pt-BR": "Mistérios e maravilhas",
+      "zh-CN": "谜团与奇观",
+      "hi": "रहस्य और चमत्कार"
+    }
+  }
+}

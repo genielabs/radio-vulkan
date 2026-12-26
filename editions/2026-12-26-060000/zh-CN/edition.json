@@ -1,0 +1,119 @@
+{
+  "tracks": [
+    {
+      "title": "萨卡拉的名字之谜",
+      "deck": "几具石棺上都出现了拉美西斯二世一位儿子的名字",
+      "tab": "萨卡拉",
+      "text": "欢迎收听 Radio Vulkan！今天是2026年12月26日，星期六。这里是《谜团与奇观》。\n\n在埃及的萨卡拉，有好几具石棺上都刻着同一位王子的名字。他叫卡埃姆瓦塞特，是法老拉美西斯二世的儿子。可是，单凭这个名字，我们究竟能在多大程度上还原他当年下葬的情形呢？12月22日，《考古》杂志援引路透社的消息报道，有人发现了一座与法老家族有关的墓葬。《考古维基》的报道则让我们对这个家族的故事有了更具体的了解。该刊解释说，这座地下墓室的发现，也为探寻王子的母亲伊塞特诺弗雷特王后的命运提供了线索。这里有两件事，值得我们停下来分辨一下。在石棺上读到卡埃姆瓦塞特的名字是一回事，弄清楚石棺里实际安葬的是谁，又是另一回事。这个名字是目前可以确定的线索，我们可以从这里入手，探究拉美西斯家族两代人的安葬情况。",
+      "sources": [
+        {
+          "source": "www.archaeology.org",
+          "title": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+        },
+        {
+          "source": "www.archaeology.wiki",
+          "title": "Burial crypt of the Egyptologist-Prince found in Saqqara",
+          "date": "2026-12-22",
+          "url": "https://www.archaeology.wiki/blog/2026/12/22/burial-crypt-of-the-egyptologist-prince-found-in-saqqara/"
+        }
+      ],
+      "image": "../images/01.svg",
+      "audio": "01.mp3",
+      "seconds": 60.583673469387755
+    },
+    {
+      "title": "七个世纪前的一颗青柠",
+      "deck": "犹地亚沙漠的一处洞穴里发现了一颗干果",
+      "tab": "柑橘",
+      "text": "一颗水果要过多久，才会让人认不出原来的模样？对犹地亚沙漠一处洞穴里发现的一颗青柠来说，看来七个半世纪还不够。这颗果子已经干了，就这样保存到了今天。12月23日，《考古维基》报道，研究人员成功辨认出了这颗果子，并判断它来自13世纪下半叶。《考古》杂志援引巴伊兰大学发布的消息，给出了这颗在以色列发现的柑橘类水果更确切的名称。它是一颗波斯青柠。要是你想在地图上追踪这颗果子的旅程，这里可有个容易让人误会的地方。“波斯”是这种青柠名称的一部分。单凭这两个字，我们并不知道结出这颗果子的树长在哪里。我们能指出这颗青柠是在哪个洞穴里发现的，也知道它来自哪个年代。至于它是怎么来到那里的，还有待弄清。",
+      "sources": [
+        {
+          "source": "www.archaeology.wiki",
+          "title": "A 750-year-old lime from the Judean Desert",
+          "date": "2026-12-23",
+          "url": "https://www.archaeology.wiki/blog/2026/12/23/a-750-year-old-lime-from-the-judean-desert/"
+        },
+        {
+          "source": "www.archaeology.org",
+          "title": "750-Year-Old Persian Lime Identified in Israel",
+          "date": "2026-12-23",
+          "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/"
+        }
+      ],
+      "image": "../images/02.svg",
+      "audio": "02.mp3",
+      "seconds": 52.69074829931973
+    },
+    {
+      "title": "基拉韦厄火山的节奏",
+      "deck": "一次火山喷发，先后出现了58次熔岩喷泉",
+      "tab": "熔岩",
+      "text": "一次火山喷发，58次独立的喷泉活动。这两个数字为什么相差这么大呢？要弄明白这一点，我们就登上基拉韦厄火山的山顶，来到哈雷茂茂火山口。2026年12月18日，夏威夷火山观测站的一架直升机飞过这一带的上空。距离熔岩第58次像喷泉一样冲天而起，已经过去了好几天。美国地质调查局把火山喷发持续的时间和熔岩喷泉出现的节奏分开来看。12月23日，这次火山喷发就满两周年了。美国地质调查局在回顾头两年的情况时，把这些时断时续的熔岩喷泉都算作同一次火山喷发中的不同阶段。有一个数字，足以说明这一连串的喷泉活动有多不寻常。关于基拉韦厄火山的文字记载始于1823年。据美国地质调查局介绍，在两个多世纪的记录里，这座火山还从来没有哪一次喷发出现过这么多次熔岩喷泉。",
+      "sources": [
+        {
+          "source": "www.usgs.gov",
+          "title": "Photo & Video Chronology — Kīlauea summit overflight",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-kilauea-summit-overflight-2?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Watch — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        },
+        {
+          "source": "www.usgs.gov",
+          "title": "Volcano Minute — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "date": null,
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-minute-two-years-episodic-lava-fountaining-halemaumau-kilauea?utm_source=comms&amp;utm_medium=rss&amp;utm_campaign=news"
+        }
+      ],
+      "image": "../images/03.svg",
+      "audio": "03.mp3",
+      "seconds": 60.594467120181406
+    },
+    {
+      "title": "门口的那匹马",
+      "deck": "在威尔士，冬日里有这么一个形象，眼睛是玻璃做的，骨头却是真的",
+      "tab": "玛丽·卢伊德",
+      "text": "想象一下，你打开家门，眼前竟然站着一匹长着玻璃眼睛的马。五颜六色的缎带从马头上垂下来。面纱下面，藏着一副货真价实的马头骨。在威尔士乡间，每逢冬夜，这匹马就会在一群男子的陪伴下，来到人们的家门口。当地人叫它玛丽·卢伊德，也叫它伊·瓦里·卢伊德。12月22日，美国国会图书馆的美国民俗生活中心专门撰文，深入介绍了这项流传了几百年的威尔士习俗。它看上去就像一匹幽灵马，而塑造出这副模样的，是骨头、布料和玻璃。今年，玛丽·卢伊德还造访了美国国会图书馆。据该中心12月25日发表的一篇文章介绍，这匹马在一出为这次活动特别改编的传统民间戏剧中登了场。这一回，等着它的是台下的观众。\n\n感谢收听，我们下次再见！",
+      "sources": [
+        {
+          "source": "blogs.loc.gov",
+          "title": "The Mari Lwyd: Notes on a Welsh Winter Tradition",
+          "date": "2026-12-22",
+          "url": "https://blogs.loc.gov/folklife/2026/12/the-mari-lwyd-notes-on-a-welsh-winter-tradition/"
+        },
+        {
+          "source": "blogs.loc.gov",
+          "title": "Arrive in Many Lands: The 2026 AFC Mummers Play, Featuring the Mari Lwyd",
+          "date": "2026-12-25",
+          "url": "https://blogs.loc.gov/folklife/2026/12/arrive-in-many-lands-the-2026-afc-mummers-play-featuring-the-mari-lwyd/"
+        }
+      ],
+      "image": "../images/04.svg",
+      "audio": "04.mp3",
+      "seconds": 52.43079365079365
+    }
+  ],
+  "day": "2026-12-26-060000",
+  "period": "daily",
+  "since": "2026-11-11T06:00:00+01:00",
+  "language": "zh-CN",
+  "show": {
+    "id": "mysteries",
+    "titles": {
+      "en": "Mysteries and Wonders",
+      "it": "Misteri e Meraviglie",
+      "fr": "Mystères et merveilles",
+      "de": "Rätsel und Wunder",
+      "es": "Misterios y maravillas",
+      "pt-BR": "Mistérios e maravilhas",
+      "zh-CN": "谜团与奇观",
+      "hi": "रहस्य और चमत्कार"
+    }
+  }
+}
